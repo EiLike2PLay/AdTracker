@@ -1,7 +1,7 @@
 {
   "version": 1,
   "pageId": "1014965211696273",
-  "updatedAt": "2026-11-29T16:44:00.227Z",
+  "updatedAt": "2026-11-30T01:48:42.168Z",
   "ads": {
     "1726969505703139": {
       "adId": "1726969505703139",
@@ -11,16 +11,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMyBE3g-mGW7zC4OdCEbh-07FTvelXUnbpe6Zkpzn0xGtsH_gYn7fZjFIhQa4FuKB-tmeD5tRQleEXilW62MRqI3wAGcIxDf3DM92h4xQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=pRveeSdOMxYQ7kNvwE-AI5K&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkxMDkwMjI1MzYwNDg2NywiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODYxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXhrovMQWNnFlYJr4tJlaMht-CgW8S-xVQ9yy0Lxm5bPA&oe=6B121CE8",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/898869882_1766883684373766_710748351163604281_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jK6R-_qp6nAQ7kNvwFibzhz&_nc_oc=Adrz-73Qcand94Y4A5pukBlk7YqyqoT6uI_EZPs3074g2LB_GZxIM3nhSwHPBrAerfs&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQUn8Zkwo4xwZ7j02_-1P0wax1PZZG3u2aVQerhImYxIEA&oe=6B123707"
+          "url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMyBE3g-mGW7zC4OdCEbh-07FTvelXUnbpe6Zkpzn0xGtsH_gYn7fZjFIhQa4FuKB-tmeD5tRQleEXilW62MRqI3wAGcIxDf3DM92h4xQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=pRveeSdOMxYQ7kNvwE-DBVn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkxMDkwMjI1MzYwNDg2NywiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODYxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWN0iM92_5y3NxM-DiHZRkrZ6IJRMQEUEJ6Voo5yyU8VA&oe=6B128D68",
+          "thumbnailUrl": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/898869882_1766883684373766_710748351163604281_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jK6R-_qp6nAQ7kNvwEZ7rRA&_nc_oc=AdrBzzAPTFr7YLgHox1A-bak_7iITP1wu5koboSKcf2GeFdKyhWcqRLODbXTjhL6KSI&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQX5KGgl_eytl6dXN_VnKhGovmcOHXqGo_zS94pbOWQvoQ&oe=6B12A787"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflé, enflammé, avec de la rétention d'eau, fatigué ou en manque d'énergie ?",
@@ -58,15 +58,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/916443136_1129302786481458_8985166795164217189_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DQJVFwfuytIQ7kNvwF8RQT-&_nc_oc=AdoXQ2u05TPI_mgI-bzjEyUJJKRWGqHCmHBS0EMotldFDfFjrn4tqKEKT7pvNyt_XYg&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQWMqSRuFts3_6raTDAtJvjWx8A76tbjUeN8dakKa2I45A&oe=6B1234AB"
+          "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/916443136_1129302786481458_8985166795164217189_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DQJVFwfuytIQ7kNvwGinR19&_nc_oc=AdpmU4fXFnJGUDBKX5A3AqTGzLp0IKuHBqFumT1XJqOmEbBWlXL7xIVKqNIvrvNjTPE&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQULZwZKewWg9sy3L6xLG0GLhlqyoCZDiAGjQtwtHkuJ1Q&oe=6B12A52B"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-24T19:19:41.818Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 11,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 12,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -105,16 +105,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQO8xrgCm1AO5hNXwh39UYdy24XnYz_VtVW8hOy08Lwp7D_YONoMQcV6_aTsmA2aocrOvuYngu7lRdrR4DPsmj-z5RJlk4BuQoOmbPRSDg.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=0LoIZ7nOozsQ7kNvwExbi14&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE1MTM4ODc0NDA3ODU2OSwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9W9wjUnwvz58FT1vLFGImcc2jzIAvhrcX5BHQO7hDKmCZxGnWn6GH-S3DCrG9zM5DyE_cRXWGwcOtdAxABWRs4pDYn2vdNv6FahjmHOpwTu3SSRignXNYdDM7I&oh=00_AQXldyrWJjIStKZUeTWLe1c1-_lkpTHG0qRSsj2weTxEog&oe=6B1224F7",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/899812775_1768708934203817_364093697784200133_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8qP7YTdwsE4Q7kNvwHKz4ew&_nc_oc=AdrAzrkXY4HQEdsPhYcSBebeVypi5QAVPWRbGtXwoSJAH1TB7Vpo9IkMEG-wtggOJlc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQXG_OoobZA5BTjb_GhItYajCJG-PgscbG5ZqEndc4SUiA&oe=6B121A07"
+          "url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQO8xrgCm1AO5hNXwh39UYdy24XnYz_VtVW8hOy08Lwp7D_YONoMQcV6_aTsmA2aocrOvuYngu7lRdrR4DPsmj-z5RJlk4BuQoOmbPRSDg.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=0LoIZ7nOozsQ7kNvwGlI3Tb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE1MTM4ODc0NDA3ODU2OSwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6nv8fI5IYyuFT8q-JOoqiMpnNn4wokQJK4SNsw9VyohSt6IusQetc26KITXPm9A5NwZsgTXkIB9kn_PcYgMoVuSRBUNrEjzaT775YAMksWGEhXNk-uXJsDOW78&oh=00_AQWrMszDgnLRR3fav6wpbKPy2wIC9scwWBv4ZPfPxd9r7g&oe=6B129577",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/899812775_1768708934203817_364093697784200133_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8qP7YTdwsE4Q7kNvwHPT2Yh&_nc_oc=Adpvmha-knq1vN_BG2f-XVXYlQhM4fhxEYlSFFPg3IPpEYwWMUHPXesFTysdBq2YqZI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUE4rxe6r8-5xX73hp1tL7GoYD1unhGbaB-gvKtWJgh4g&oe=6B12C2C7"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -152,16 +152,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNvWIVUcRWKjpulyKCv5w2JMGABHtxV6eD4po0HhBgN1c3-z23xwfF2M0ah1H5DInrH65QSZ3P7NqrH6kPU9ibWRhlx7nbgwm_1nbJmhg.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=7RWCdwXZRE8Q7kNvwFjntD4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjkyNjE4MzU1NzM0NDQ0NTYsImFzc2V0X2FnZV9kYXlzIjoxNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUVVT71_dy02ygqw4OWCFaSZBPqhqt3_SStNhiJ1Ghy3g&oe=6B1243B5",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/910420861_1773575457276836_1652910167190792863_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2NeyAkFPRl8Q7kNvwHWgy9l&_nc_oc=AdrwZ8zxoIbxLjfK8mSEvQKVJLeMrg2C5arQcJhyIZJR1AvFeEhC5GJJk3CLR9PHLcc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQUQ4t0msy_7WuZh_B52dzwuOIW38v2fpyfxYtNP2z0v2A&oe=6B122773"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNvWIVUcRWKjpulyKCv5w2JMGABHtxV6eD4po0HhBgN1c3-z23xwfF2M0ah1H5DInrH65QSZ3P7NqrH6kPU9ibWRhlx7nbgwm_1nbJmhg.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=7RWCdwXZRE8Q7kNvwGSI85u&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjkyNjE4MzU1NzM0NDQ0NTYsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVS2qVx178-5Mw6RhyZ9uTf4WNuGvAXejgqw6LW87HT2g&oe=6B12B435",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/910420861_1773575457276836_1652910167190792863_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2NeyAkFPRl8Q7kNvwHajdNx&_nc_oc=Adp3M1HCDQ1HkGUUHWzhATlI5gOsCa65Hx2h73T9h4HXLeFWpvNl2EiGrk56o22kgg0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQViTvLBTcCfPvw8gwFsZD1QOLi3PtqNEnyTQ8q6O8sivw&oe=6B1297F3"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-16T17:53:53.663Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 27,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 28,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -199,16 +199,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM-pjPhiJwrl4zqUVGEwZTQ8OJqdXjh7YfZMDzTQISbyLlRrQFCWScgrlSY3pxpdFdyaRaNPZsA8se_SDMzWoRfXwArrmw2csFJBANKwg.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=yMH2H5rbVhMQ7kNvwFX2Dr6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEyMDI4MTcyNzQ4ODAwMCwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzRJBZIRgUdcRoEjbzJKGaNASpA9JyyPvcnfvLcGW08lmA6WhA0WVYxCxtBkALZU-bEFCW_DdmOGaIUYTivct-Mc0JHh0Z7b2SxYX56fM9b7F_tItuWCSJpbcWs&oh=00_AQVWnknN8CVx2snJrB2kq7Op5ziP190NFJ24xRimSr9H7g&oe=6B1236C4",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/899197825_1168705749057210_4924281116240635140_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iPb3yGSxhG4Q7kNvwFRcPak&_nc_oc=Ado6m6BqRCAO1Slz3MXx7XdIWHs0DmRRj4aEolUQhGRi-mNG1wzbRYcU3y-X3Ezf1Bs&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQX-rpYjKClmso_B_QNWlx2J48VkeOAZgY7qVlUZRMP90A&oe=6B123464"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM-pjPhiJwrl4zqUVGEwZTQ8OJqdXjh7YfZMDzTQISbyLlRrQFCWScgrlSY3pxpdFdyaRaNPZsA8se_SDMzWoRfXwArrmw2csFJBANKwg.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=yMH2H5rbVhMQ7kNvwFGwZ4O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEyMDI4MTcyNzQ4ODAwMCwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1ivIInxmT4KC4UonD1CWPlj_WWxLaIAzNx2q7neDR5vD3TYAQEc3y7gtasNK5c5_VXI8LcJktpabzlY1ylJPpC1OT52x9w-R7nFRxSy1Lx9Osntd-1gFRhWVQA&oh=00_AQUSBhuM7JQVHSmiR6Mq2-wSN8BUQIT4FVKA15LjzPwikA&oe=6B12A744",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/899197825_1168705749057210_4924281116240635140_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iPb3yGSxhG4Q7kNvwFkbqJX&_nc_oc=AdpdzHNzqZVn2UW-MQBb89_TrO1PDY0BGD6VEimt2r97xJO9zjMUOcdIQpl7oAV1gL0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUhn-2X2qpN_YsX1hx4ffreJFtT5TtJSAs6gguJpb8Ugw&oe=6B12A4E4"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [
         "Insider/celebrity-secret"
@@ -248,16 +248,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOQbLVydmyRqhASshQYt1elT6z-VGQWcukGqa7vYRHciIBEc6j_B21jCXrM8cyrIDlIUiRiA6KKocMXEZ8YbHE1PaBi3KPxf6nzRBYLCA.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=s0DgxLHnRKoQ7kNvwH5cNk-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjc2MTk0MDM1MDg2NjQzMCwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzU3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWFqcDLTvRlagoT4vKWKwX2xkk-2q98nAveslYyP5PUyg&oe=6B123A41",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/901113931_29444506991828067_4654340116880418455_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=d0G4z4aF1cMQ7kNvwGRwjL7&_nc_oc=Adosd9sX-WLo9e0IDPeuYtpdg5jA8e5p-QNbhz_ZFqUXkGQjwvvi9Jj24RxW_LcUga0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQX16Yh0T-c8Xr9_6HZERS9pBrKFLxpKdhKDqjWsEDTdEQ&oe=6B1221AC"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOQbLVydmyRqhASshQYt1elT6z-VGQWcukGqa7vYRHciIBEc6j_B21jCXrM8cyrIDlIUiRiA6KKocMXEZ8YbHE1PaBi3KPxf6nzRBYLCA.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=fmgckkC1fIIQ7kNvwFR1ERT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjc2MTk0MDM1MDg2NjQzMCwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzU3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUD4hMXDD3U96m3R0nm-nynH61YVx02ChAk9oy1G6nVig&oe=6B12AAC1",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/901113931_29444506991828067_4654340116880418455_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=d0G4z4aF1cMQ7kNvwElJXAY&_nc_oc=Adq1SgsjXWWTUivgFOA6cptQBu1u4pTe6Oy6eFk_2K4LHUQsH6pW1hJm_VYvrhKLmMw&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQV7lSdFFwNrQ_BDQmGh689p3Yq0dYAj2fqbvmjNv0_3yQ&oe=6B12922C"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -295,15 +295,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/902044882_2991554074511510_5475687597760940265_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NxkHjg9O6XwQ7kNvwF0PGZv&_nc_oc=Adq23o9L440GfqlPwkBv2CiODsQhCwl1o24bOt_XtBibtTujE8J18DDli9V-l6LuabU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQWqyUTWEkqXm6lmhVnAreKlSoKsV3tfemmbVwejkgT4tw&oe=6B124478"
+          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/902044882_2991554074511510_5475687597760940265_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NxkHjg9O6XwQ7kNvwH73AIK&_nc_oc=AdoofVEHSrdxZonuimLvNzmIZ0YjzRc793Sdc-bMio9HnRlkyrTGq-zAsJN-2B2-PpA&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQVAr2E7nLLst6b0vDCRRcnILBvBTOf-i6ie49kHSaVfCQ&oe=6B12B4F8"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -341,16 +341,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOM8Zx56PJzRbEYDK3dmKX7fYs4Ny1IgJkP-4hwHsFjYFWn8r2f316DWxb72uwK1s3G_DcnW9usd1bcvuZv0OXRHTG8zQnMoIi_2Jof0A.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=0UTIlR-LstoQ7kNvwG3jQxk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgwMTY0MTQ3Nzc3NDA4OCwiYXNzZXRfYWdlX2RheXMiOjE2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDYxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7ZgXeYdSHRg2TVPoZ9nYp0sD2tNJUXXYhDvMkZZkpmk8YMKDDT_OvfyxwuzYZxaIcz7xAw9osdjdGP0nI4PUChgLRh2psi6kbfNiNRUeClr268s31zr6Hgkfp4&oh=00_AQXkrNppW_78C8GjMLPKneKoxAqq96FW7EC9qiyCotPC3g&oe=6B121C77",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/904514019_1123220310497238_1179605862909409347_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vkevZ9cP_vgQ7kNvwHDSbbZ&_nc_oc=AdpLDs4Edvu-Nk13ZjnLPSkJNYMIAQleWsnCD0mOlWvaHfrMRMJr_SHj21UvwHOWOCk&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQXANazdMwhTdNInTxDA-RT9ndB9sxs7JX-0_gESCf7JeA&oe=6B123158"
+          "url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOM8Zx56PJzRbEYDK3dmKX7fYs4Ny1IgJkP-4hwHsFjYFWn8r2f316DWxb72uwK1s3G_DcnW9usd1bcvuZv0OXRHTG8zQnMoIi_2Jof0A.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=0UTIlR-LstoQ7kNvwG33pS6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgwMTY0MTQ3Nzc3NDA4OCwiYXNzZXRfYWdlX2RheXMiOjE2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDYxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1BBxEIWI7BL6uWnOTJ29vo7tOXbJJlsmJQvyFym9wyBNiT_7dud-CdEJUoE1DvxfYSH35eOUE8iqOSKikHyd6_L30iqBT-2Dp5xd6btVJIkub1QrcYDgvyileM&oh=00_AQUZLmfwjNx_zaqYLT-jce7hqC0_Y5deN1XZqSuKJf6dcA&oe=6B128CF7",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/904514019_1123220310497238_1179605862909409347_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vkevZ9cP_vgQ7kNvwFnu49G&_nc_oc=Adr0kE1mAHA7ogaiJIBr7e8PMcjaHL0id3E_5p80vG1s-EZCq2gjiIaqFU8dxou5T2c&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUchVs7JJvSBVJv7XgrDkDVGB2KKzv1aFeu_KyFGFbqMg&oe=6B12A1D8"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-20T16:41:36.452Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 19,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 20,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -388,16 +388,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMjWwoCmyKaetzQQ6Kz7D-6y3nyuIWPOcG4hCBYOXkSHHj83oPvOm7dzU5ITg3gruHDcGPFG7QTHsfIu4EmdW8bhLVTqA0LjCBHq7RLRQ.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=bdvsRiivb0kQ7kNvwGbQkHF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY0MzY4OTQ2NzIxMjQwOCwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyLJ5ziKedi5YIEMwIqHZ1fbfZZD8aWYFgkgdc8liyGEYh1KIGZ4egUhpwSstFlrVcCcEN01sKbi3MaNyZlVMR97kj-UshvOH4bDTuRLcF5Z_LRTJqTyrAbC5gA&oh=00_AQV8_iXuMgKggcB3ow9dIOeqAgzVvnBsV82gbrgDrwzXTA&oe=6B12402B",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/896489097_1671258104659952_5347788603298537072_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=S-dneCbbqs8Q7kNvwG2Cs4y&_nc_oc=AdocoHtJp58oZ0F6zIbnhpQThnv9k-F4lDGyhK4xlFGZRnd6coB9CZGD7Wk1Uxln8T0&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQWe9QSIbw5agqR9gsoGHMcSEiAL4oAJd1VtFe8t4ZXjmA&oe=6B121101"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMjWwoCmyKaetzQQ6Kz7D-6y3nyuIWPOcG4hCBYOXkSHHj83oPvOm7dzU5ITg3gruHDcGPFG7QTHsfIu4EmdW8bhLVTqA0LjCBHq7RLRQ.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=bdvsRiivb0kQ7kNvwG_Fe9q&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY0MzY4OTQ2NzIxMjQwOCwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-KVOLY_J81-x2gq9YRUPWo7Tjwd-l1Y_eeKGkhRWQWUNbrXwD8WAfqkfc16WMWWHVqtJu4cNY-hn8Q8a2UfdWPOdedThPnWTakGo_QzenLg28j4Cm6tLXUqwzg&oh=00_AQUuZ275ErYdZM10JYyI7QgD12hEjWEFMrw45_CJPCi3KA&oe=6B12B0AB",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/896489097_1671258104659952_5347788603298537072_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=S-dneCbbqs8Q7kNvwE38WhT&_nc_oc=AdrGy-ctBWLbaIYBtkGlQYkJ_RBUeCRo59Qd1QWw9GzFqNSlnXqUE-ydsWZz9fbRVNI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQXkbHE2P727p6gogAuyNKdu8WBfx9ZIcfxfxVOzwdZXmA&oe=6B12B9C1"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-10T02:33:11.559Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 38,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 39,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -435,16 +435,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQP-z3fBYl0LduM35dKffbnYyL7CFmrdzuAVzsGib7rtxXKW1Qpng4HIKCjUflT5mcDPuwTggES2Lj4Gq4hSMqJPDDWerw4d6iLnfuq96g.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=sFCZDu0VKJ0Q7kNvwEBp0aw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgzODg2NDUxNzI0OTgyNSwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzUyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVhK_RipV4khlxtKLIsBUHZdyq0e4SzGeoBbdxJ5i7lYQ&oe=6B12414B",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/902350566_1439642161480094_882242577098121057_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=bwEE6sCaiv0Q7kNvwE93RrQ&_nc_oc=AdrKZOEonEsilNOMj51gHEJGwVZIEU9SbgBnYjpO8NWCK_lul21r-IKR3X6aNhC7BAI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQVciOYBXDLH-LmtrsIsZLmxg7FKK9i9eEiU5-GRkCHRyg&oe=6B122B5D"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQP-z3fBYl0LduM35dKffbnYyL7CFmrdzuAVzsGib7rtxXKW1Qpng4HIKCjUflT5mcDPuwTggES2Lj4Gq4hSMqJPDDWerw4d6iLnfuq96g.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=sFCZDu0VKJ0Q7kNvwGW8DLh&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgzODg2NDUxNzI0OTgyNSwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzUyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXt6cloS8HdEIEaAlo_XhCcONqfkEqQRBQErqNi0ImLCw&oe=6B12B1CB",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/902350566_1439642161480094_882242577098121057_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=bwEE6sCaiv0Q7kNvwFfFTmD&_nc_oc=AdppJx895oqVProoQJEfPXlw0CcVuHNEIf4dQVULse2Es6hNnsmd9u4usm7kBievUHU&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWlEsZaWZeHv-gp2wsgxL9FHQujx8L3ijHmPS795b5FtQ&oe=6B129BDD"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-15T23:44:49.286Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 28,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 29,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "« Chérie, je vais à la salle, je rentre plus tard.",
@@ -483,16 +483,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOChEj3dWy6EfS7QjVJmeowY6RHhsFpjnFdkHxT3uyI6oOuIB5ZjvDeU3zTlZGpCyZhBfyyPPAb9F89O9qxg4qqKdZN7THsHsSWptAdtQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=DE7zlBZUQHUQ7kNvwGM6LTR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTk2Mjg2NDM2ODQwNjQxNiwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUZIHzPKdynANBNGansOjJAJV__uykPuHIEHv0DttKaCA&oe=6B123DA4",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/902045627_1815728269699437_934584392076659385_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BGvz0XV0FMYQ7kNvwFZA_cb&_nc_oc=AdrHn-44-Bw_s99bZbg4wuoOT1DCln1AL5gvcZWj99oV5SbguvFEgF4VeUWCz3Xw3e4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQUAoGTgEDEu6pqqpoRxd8X7UyxJcl2sYgCkA8VBDm4S8A&oe=6B1218F8"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOChEj3dWy6EfS7QjVJmeowY6RHhsFpjnFdkHxT3uyI6oOuIB5ZjvDeU3zTlZGpCyZhBfyyPPAb9F89O9qxg4qqKdZN7THsHsSWptAdtQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=DE7zlBZUQHUQ7kNvwFsLIdQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTk2Mjg2NDM2ODQwNjQxNiwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUbkVKJAp6uXZk_pSNhkAioIdy3v3-ppbpVITvf3uXd3Q&oe=6B12AE24",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/902045627_1815728269699437_934584392076659385_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BGvz0XV0FMYQ7kNvwGGupD3&_nc_oc=AdqjZhYTCt1ez_0mTNJikjLNsptpYHK5XEPAeS2otOVrQOTrtlRRLa5_vGvM7nlPwtc&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQX_R75tl8b9NHXnfoAVYVJ3Onk9VCyo16Mea7NOV_z8-A&oe=6B12C1B8"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -530,16 +530,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNUrFYSay4-MlfrlEFyYHJMqHKtCYVOueDWCETuyfOmDEreX4DIICgOoWsTbgObp4IiGbP0JzjMG5FSYHc-l17dpAcK5QKuNMFybyFAbw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=rxfeaDhZ7yYQ7kNvwFNpQ_S&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYzMzU5MjQwNTExMTM5OCwiYXNzZXRfYWdlX2RheXMiOjY0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQU01QtFqevmWMjdJGm4CmfjWOs8p7wkWyFgClKJTuFWKw&oe=6B12363B",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/905942754_1131537976293572_573197393596896080_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=59SQpjwt3gsQ7kNvwFKP37a&_nc_oc=AdoHHpnFM0OxTXH2QrLMgq9KoVWeqY1HTaH85OPqEWWEvT5ywyAPVHNrnC2HHg1rzAU&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQU95uBVEv4EiyEO2y3Fm3817wNE426l9CZ843cU5o_TLw&oe=6B122080"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNUrFYSay4-MlfrlEFyYHJMqHKtCYVOueDWCETuyfOmDEreX4DIICgOoWsTbgObp4IiGbP0JzjMG5FSYHc-l17dpAcK5QKuNMFybyFAbw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=rxfeaDhZ7yYQ7kNvwGBuGn_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYzMzU5MjQwNTExMTM5OCwiYXNzZXRfYWdlX2RheXMiOjY1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUpdWc49_6c0XsxSSDulqDgcKgNJBUi9a1SzCiTrLzxzA&oe=6B12A6BB",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/905942754_1131537976293572_573197393596896080_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=59SQpjwt3gsQ7kNvwFmOC5r&_nc_oc=Adoog6DQ4qoAEPtsl8XChjEafJSj4ImB-MnHHk-2UqZWo3zGV-lPNsJsUCaf5vpunmw&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQVSWZX4TcaG7VfDkLsT7PcYSUEXVZbmoHFKc4Px8xeW4A&oe=6B129100"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-18T16:55:59.984Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 23,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 24,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -577,15 +577,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/912129078_2425183578309071_2159150769971230764_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=q6DBIXaK4yMQ7kNvwHY2XWL&_nc_oc=AdrafY9spJtTJPRfmTwKSCtfBLYWFQhIXAdiOJcPqApVefT4d1zgmECRvkvzQ7pQH80&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQUASiNlxEL0MAC1OtBmn485RIxWHZpllfFrFh6krjrMeg&oe=6B12408F"
+          "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/912129078_2425183578309071_2159150769971230764_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=q6DBIXaK4yMQ7kNvwGhEpSn&_nc_oc=AdpcLcPm-QMBV3yz4cK3nQszLVRWIPx3vPtOC_rhP0RbGLqLFfAaAIincKqi6vIQf7Q&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWyWZTQSdimKQbeQgUryCT_LF9WgN4c2RFHNN4g0SVy1w&oe=6B12B10F"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-20T16:41:36.452Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 19,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 20,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -623,16 +623,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMm5hPmSSOYbyyus6UlhE-tW5mQH8mUWFeBC9vW3SvIvNyM68kmUYrQFRbVJxTrzVhTkM6fY3X9iJ1xfnzrvbVgFwa9YImmZX2bU1SNmA.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=KZ2g98dFJGYQ7kNvwEg0S5k&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE5MDQ5MDU3MDAwMTc3OSwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTAxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U89cXbjMFOXCs0p5LQacSNOgNz2gZhiuIOrxJY6a-74btcpvF6WS9dbR8vkdeMCJ7a3m0VaycTebwtgGGkI1Ol-RV3bF3YDED9ENm2FE43jjE9voRP7j0fnKl8Y&oh=00_AQUKGMBjy8qqxFzzJMkilUTeB1k6fmA2582xkJoCCYBiYw&oe=6B123A7C",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/901477228_2660881374370071_2088219445460547435_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TqIA4ROL6AkQ7kNvwE7whyq&_nc_oc=AdqGURsRkEzwSpic4VHjNLElkairAg2zWVW6Hp7qNhWLFPPr0rBfErzigQ2cm31idhE&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQW0cCy_OIydeSCLe-tnOBcEh7l8swXKZ7cukNag7O_bAw&oe=6B122E58"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMm5hPmSSOYbyyus6UlhE-tW5mQH8mUWFeBC9vW3SvIvNyM68kmUYrQFRbVJxTrzVhTkM6fY3X9iJ1xfnzrvbVgFwa9YImmZX2bU1SNmA.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=KZ2g98dFJGYQ7kNvwF4eVTN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE5MDQ5MDU3MDAwMTc3OSwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTAxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0PBYeW0U7QBR7VpGYo7nfTOquAKuPB8ZREVvO7SRf5fPDQTRNB6o9ZgXstj89eV1XaVAFJBwK5SV6iL1Nyif1wxGqBciepTnPHUQ-9jT1Wdh12CBoc8MR4YwQE&oh=00_AQWWxMeSe56kUUx23hSJxYJLYB3R9VXRlhQied21beNmTQ&oe=6B12AAFC",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/901477228_2660881374370071_2088219445460547435_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TqIA4ROL6AkQ7kNvwGQkNXc&_nc_oc=Ado6TlmUP9VB2DZmusYTzHZCQ0nRkpAQi9L9oREImd7lx2fpgBJaSGsdmZqcMWvdJ8s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWiRG28aiDmcJLDOC7-Zssx6ELryt6WQ701T48eQm1vCA&oe=6B129ED8"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -670,16 +670,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMp6EbJQdxQ5m9nBNkMGXv5DyARhkybXB8Bge_VQTKBvJZjMcTuDz9cmRquZQUPQhYCGnBnED9c1ypvSEWMgo2M7GhEarHfqt8eBcuUjA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=0iAv-cGmPwYQ7kNvwHinNNc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjA3OTY3NDU1MjY3NzUwMywiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDUzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxUuyZcL1pmiMCY-hevO_r3jua3UqrkFPYKmB7N0qvV7Srz_SPVuiuYOWasedAdyqVSB9PoHkVSehvc1KHkXMdYXwc_pEd4axm3NPOOkxMNtmb_d8wN6UfIlUXM&oh=00_AQUqvSfilavLtWfAN-eGuwRVLb0AyEqHGbA1_lO1NIynng&oe=6B123691",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/901146408_1161658253180472_929465008551179068_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=reLnJ-Cri_0Q7kNvwE9Bp8e&_nc_oc=Ado_GOTVpY7m0kxzN2h752TVap5InueiI5DwknR1TkHctG6C1pcT43aQJXBiZuB4lDo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQXT7xyD40eFplwbPZejhV2Y7DxgSEfgiu9jKJcy2kQShg&oe=6B122298"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMp6EbJQdxQ5m9nBNkMGXv5DyARhkybXB8Bge_VQTKBvJZjMcTuDz9cmRquZQUPQhYCGnBnED9c1ypvSEWMgo2M7GhEarHfqt8eBcuUjA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=0iAv-cGmPwYQ7kNvwFqfxUU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjA3OTY3NDU1MjY3NzUwMywiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDUzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2O17FE_xmiMFX3CBWSaBdyg61eQFST9phovBD4HAzYXuRnM5OClM1PiDMpyI3ASvkH8a8AQQ5tnif1HDPs0XRFHRQM84HuF9350fDfi6LD9RlmCTqqQ8gJibRQ&oh=00_AQU0kHuq1wqhS0clDxurtiwx4XWWTk-BK-DkvAVt_oDzHA&oe=6B12A711",
+          "thumbnailUrl": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/901146408_1161658253180472_929465008551179068_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=reLnJ-Cri_0Q7kNvwEn-XAM&_nc_oc=AdqV7c7Zxe9HSfbOqsP9XlrASC_XQNLCICtvPqXpREnVkMzvPvnqTyXTaRAKEEEq-wk&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUObEUoT3CBDhq72KVxJY4iHwWZ-cTb_9E-Evlq-xh79g&oe=6B129318"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -717,16 +717,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM8RRDXlofZB7_C91mvmFBbPrzw5s1wZT0-94Ao1R4bBfqHXID-8rAsaxXBCvPXSxWiZG_Gw2h0IdyED1Sh125W7TnsziyPbMAJiCnNJQ.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=FwJBhtvwRagQ7kNvwFOUOry&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTczMzMzNzcyODgwMDQwNywiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzgzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5-0jJla0yHwwmQ3bpu2CTJPVVAao0eFC7m5LVAi99ACEyyZKo6zxcIkvVY1eOOoyE_EV5YzgakC14D_m_uAciEumHAJw9bubWDvXN6lFj8Lz3BNROnFmdEseH0&oh=00_AQUDIL_bdTN4AgSqtsLLEp_M9tEmdzcC7Ug6FOgNPzetww&oe=6B1222DC",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/894924184_1457371393032191_1092955662033668752_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=99BPGIi9dz4Q7kNvwGiA_9A&_nc_oc=AdrP8sTVlIeuRlhn6DEs6hoM7kBuPUXsfY6OJTEoC7nVQs3Xo3BEhjFE2uQUx7mqyC4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQVue2sh77aBvynsqYP_BR06nWVq32hRO78f_4j8F4eHlw&oe=6B121F20"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM8RRDXlofZB7_C91mvmFBbPrzw5s1wZT0-94Ao1R4bBfqHXID-8rAsaxXBCvPXSxWiZG_Gw2h0IdyED1Sh125W7TnsziyPbMAJiCnNJQ.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=FwJBhtvwRagQ7kNvwEw0k3l&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTczMzMzNzcyODgwMDQwNywiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzgzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9UrckPSMxzA6R_cmMVKAEi-WDLtZc0hpghJn6HOybOcaLzH3SGw0Ud1gGMVKgOz0m57JeHiopr_BhRoZoMoy88QZPyGFCZzSEryalrKk4ufvxak5esyJUoOc2s&oh=00_AQUU43QUt_pebBxTUxrjDzrCerMrH0Xp1SypUGfvhUzcJQ&oe=6B12935C",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/894924184_1457371393032191_1092955662033668752_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=99BPGIi9dz4Q7kNvwH8wAUj&_nc_oc=AdrYtOhO57Y9BTNiicPRuMdpThNWGn2W89TbFl1sy0MYp7C7WKvzegAz2LIYOzw7kLI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWRfoW4QVqjWhcLGq5z51obqeqSqzcTrGa0ax8V6QpOQQ&oe=6B128FA0"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
@@ -764,15 +764,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/897354159_1933160161391169_5101963020072930546_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AHmzWiCb638Q7kNvwFVD3xv&_nc_oc=AdqP5IPFrfHIdYtUjYfua6Fxk8fW7VXuypM6-E-F6gu6zpJhSpY6hFb37QUkDZz9pdI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQVA_5ksRDlQ1MDWCfKqfLzpjGB9aHale0e_ZelxFxzGNA&oe=6B1219A7"
+          "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/897354159_1933160161391169_5101963020072930546_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AHmzWiCb638Q7kNvwHE9Jyy&_nc_oc=Ado417iHiN83S_Iiyk5wikzzBPrP0tHCLOaP5o_WvJO6zcBST-T9qHLIWg-oMp3jIPo&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQXh7tFTnvYaEp99QD-LpugWBu67vtTcDIv9z4LGPDAegA&oe=6B12C267"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-10T02:33:11.559Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 38,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 39,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -810,16 +810,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPGCLLsXbpidNuYt6rjWgcCfZsohO0w9kTnuCfTNyFffZ7G47fTQR4PHW6-htx9kyf5k9pLzYbNVxR4-Zm6X-xrnfelG5V613AkrBe1pA.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=bznZbFV9IIYQ7kNvwFLAmNQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTc1ODQ1NjU1MTczNTE3LCJhc3NldF9hZ2VfZGF5cyI6MTcsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo3OTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUCKtQGVUxuGEWouEu56aQJd5QXkqcbbpuLcdZozHE4Ug&oe=6B122A95",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/904051263_1901393214633259_4162619858319542239_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=y43RhtEBE3gQ7kNvwEr8Li4&_nc_oc=AdpiY0vvw3gcjg9KZg0f37FepTZPyopaaejqunYoABttSwaBtdjU7xTNSquRyp5EefY&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQXl4BWJmoPROj5PQbTqNMg89ZIljMmPuIIInmeayO4_Og&oe=6B12230D"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPGCLLsXbpidNuYt6rjWgcCfZsohO0w9kTnuCfTNyFffZ7G47fTQR4PHW6-htx9kyf5k9pLzYbNVxR4-Zm6X-xrnfelG5V613AkrBe1pA.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=bznZbFV9IIYQ7kNvwFD2Xw8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTc1ODQ1NjU1MTczNTE3LCJhc3NldF9hZ2VfZGF5cyI6MTcsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo3OTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUQN5mLW7DiCrGGPDGUlx4PpRfI-EVnyvcJAe52d0583Q&oe=6B129B15",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/904051263_1901393214633259_4162619858319542239_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=eV-2xUWLV2EQ7kNvwHFTryg&_nc_oc=AdrWM6qnGn9vyx6mNgPpbkQwznsDs9wAakZIj6aqcOqMAWBVCeKYG8ej_4BVktzfYbc&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWzVwtqK9Oa-z_9UkABpvY1DwwjOrktUN9j1dyH04WOkA&oe=6B12938D"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-12T16:33:52.036Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 35,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 36,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "« Oh, c'est gentil, tu as amené ta mère.",
@@ -857,30 +857,30 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOT4J7sSvKhhq1gZrmcvSZ7FNQHrAx9Gg-_fKP9bRShK8ZhWyKPp3DKtORy8Rh-HEJ_tHbPxTvuV4uxqQO_ySr6SizKI1Zh2SCT4ZlSZA.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=Un3366NOHbkQ7kNvwF9p7j6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg1MDU2MTU0MzA1ODEzNCwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0NzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQX5HP9165rylo5hUyES2mncrE4bZkKt1YSoPQw-FJeW2Q&oe=6B12122C",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/925805652_1685981253236877_8516271317637513690_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vsIrVWn-lYgQ7kNvwFNdttk&_nc_oc=AdoC0W-MInxMl-20L4W-57KmRI3d00rkRpZAz7ZsOYsguwAexbc9kt1tlOgmyLzA0N0&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQU2kRBMCDSt900gWEH-g0skheRus7g3ka5sYStraDcxTA&oe=6B1226BD"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOT4J7sSvKhhq1gZrmcvSZ7FNQHrAx9Gg-_fKP9bRShK8ZhWyKPp3DKtORy8Rh-HEJ_tHbPxTvuV4uxqQO_ySr6SizKI1Zh2SCT4ZlSZA.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=Un3366NOHbkQ7kNvwExjKyf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg1MDU2MTU0MzA1ODEzNCwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0NzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUYpy4-zI2bS8-xV2NuVDttPJDSkRzQslq15lOMac7aaA&oe=6B12BAEC",
+          "thumbnailUrl": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/925805652_1685981253236877_8516271317637513690_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vsIrVWn-lYgQ7kNvwFbqkTA&_nc_oc=Adr0Qh7sRB2nF1Uecb-fdkla0_TR0AvLGqnjdHrCShcnIHhpmlNMaO_40959eqJ2htw&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQXgxyN1CAtXY1_6ljcOCQ2NQy49TuBe6X_gluSahXbUrg&oe=6B12973D"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-28T16:37:27.538Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 3,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [
         "Insider/celebrity-secret"
       ],
       "hook": "WWW.NURIA-SHOP.",
-      "euReach": 24691,
+      "euReach": 25684,
       "euCountries": [
         "France"
       ],
-      "euTopSegment": "Female 65+ in France (8,801)",
+      "euTopSegment": "Female 65+ in France (9,108)",
       "euTopCountries": [
         {
           "country": "France",
-          "reach": 24533
+          "reach": 25596
         }
       ],
       "reachHistory": [
@@ -891,8 +891,13 @@
         {
           "date": "2026-11-29",
           "reachPerDay": 4906.6
+        },
+        {
+          "date": "2026-11-30",
+          "reachPerDay": 4266
         }
-      ]
+      ],
+      "notifiedAsRising": true
     },
     "1351815793575398": {
       "adId": "1351815793575398",
@@ -902,16 +907,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOvy_7fZc3Zl0riFUfWhLDJUsykcLm6PtqewbOtd22r9pAQMkv4epRWhwuxDsWomBwF6kZ9512w03FLDmAZKe66MmieJN1eIkF_gs0C9A.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=rpAUPBxeV40Q7kNvwGGTL3Q&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkxNjIyNDIwOTc0ODQ1MSwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUL6uV5RBBj5flXpfObvCCoVekR6NjjmCpLm839md7KxQ&oe=6B121F9D",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/900388956_28386903954322050_3968500349115061275_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=X8nMeDIs5r4Q7kNvwGZfDTz&_nc_oc=AdryeuFsSzJUnqog6MpqQd7itrTdVxVEIgMmqwD4-3S-_D315YRMNT--7Ynz49jsGoE&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQXkUH-uy2ovIFX5D5idbkMidZPAz966zYJbS3-gkAff5g&oe=6B1236C0"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOvy_7fZc3Zl0riFUfWhLDJUsykcLm6PtqewbOtd22r9pAQMkv4epRWhwuxDsWomBwF6kZ9512w03FLDmAZKe66MmieJN1eIkF_gs0C9A.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=rpAUPBxeV40Q7kNvwFzt8Zx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkxNjIyNDIwOTc0ODQ1MSwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQW-zT4MfhpXbxej0JjD38hmWSzWYgSEkElIreLigYV0dw&oe=6B12901D",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/900388956_28386903954322050_3968500349115061275_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=X8nMeDIs5r4Q7kNvwEzReM1&_nc_oc=AdpSNC4IxHSP9cDWub4aJaptbOXNY5D6v1X74BcwkxonmNX6P4SOY2RCKQfQTRUstTc&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWXwuRCITb4FhZxDdPdI7-jvG8qPfftZyd9NjkMGHrckA&oe=6B12A740"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-10T02:33:11.559Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 38,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 39,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -949,16 +954,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNx1gMTna0KU9qc737e3TKeZ7AjCubG0sFGkDxLq4nYj5DJL8m8D5Ob7OWpfh77msEos4caoHeiPfTHRLlyOeVTZcqMOGleCiSuBkkC5A.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=lrUf5RAlR2EQ7kNvwEsBV86&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEyOTU4MDM2OTQ4MjY1MiwiYXNzZXRfYWdlX2RheXMiOjIxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUH774kcTzquQISiv76M2BwksPj3udP2G2ipvPvcRhN6g&oe=6B122897",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/908482341_1724099262653716_4155830726758268797_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kPsbR4fjUyAQ7kNvwH8X7-Z&_nc_oc=AdrUZ2UJF4SVzt11Oq0B0mbrhXXE1FFA_DYewvD9lverTYM_8Cu4YK1wkOPrulztfMw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQX_6YqQhhsLnFO0TqodNY4xUXGkzzNFkTsa5pmw6UE7sA&oe=6B1216BA"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNx1gMTna0KU9qc737e3TKeZ7AjCubG0sFGkDxLq4nYj5DJL8m8D5Ob7OWpfh77msEos4caoHeiPfTHRLlyOeVTZcqMOGleCiSuBkkC5A.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=lrUf5RAlR2EQ7kNvwHbRWF7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEyOTU4MDM2OTQ4MjY1MiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWRBUyareojCwhEW-UBx-gcDc-B1PjNysBlFwzxUxsSLQ&oe=6B129917",
+          "thumbnailUrl": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/908482341_1724099262653716_4155830726758268797_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kPsbR4fjUyAQ7kNvwFQptNv&_nc_oc=AdqQtR8Ct-HB-xJARvxm_-1_hEx7ftT6BZF3H5nJdrwJVmAui_wFgg1CIv8mOhr_gIw&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQV6LVk-EK6hW-XNVKUMKZ-rm9Rv2xb-F_gMjI0GmXXU_A&oe=6B12BF7A"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-18T16:55:59.984Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 23,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 24,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Si vous attendiez de vous offrir Nuria à un prix fou, c'est le moment.",
@@ -996,15 +1001,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/897749627_2181580219421143_172450955928462060_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=L2y58EKeO-gQ7kNvwFC-HfC&_nc_oc=Adr2EWhtA0kQofWKQzjVrUjn8qYV7krkZi54FCHtwcdmyfccAwJr4_X2lrbWn76xYcA&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQWzte32ZemZa9BVIi5Z1g3YwzxA5xqyYP3VT5vfEoXkhg&oe=6B124466"
+          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/897749627_2181580219421143_172450955928462060_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=L2y58EKeO-gQ7kNvwEznjOw&_nc_oc=AdpEEZbzg3qGUa1WYFQc0M8GIQemwJk8IQfcSv-Q_JDLPZhdAcr8Nk4raSXbmVu7tOE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUC2RyAtVJicgX7SCi2nAUdW8cL75rVv6ctrIw_jh_DBQ&oe=6B12B4E6"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -1042,16 +1047,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNld5JWnp0oDJRMol--c22AZxzqKwSsgeSz4nVGYNGdwT8oreZ43jk0bGJ8h7lgB2tozU1hSHmGBIci1etR2-YaTxcdOpdEczcLkrOCKg.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=t7ywh50Du8AQ7kNvwEk7234&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjMyMTg1Mjg1NTMyMTgzOSwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWX35EMcIe6y5z-cZOr5NyXZ3l6RHC0AmQ26Nqmlfia-A&oe=6B123248",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/912037950_1474323664905545_6044051611083325281_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=V4H4wSPwwFgQ7kNvwGb_pFV&_nc_oc=Adp3xZcXCpZmK-CFSq3uRCNUJtxDwLGGEAXmThFDanihRFZbWyKLqr4jqgUl_KY2Mb8&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQWutTOUPPq2_HrrzWFp1qc1fLOnEmxWajr3WUAEi-NfRg&oe=6B123837"
+          "url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNld5JWnp0oDJRMol--c22AZxzqKwSsgeSz4nVGYNGdwT8oreZ43jk0bGJ8h7lgB2tozU1hSHmGBIci1etR2-YaTxcdOpdEczcLkrOCKg.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=Zi1oJrSOxa0Q7kNvwGn-oSE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjMyMTg1Mjg1NTMyMTgzOSwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVGCDY8gKsyCS1LZGgbyL_RvuhXkY7zX3Bxq3DcOi0Q5w&oe=6B12A2C8",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/912037950_1474323664905545_6044051611083325281_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=V4H4wSPwwFgQ7kNvwGVTec7&_nc_oc=AdravyM4zd4UKjjOMUPeedmMNejduhM3_CqBqs4hYrhelh6GJm36j8pbNpHuotzUqPI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWIFf_9yeukIQrSArPUGy7PtxBTU5MB8_IiYe3iGI-kdw&oe=6B12A8B7"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-26T18:06:41.066Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 7,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 8,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -1089,28 +1094,28 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOTEkqNhEwZDhnylzF70sd63qMojqajWkGKekQnzEjm_AztzsZya3y_ZTmH2ox0SIJ_KxgDtE6ozu_nJ4Kb6rhsxnLhcuaxmeDHXmN_nQ.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=R6TfAZcxBnEQ7kNvwE8o5J1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY2Njk2OTg0ODU0NjU3NiwiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyKN2XmTmSEG92oPty_Cu52l8HN9l3Futq99jud2ktlP7JG8CiPhoPpQqlBHMCqLwD7yIl2U14u2arN7uQKhZk5jj8r8nHQW5Rsfb0f6vtarFswo7k6Q9m9edBo&oh=00_AQU1RCX5S_s-DLSz7Tr81K_Uj6sS0LbUCjXeeOlA9WApSw&oe=6B121F05",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/916888086_1732404224977883_1880358396129006789_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xe7_5mwz8GoQ7kNvwG-e4ke&_nc_oc=AdocYhvLVbsdF10OlYJihzUXq-rD0eg9s5b8G3Q9wA1uM2fUEVSsUGnG4QtK6qYBs1Q&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQXj01LYO2M3e5bHtIjcYw5z2xKg2xpJPeFo3YjZoq3IfA&oe=6B122099"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOTEkqNhEwZDhnylzF70sd63qMojqajWkGKekQnzEjm_AztzsZya3y_ZTmH2ox0SIJ_KxgDtE6ozu_nJ4Kb6rhsxnLhcuaxmeDHXmN_nQ.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=R6TfAZcxBnEQ7kNvwFy5xEh&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY2Njk2OTg0ODU0NjU3NiwiYXNzZXRfYWdlX2RheXMiOjcsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz1VnuIcKSs_epvyOeRM_cVnJ0qHE7Juq38MMxRn1W62SuFosRpCd86_27xUTBfh8Qcz94kVRG75TBIvSc986iq6iyr-nGCGa-OlaBGYWHGQ4rpfsVd8u6n5uw0&oh=00_AQXj7JWJiJigsiGiI2K9xvNShSb86dY7rEGhCiziHElI9Q&oe=6B128F85",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/916888086_1732404224977883_1880358396129006789_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xe7_5mwz8GoQ7kNvwGdvAwU&_nc_oc=AdqFkbzt5rlz8lhmpSCDb2GUzppPseRIcwzeo9R9DshDxAkGjx-PhNyhYopJqAWvsVk&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUUq4blgSeOQ8vYH54amZ0mYDyGqvtlD0Rcm9wiWUesZQ&oe=6B129119"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-28T16:37:27.538Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 3,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 4,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Vous vous sentez constamment gonflée, enflammée, avec une rétention d'eau, fatiguée ou en manque d'énergie ?",
-      "euReach": 18142,
+      "euReach": 18404,
       "euCountries": [
         "France"
       ],
-      "euTopSegment": "Female 35-44 in France (5,663)",
+      "euTopSegment": "Female 35-44 in France (5,768)",
       "euTopCountries": [
         {
           "country": "France",
-          "reach": 17922
+          "reach": 18223
         }
       ],
       "reachHistory": [
@@ -1121,8 +1126,13 @@
         {
           "date": "2026-11-29",
           "reachPerDay": 2560.285714285714
+        },
+        {
+          "date": "2026-11-30",
+          "reachPerDay": 2277.875
         }
-      ]
+      ],
+      "notifiedAsRising": true
     },
     "1650109693823659": {
       "adId": "1650109693823659",
@@ -1132,15 +1142,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/893398966_1120477567364174_5680122146821355286_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CED3YuobfLwQ7kNvwGtYAbJ&_nc_oc=AdqJN6oi-NKY09_AfL-ORfAg8RBl_fTgbx3o9GUs4pM2KAAMKOR3CD8gqUqHDrkidoM&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQVPErVIpskCaPQXS_DDo49EzoZyyXXNQYLHivrewROPAQ&oe=6B1233F4"
+          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/893398966_1120477567364174_5680122146821355286_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CED3YuobfLwQ7kNvwHJjUeu&_nc_oc=Adosri7H1RPO9H4kMYXwml3YSVIGRtdHDns8hI847z2283D8vobBkZlUqyqfFA8QwAI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQWTBd6mHecrHVZps4AbeOCcH3fiD6e1B1KG2kzazDx3Xw&oe=6B12A474"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [
         "Testimonial/persoonlijk verhaal"
@@ -1180,16 +1190,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQObySHZBp5kOJOHuBnlzFp8olwWfoJgcbiM5eSmUhY9sriogBoZlQEcLjih-JImro21HQ4taBVFvTjlYilZi1Ox7WEI1V9mRYAE-gooHA.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=RzdUWCEd1FEQ7kNvwEeH_E_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjg1NTM5NTExNzQyOTQ4NDIsImFzc2V0X2FnZV9kYXlzIjo2OSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQU10LmEnhAkVBV2PEIFDHHlosAP61ElGu4Y8NG-YXFJLA&oe=6B121CE0",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/910465087_1602205181222066_4643617156301940881_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=C-aZ06p4_roQ7kNvwGy9U_q&_nc_oc=AdoEek_jEwiC7l_oLBGOL7NAQuK_EDA_miYAE-h5DONZ6kbd6YI-GJGgiYJaxpJB_rA&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQU5Fdm0wvqYW0X8_DrKU8blfQRREDZ6FYEfLepBi8_QcQ&oe=6B12245F"
+          "url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQObySHZBp5kOJOHuBnlzFp8olwWfoJgcbiM5eSmUhY9sriogBoZlQEcLjih-JImro21HQ4taBVFvTjlYilZi1Ox7WEI1V9mRYAE-gooHA.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=RzdUWCEd1FEQ7kNvwH-o1Vf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjg1NTM5NTExNzQyOTQ4NDIsImFzc2V0X2FnZV9kYXlzIjo3MCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUequcUTqoyhhxAcqoW_z5f3Fml1fbbz-L8D_3CTh-gYQ&oe=6B128D60",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/910465087_1602205181222066_4643617156301940881_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=C-aZ06p4_roQ7kNvwFddIe5&_nc_oc=AdoCqeEvtc-OisuCjupnxu5pLHjq-Cq8EPWT1sjy5f8uXCIHTDDjqTj1yPht7jKnPmQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQVe7WFAscTgdmyf2_AkazdlaG-wZ8o7s3cfNbLLVe1rTg&oe=6B1294DF"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-18T16:55:59.984Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 23,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 24,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "NURIA-SHOP.",
@@ -1227,15 +1237,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/900998687_4481805635296593_3460370922513399122_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Z22bc7RHg2YQ7kNvwGT3Yzk&_nc_oc=Adq5ACp3J9M2QpHshZAV6mC33TYRkM0wvNR_F7I_VJ14jTf8i4-FRsY2TII2LPUqE_Y&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQV_fa1T2gBMR9VUe-YXqMCdvwhAh2HeY6K-4kuVGcUyJg&oe=6B122860"
+          "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/900998687_4481805635296593_3460370922513399122_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Z22bc7RHg2YQ7kNvwH5onZE&_nc_oc=Ado-VNMbo6czPLKrYyCnWaNrxVr84NcJSwFNp1znydUThzhaGzE0xXu7q35EdqcJ_aM&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUWlr1VGPG-ZSfhuWcn1D2F1ZN-gGRGcyfrBaqNfSxtBw&oe=6B1298E0"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-11T00:25:09.191Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 37,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 38,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -1273,15 +1283,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/907893598_1462169156050917_878933179474734467_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9ktqZSxbX5MQ7kNvwGvAiAK&_nc_oc=AdrY7nzvMHGBA2CZXHUsJedee__EjuBxaRyUxU8FSinDG_2-RwzU57YEC-KmOCS_xuk&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQXYaGT2Id8dG2uH7KrQA0_UkptlKtbzk0oXxqdzDfKQvQ&oe=6B1213A8"
+          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/907893598_1462169156050917_878933179474734467_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9ktqZSxbX5MQ7kNvwEoTq8U&_nc_oc=AdquHQT06u-KKEZ9xjTJD083Sr8G4gCFOAQ8TjaA4Wp9aHFu6zymx3qa8tsXhsEvH0c&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQUPOVFyLdHXMWSiE-Yh-VWXARUXBnMtKxnfD4-T8er3VQ&oe=6B12BC68"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-18T16:55:59.984Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 23,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 24,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -1319,16 +1329,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQM5R7WwchJYC1VAdgjkSBcK-a1iXnuvDVHkLkMF52ZWqHsxWdsGYxSa6uB_Gpnmx8o2BMUDYxUVh5s1p0omTh-Kt_BEyV-HhyzHw0Ykfg.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=8YBsVIp_CQsQ7kNvwGmCGnS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE1MzMxMDI0MzkwNDE2OCwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-CTvxenij1iby2_NqQ4Mp1VF1AOnnF5nTP3AusRHj6zvQB4xRxBhdEnIu29aHrKAMikRB4f_QgPadMY6GZAHyg85ojglZBQ5Sjvm7sOqMAdqX_hyxH2Sca-q2o&oh=00_AQVB342FeVQevZCYjTVykcwmtmv_IiCPfXRxAaYo1yMJPQ&oe=6B122D9C",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/902018734_1444423633837944_1449569604175831713_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=i0ZForbJZGQQ7kNvwEUrEhV&_nc_oc=Adpd39R_M-0lyYTa79GYbb_-tSE5bIlsg_6CreXROFkQXPR2QzgA4un7Tho34_3XGZ0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQVtNTlZZjGhOZz9uNrxJ8kskZe_DCSlxCx7vzAr0E-JNQ&oe=6B121985"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM5R7WwchJYC1VAdgjkSBcK-a1iXnuvDVHkLkMF52ZWqHsxWdsGYxSa6uB_Gpnmx8o2BMUDYxUVh5s1p0omTh-Kt_BEyV-HhyzHw0Ykfg.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=8YBsVIp_CQsQ7kNvwG3oPAb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE1MzMxMDI0MzkwNDE2OCwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxsQ8M2n4i71Rvh67J3zLORu-ABzNdpWOEEmULeBw0R1A7RUfWyKbkRUIuLjIqZ-lOKrFSmmAMjsxmojonbl3HfKJCxc-qiK_urh7xWRt-F4FJ34idQaol2qNEQ&oh=00_AQX0tmL_IHUFxNu1Ph7Of7T_o1IF7K5vK5eDP-cszUWL2w&oe=6B129E1C",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/902018734_1444423633837944_1449569604175831713_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=i0ZForbJZGQQ7kNvwEleCCI&_nc_oc=Adr8Q6wEZeW0QNnoURRlT0OmL8RRhuKg-BjszocxfWK0MSBig0yucBfALo-mnl2E458&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQVFvFEw2trHMC7FqRQCsSZBWWjuZpHFYwj_cOtXbB5CiA&oe=6B12C245"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-10T02:33:11.559Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 38,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 39,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
@@ -1366,16 +1376,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOZglC7LaHJuOdKw0VEkV_1jMbc23lobmEeKuuN-aX787AYryZmY5WwPPGkPKP0aAP4yTmdOCHA-GPOlivQjy_Ne7Kimim-aNfcrIBpCA.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=yi1TSN1QO3AQ7kNvwEXq30z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MzA4MDc2MTg1ODkzODIxMiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8m_-Sz_zzFlBZgssGyUASlnTiegUdS6oIpXO4w3Cffcx4AfvfFUuz3Tr21u7KlktSk0TDnl3IPBsicu1iRWAmmOVoQ7cqb9zGyKRR8CWPC4AOH1vncKn42EHx8&oh=00_AQVVKhGprQkifAYG6K8KXXDn0BS1kK9ELt5_D1jKLr2WpQ&oe=6B1213A3",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/914249823_919203054516990_4604880981793176587_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=IKf3PbLNqCAQ7kNvwFGxIjH&_nc_oc=Adq6e8IrCf51bBQuvfzgyLg2LbdUR7Bp6XgOm1GqzilkfJAGEEpKzZOcbUSlr_WUv2o&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=zjwywpMSfrq5ORulPrkmXg&_nc_ss=7f389&oh=00_AQV6VbEueGU_tO4mAh072gJxlftl9e3xkUb9MO5SrFs7kw&oe=6B1244D7"
+          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOZglC7LaHJuOdKw0VEkV_1jMbc23lobmEeKuuN-aX787AYryZmY5WwPPGkPKP0aAP4yTmdOCHA-GPOlivQjy_Ne7Kimim-aNfcrIBpCA.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=yi1TSN1QO3AQ7kNvwFRH4fk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MzA4MDc2MTg1ODkzODIxMiwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2I_mFWhOthuNojh8ZUFGBAXk_A1gJrnx2xs0pG7a5Nv0TmWFYBtdJXvcLqo7ZOT-B6oIMpOzyPDRWreRrNWVDR0TqiSJXnXgNl8v-Z2Sx3TdzCx14XwpUaOlCg&oh=00_AQVilrCNjDBSxJ8NPAbCKi9g3u6_C1OOpkdbrKwM8Kjb-A&oe=6B12BC63",
+          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/914249823_919203054516990_4604880981793176587_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=IKf3PbLNqCAQ7kNvwGeEYJ-&_nc_oc=AdrWW2xYjLOH1peYCZtawALK3TvP8bqykmsng5imsZwkGcjV7OAknC4qLzXqcHbfWEQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=GwbbTJknKRso6dNXJVb-1w&_nc_ss=7f389&oh=00_AQVWsHW7TY3Sav48RiV97d-lF3ydN1xA6Wfk07_hDlorbg&oe=6B12B557"
         }
       ],
       "pageName": "Nuria",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-28T16:37:27.538Z",
-      "lastSeenAt": "2026-11-29T16:44:00.227Z",
-      "seenCount": 3,
+      "lastSeenAt": "2026-11-30T01:48:42.168Z",
+      "seenCount": 4,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "WWW.NURIA-SHOP.",
