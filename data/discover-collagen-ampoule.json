@@ -1,7 +1,7 @@
 {
   "version": 1,
   "pageId": "discover:collagen ampoule",
-  "updatedAt": "2026-12-11T22:59:20.502Z",
+  "updatedAt": "2026-12-12T21:44:06.485Z",
   "ads": {
     "1675768563898544": {
       "adId": "1675768563898544",
@@ -11,15 +11,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/887143443_1119088857672563_9180053858811516594_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Vq7YLDOQ4l4Q7kNvwG0ZL1q&_nc_oc=Adp451Mfsms2qrHTT3wdJg598emvyjfkyWQKgQziig_wYaUzF-v6ow0A-YdZszT3H0o&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVleMDjjJNP84FTw3tLMAE0BtWJ8PxwHxS3koW0d2Ib_g&oe=6B22540A"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/887143443_1119088857672563_9180053858811516594_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Vq7YLDOQ4l4Q7kNvwH_7zYe&_nc_oc=Ado6E87o2dE-xetCgbaC6qIRIKJ35NJg53ZCGkT8KZb-rYPH6XoBWHCGJWPykbXM1vg&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVqF70kn2OpB2CBa6qJKD2pMxqY9KVNSuT_nh7FHU5PCA&oe=6B23A58A"
         }
       ],
       "pageName": "Lijinclinic",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-14T13:07:47.788Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 27,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 28,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "First-Visit Event",
@@ -48,6 +48,62 @@
       ],
       "notifiedAsRising": true
     },
+    "1054486841027623": {
+      "adId": "1054486841027623",
+      "startedRunningRaw": "Started running on Dec 7, 2026",
+      "startedRunningOn": "2026-12-07",
+      "text": "EU transparency\n​",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/934546575_1479130904348234_8722002810333478113_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=43Q0oVro6sAQ7kNvwH4-8sf&_nc_oc=AdpkF6_62o4o8VtrhTlzrwgv7MpiXuPX1Y2908mVOKFUxvLSxBSYYfFidbNN9Q55pR8&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWd2EnOc4SmRgpUYxAYRInaeMhf1C5RxNKIeUQx7gtaPw&oe=6B23890B"
+        },
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/932564813_1441485987744145_4539793552586135384_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dlDX-CPub70Q7kNvwHLkBhD&_nc_oc=AdoZZvNlKMHP5nWZ6GfqvBepYoAcN8h6y-OWP-DiOfNDMczW1oOvqmT0SmIjBeOvgmM&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXSeO-f5jEV7YhcTepSoCnFYDGqG0_Cs1PEzRXtbmhiOg&oe=6B237CB1"
+        }
+      ],
+      "pageName": "Piyonna",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-10T22:06:55.822Z",
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 3,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "EU transparency",
+      "euReach": 304299,
+      "euCountries": [
+        "France",
+        "Italy"
+      ],
+      "euTopSegment": "Male 25-34 in Italy (54,813)",
+      "euTopCountries": [
+        {
+          "country": "Italy",
+          "reach": 298299
+        },
+        {
+          "country": "France",
+          "reach": 2511
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-10",
+          "reachPerDay": 66485
+        },
+        {
+          "date": "2026-12-11",
+          "reachPerDay": 65284
+        },
+        {
+          "date": "2026-12-12",
+          "reachPerDay": 60162
+        }
+      ],
+      "notifiedAsRising": true
+    },
     "1800392334493195": {
       "adId": "1800392334493195",
       "startedRunningRaw": "Started running on Sep 28, 2026",
@@ -56,16 +112,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOPkirT_moRLzivr1tm0ziCZY1Rnr5oTQ0Z_aE7OGxKxrXkzXP9wLFh1pKJ29ad3MVRepHUTLG1XF2Rkx3LnDGUtCJtchdflFX5eZKvsA.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=N7eawZX1uFQQ7kNvwG0wHLo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYxMjU3Mjk3Mzc4OTk2MSwiYXNzZXRfYWdlX2RheXMiOjc0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7Mi5o3PY6J53qpQb4VEEi5o-eAUcuwuigAhveNqaA4X-3k0dMLo2G3FP5UF4zNCRb5GFwXCvKwdffmqsnP86vYiQ1IqqbMhjbcH2LnnFK_661elnH5SEmSz5c4&oh=00_AQW1RZ5QNjbojsVbY5-IDYiz2h9Ixqfjwo0cOu6xakR4JA&oe=6B22506D",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/825292497_1903890257256835_1800144723597962683_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=KXH5sBz6IFoQ7kNvwEftVqi&_nc_oc=AdpLTMuSX-LtnWKmLsyD4wn-x2xe2nNSAqnIV1dx46bUaIkW7nLy0VXuFG3bJOIwhuU&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQX3BOOmU8BjctDNYaU-NGQFkb7rXtuSShL5D6OAop0AEg&oe=6B226564"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOPkirT_moRLzivr1tm0ziCZY1Rnr5oTQ0Z_aE7OGxKxrXkzXP9wLFh1pKJ29ad3MVRepHUTLG1XF2Rkx3LnDGUtCJtchdflFX5eZKvsA.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=N7eawZX1uFQQ7kNvwGLAN7M&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYxMjU3Mjk3Mzc4OTk2MSwiYXNzZXRfYWdlX2RheXMiOjc1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxgnnpnTOiY2zO0d3DpJNsoHbWm-wUq8WrV3M3sPQqU6j6DsYDJqp9aZs880szAo1cFYvIAdfI32qjaGwIwxUFMfMfTSE6xtE6TfncuH1iqu73_Mzs3yjkVn7uA&oh=00_AQWf7KbahKz-dIAXU5XRqQ-ml3RW5ffO0qmdVKEGttff9w&oe=6B23A1ED",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/825292497_1903890257256835_1800144723597962683_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=KXH5sBz6IFoQ7kNvwF7sS8v&_nc_oc=Ado6PFBkhtAMhjpNXFf4FbV2u8NJHZEbtz2g7TmfGZQ9I3z_z51CJH0PzrahtibOn08&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXJJGoMHg1YtP8teQqIuSm8qhLR74lhVG73K_apzYPbXg&oe=6B237EA4"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-29T12:20:15.200Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 67,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 68,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -107,16 +163,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQN1YcGzDdE10QCt7YfFVFBCtBF4-oZr04SpY4iP_p3pG2ZTW8WZ7MqsVOz0z8SzAmDIVIbdMus-vuJ6B0EZrDwTrXc8XrQt8FGSw_1Icg.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=7IDsZMpk6uUQ7kNvwGztzNB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjUxMzUwOTgxNTc4NTA4MiwiYXNzZXRfYWdlX2RheXMiOjc0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3DuaeVl3l3FRRVzVymGb-A51Xr4OfIqF-uy6zqkblrrBTIVMww9tjNYMxhdjmZhZuLCR86WxEhJimNPtCNuJJjEW5B4UOZHQPWGZz0ZR3kq7lEmqzoAsJSWrRo&oh=00_AQXHznIyTWyD9pTW83PjYXYYABBYfZESsiVKuu-qXT7NUA&oe=6B2269ED",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/825268070_1784384032584162_321709655017445618_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=45wkjhB5HJAQ7kNvwEbBvMB&_nc_oc=AdoUCrqxKKWLfTifvJvHbVe4ewmNB4a3o4Ya1cYAf4ZHMMXaQDhSzC2EOLwywNb-yk4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUTWqufxHrITf9u47rOr2fF9rJnbCtvh-hTheIyFEch5A&oe=6B2267C0"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQN1YcGzDdE10QCt7YfFVFBCtBF4-oZr04SpY4iP_p3pG2ZTW8WZ7MqsVOz0z8SzAmDIVIbdMus-vuJ6B0EZrDwTrXc8XrQt8FGSw_1Icg.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=7IDsZMpk6uUQ7kNvwE8QvQm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjUxMzUwOTgxNTc4NTA4MiwiYXNzZXRfYWdlX2RheXMiOjc1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5oF582cWK6Z0kOAT0AlK0uD_yEngjy0-NPaYbB4V_gdTQgbMoWVS_UVr0yYbyJtd2Qo6JLFwW820W-wHIj_ejo5A4LSyx1K19VAQF68az82nP9zM6tBurd7NdM&oh=00_AQUy3NOsct9jhrryc-Gj5aeyF_fhT8oTGHwd4M9SRAElKQ&oe=6B23832D",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/825268070_1784384032584162_321709655017445618_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=45wkjhB5HJAQ7kNvwEIMsXE&_nc_oc=Adqg-T61K99pJqhhFQpZkuRnb66AlYn0vKqFe9OfyAvacr0y5u5JYDU-cjINFFt754U&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQU6LKCLI4gOXE9SL5y6QUbK50I9VXJARI7EL_BUivwknQ&oe=6B238100"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-10-09T12:45:54.592Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 59,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 60,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -143,16 +199,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMVovt5vKcCyvYvcl3Z9KD7F90gdQZgkRFRfMQ67XEAUgsOvjTqpCa2e9TWEp2-BqqjJH_SDfzdgnfyfdgCPpy_CJ1HQC7OUySjuK5rlw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=tUQl63e0f-QQ7kNvwG2M3Gv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjEyNzE4NDEwMTIzMDcxOCwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6-n145IMZQrutxXwIQSkLE3j_hktOeU2gm9cL0JiGnMOCdCpwb56Fs_DTsgN5QQ_QS-yI2uCz1xtCsfeltyAyTeGW9GpLKX4cXY3-JUGkaC_tAXLEJjsn94h0E&oh=00_AQWzeuuABTHDNLjssVZMTovXVBAfULejCJEi9Z9iYb84Zg&oe=6B223703",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/811710850_1822854992403247_4584576449213578117_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jaLx58EBbzIQ7kNvwElpcpB&_nc_oc=AdojgGnhh2gOfDdT63j8I7SEcY3Q6Ud6qp1sRm8tiG3JxYKXQeN3QTUZYgNnrb2RXLQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXH-WSwzQC5lkNKxIseXH4b_DYEwtKCDImUsYUiRX0xCA&oe=6B2266B9"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMVovt5vKcCyvYvcl3Z9KD7F90gdQZgkRFRfMQ67XEAUgsOvjTqpCa2e9TWEp2-BqqjJH_SDfzdgnfyfdgCPpy_CJ1HQC7OUySjuK5rlw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=tUQl63e0f-QQ7kNvwFwhu4a&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjEyNzE4NDEwMTIzMDcxOCwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzgmQTBvRj2EBln95ZlkE-Ki0_nKYxBRqzJKggDBuhFT7aWtYsmo2c_VKaXTmA9MQJuWQPAw6u45g-xjxQueuCgxuQH80CdjFJzVbAEMQE2dAbQ4OuZBeEEHgCA&oh=00_AQWdmYio7vKFsZjgvVfM6bquco6S-8xL-rj48R8k1J0wLA&oe=6B238883",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/811710850_1822854992403247_4584576449213578117_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jaLx58EBbzIQ7kNvwFGWEIG&_nc_oc=AdpeJ5m4upCZzG5NWOj1ia8Jae-3-VBf_MvcOzEEjA8Fhx7MTWYjJhlrkimHO7By7Jw&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXH90cEDOWCWxK0LMmrzWp13bPRazWe65scQhfPy20eUA&oe=6B237FF9"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-25T11:23:00.337Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 73,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 74,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -189,19 +245,19 @@
       "adId": "3125694917600942",
       "startedRunningRaw": "Started running on Jun 30, 2026",
       "startedRunningOn": "2026-06-30",
-      "text": "Torriden, l'expertise skincare coréenne : des formules innovantes et effiaces, adaptées à tous les types de peau.\n🩵 Notre sérum Dive in est #1 en Corée\n🩵 -10% sur votre première commande\n🩵 Livraison offerte dès 49€\nTORRIDEN.FR\nSÉRUM PERFECTEUR DE PORES COLLAGÈNE CELLMAZING 30ml\nImpossible de trouver la page\nShop Now",
+      "text": "Torriden, l'expertise skincare coréenne : des formules innovantes et effiaces, adaptées à tous les types de peau.\n🩵 Notre sérum Dive in est #1 en Corée\n🩵 -10% sur votre première commande\n🩵 Livraison offerte dès 49€\nTORRIDEN.FR\nRoutine Collagène Cellmazing\nImpossible de trouver la page\nShop Now",
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/641407540_2155605738583277_7774291509150841415_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=l1_E2RFU058Q7kNvwHvh8ZF&_nc_oc=AdpZLeMpVbhoZ1brci6_-t7t8_ZkPXZtA_NATiRd70rSuyAoticYoaIrGTnEWhHMR-Q&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXoyO1dgyo79vaAaP_YrwGv_r6a1ZP3wi84KUfhcWTG4g&oe=6B2240B1"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/638641125_937989829175214_7015160207970913123_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=XFo52xRKk3UQ7kNvwFyFeFT&_nc_oc=AdoVUzjrqArEO17IhGSsTZUE-4meAEq4IldYBTq67wiYgN5yykYPbIfLxdOnA9Pd7kc&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUhEk7AUh63cF8y97ceNNpbd5jgHFNOauBFdJg99rB9lA&oe=6B23A6F0"
         }
       ],
       "pageName": "Torriden France",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-17T11:09:49.855Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 70,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 71,
       "notifiedAsWinner": true,
       "angles": [
         "Mechanisme/penetratie",
@@ -220,57 +276,6 @@
         }
       ]
     },
-    "1054486841027623": {
-      "adId": "1054486841027623",
-      "startedRunningRaw": "Started running on Dec 7, 2026",
-      "startedRunningOn": "2026-12-07",
-      "text": "EU transparency\n​",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/934546575_1479130904348234_8722002810333478113_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=43Q0oVro6sAQ7kNvwE6wS6N&_nc_oc=AdprOJrNUo-iv-ci3xAhvQP2-9NBNIiXbsxYSfvLSJzH-XnI2UyGsJpI2nwurCp1ioE&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQWhY0A6HaeK2u2usjslQOzy2oXZJQYTrbiVEGC0b4fLRw&oe=6B22378B"
-        },
-        {
-          "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/932564813_1441485987744145_4539793552586135384_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dlDX-CPub70Q7kNvwEGAg8O&_nc_oc=AdoDPxnj-UBaXnBG4p2o_9f04DVfomDRyd8dSdIodlToHyh-jJUZtfqCUiZmZTg_ufI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUTo1OJklG55Isw_qXAxvo-JvqCQWrJ7whcCw3W8KueRA&oe=6B226371"
-        }
-      ],
-      "pageName": "Piyonna",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-10T22:06:55.822Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 2,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "EU transparency",
-      "euReach": 255874,
-      "euCountries": [
-        "France",
-        "Italy"
-      ],
-      "euTopSegment": "Male 25-34 in Italy (48,456)",
-      "euTopCountries": [
-        {
-          "country": "Italy",
-          "reach": 259253
-        },
-        {
-          "country": "France",
-          "reach": 1883
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-10",
-          "reachPerDay": 66485
-        },
-        {
-          "date": "2026-12-11",
-          "reachPerDay": 65284
-        }
-      ]
-    },
     "989291353829029": {
       "adId": "989291353829029",
       "startedRunningRaw": "Started running on Jun 4, 2026",
@@ -279,51 +284,51 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/714931491_4322363881427223_4108313315280416494_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LlmoyDHM-PMQ7kNvwGix3GC&_nc_oc=Adr71U4efag--nUxYGLnbwIPVHUalqG-x0NxUyGokKlSw2T6FYOkmO5jkU0bt8qS_o0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQX4QmqEJZRrGl-x_cl2BhwWOYkqq5H0lXaoX4_JSWDQNg&oe=6B224CEC"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/714931491_4322363881427223_4108313315280416494_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LlmoyDHM-PMQ7kNvwHeMBbE&_nc_oc=Adq27m5z6-VqSvhV8mKeoXFZ5NpuSO-QE_p12fm0vkkNzaHbmj64I8IY6UtKgRsYpO8&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQU1zrocOPn69v5MQKaLoPCFIlhDVio8jPpy0lLDTgEpEg&oe=6B239E6C"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/714882066_1017710350935567_23868143789671722_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Az2dKOsA0F0Q7kNvwEP0XKS&_nc_oc=AdpyDeIbhymkB9ydV9v2Qdj82aNUT35yoYIezQ80nhXOceLHqQuP29uqE9eRa9XYRA4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQU3jyavI0hL-rgYeE_9HHVbeue_uuk4imPB9DT0bkHfYA&oe=6B223C8F"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/714882066_1017710350935567_23868143789671722_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=czGFOg6KvE8Q7kNvwExDyZw&_nc_oc=AdqQVhmoRXj5G-voPx8TnFQJHTIEIdWL_ObgZObuR4h2L93iDoeeFkYuirRuQSxmbyE&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXbnDsLbFI6wRE01IdNZZZPFUHYF4OBya2cpPoIjvv8bA&oe=6B238E0F"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/715477756_975682615330288_2710646210029726148_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5ItF0IkbO5oQ7kNvwF2_h4h&_nc_oc=AdoxV68y_XNMKzjCNbnXmhf1lrTt5CK4w4V-ZfDPRCFebjgNaVQAxbwDNEifVzsZEwQ&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQWwQhFfFV7uyCbLj9SL8KjaBvyRejoHKdbUWolSV4S6vQ&oe=6B225DCB"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/715477756_975682615330288_2710646210029726148_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5ItF0IkbO5oQ7kNvwG5lF1X&_nc_oc=Adrge5-afH5LytDRL0iV6SFdeflu7LHM3D_1TeqxuwqGxY_Hew0bMtPL7-QNjFJ2ay8&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWVH_hls4gp2g8xM3MA7GZ_18-rZmWcKqJD-w7d1PdlgA&oe=6B23770B"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/715060132_995454046209768_7754923414570592013_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ja-bxuI2WO4Q7kNvwGkflY1&_nc_oc=AdrFucTVK2kwrZ4ZO3BALpvTdDMAT1wKBjFvaNDDzLNk8avTwMlfZTtpZApIJ5JRIos&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUFXtomzEodALvvVmjJLkPx3Ri3GwbwibXQ4wM9uWkN0Q&oe=6B223D39"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/715060132_995454046209768_7754923414570592013_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ja-bxuI2WO4Q7kNvwEa1R67&_nc_oc=AdoaFfzaMiYGLdbfH9c9j5L-QPaXHkP7U3ESfJeIe2kcWw_HoXWjAqHpIU6v1XBtII4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVmKznlefeApfCKh11qrE5JOK-SWNfAh-qA-RXkB29-BA&oe=6B238EB9"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/715537406_1178956928629365_3200063105439177158_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sGm1PH6RofIQ7kNvwEPOFQe&_nc_oc=AdqYFQNChQgMN5a4VOPm5mBUKqcOLzGqyMjBuBFcxHuPltjP_eUXdXtVbJDFN3BFe3I&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVrhY1bXONuzqP0Pd2MfXWY4u71zXMkOXDKviOg6KctrA&oe=6B226EE6"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/715537406_1178956928629365_3200063105439177158_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sGm1PH6RofIQ7kNvwHTlCpc&_nc_oc=Adq1wcG4aw-JnhNCPZOu8btBPHjV9lmXrJo7UVc7IrSO-MDOPw5_Yz1NSkhY8TKu-8E&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXpNaYZV4JYV9GRHMKBSBzTpkQf_XdakGGj66zSuG9JbA&oe=6B238826"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/714898060_1002908082139337_4904555173567699598_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yjNe76ZfnxQQ7kNvwHkwd6u&_nc_oc=Adrwso5bmkhtbZl7UmGAQ_AZ3Ctc8f_Cr1-jC2WY3kHUi9rcRgJw9-XZeSAujM8cisc&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXUkAJQiDU71JdoSmT_UbrDVZwqPowGq4J1m8yLsAgeFQ&oe=6B223A09"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/714898060_1002908082139337_4904555173567699598_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yjNe76ZfnxQQ7kNvwGd2cHJ&_nc_oc=AdpFDXgRcaUml5hG-Ma0EfFx47IAa5K2GVzTP4k6DRFpAlo1QfF4mUuZMkDbrGsTCU8&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUGSaJ922QQvk_qwt97xPvXXXie83Hy3N76LRWrUdVzmw&oe=6B238B89"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/714918465_834635486388178_7337239036998568778_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GvDGCrQfeR4Q7kNvwGFpUUv&_nc_oc=Adp34AhUiBFQGEYGZyfqq4sqaYLmJOO1PApLX8DuvGCLb1dDrBeEwvbaP4dHqBTydUE&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVfl7aVPRtRKmA4zEnk1Mmar2ENAuJVravgnypLvGak8g&oe=6B22661D"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/714918465_834635486388178_7337239036998568778_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GvDGCrQfeR4Q7kNvwF1_cUA&_nc_oc=AdpXVreXgPdxpEq058G3w4IISuDsby3IylLIj5FM0vfRcbKyqo4KgSGigbygoEk3IlA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUr3dfGToA24JzWjdMcXwRLlQ70_QEgZKxHyikK7kN4Pg&oe=6B237F5D"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/714600944_1006180955702850_6370785911849379446_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wX9ieKQwTZEQ7kNvwHu5QE4&_nc_oc=Adq9h7j3AYYkmNAcq1ZtPbp_lhkZ_uH4sJy9_LwsKmHcFZU0m-dqo9XY8fIrdr_tGkc&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVg6pp2X1o7XD690Urf21RskUByggE9PBXEoSmW9brsWA&oe=6B224BB8"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/714600944_1006180955702850_6370785911849379446_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HAsSwMtQTZ0Q7kNvwEYLIVo&_nc_oc=AdrgKC-5keRhO2rSO2z7fk34AfegMm2gr-IsEGeKy0Z07YX0g_uPNNQYcAyQbNcswf4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXeiGadminx2UiWHPUNN6oKCHtMrOQMzILfIsNlVi-UNw&oe=6B239D38"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/716390258_1797090648319619_5702483742230207065_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iED8lVJGD98Q7kNvwGuRQdm&_nc_oc=AdqcJat1ScxpE5-mm0WS8kT664zUHeychiua_kNDcAG9O6SVIWgMz9s5xohW10cA2Kk&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQU1TIRE4iw090iw477T3thtXIkInDOX2qD3L6OareEbTA&oe=6B223FA8"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/716390258_1797090648319619_5702483742230207065_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iED8lVJGD98Q7kNvwH5WO3i&_nc_oc=AdpLHYOg6G16oUTCf3LvL-Bliu6FBQQnDGFOieFaFYjqOXKYt7J7kpmVbIowkjhXDJY&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVI1uoqoXNfexOqDT-iuc2BmU_Oxk25G9UGhqBBFgQfnQ&oe=6B239128"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/717235752_1415216030343883_7363207485750902873_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sVxYXgw_tj0Q7kNvwGt5Enl&_nc_oc=AdoYxkPzIH_vIcnUWPyv9RAwLplZvUff2khviH_lMi8W0LN2S4IFavS7MO-_rKCg19g&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXCA4QYC3dguWsvTRp1Tc0GqhM130DhKUAucRtLD5Z6vg&oe=6B223FA7"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/717235752_1415216030343883_7363207485750902873_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sVxYXgw_tj0Q7kNvwGxg_vB&_nc_oc=Adq5VBNDvWxUNsP6Tcu5FrG9alP8DDh7WMSCWb53v9paot5WYS7mGp-baGE-6b4jr-A&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQV1z73j4lCqaNUEehtLOaWEMOgxbOgH-UyS-xsbW0fQ2A&oe=6B239127"
         }
       ],
       "pageName": "KaiJoe",
       "adLibraryUrl": null,
       "active": false,
       "firstSeenAt": "2026-09-17T11:09:49.855Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 85,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 86,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "✨ Your Brand, Your Formula, Your Rules.",
@@ -344,6 +349,48 @@
         }
       ]
     },
+    "1188107240521675": {
+      "adId": "1188107240521675",
+      "startedRunningRaw": "Started running on Dec 10, 2026",
+      "startedRunningOn": "2026-12-10",
+      "text": "POV: you shampooed TWICE and your scalp still smells… 😭\n\nMeet your new K-haircare duo from lilyeve:\n🧡 Grow:Turn 3D Volume Shampoo\nFor a refreshed scalp and fuller, stronger-looking hair.\n🩷 Grow:Turn Pink Collagen Capsule Ampoule\nCollagen + Caffeine + Peptides for scalp care and healthy-looking hair.\n\nBecause good hair days start with scalp care! ✨\n\n🛍️ Shop at dodoskin.com | Link in bio!\n\n#dodoskin #lilyeve #kbeauty #khaircare #scalpcare #haircareroutine #koreanhaircare #haircaretips #relatable #haircaretok #viralhaircare #trendingreels\n0:00 / 0:22\nINSTAGRAM.COM\nDodoskin\nVisit Instagram profile",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQPPFegZuejKE5f4QG3W67-fp2vj2wS_f3b3dFAzBUZj-IsPm-pcRxrMJ3TbSSQtY1J3JmMLOY_14BuVVAqTa12iJp52rJG7gVxoTe_v_A.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=Q5htWqwMNOcQ7kNvwGPhUXu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyMTI1MDA2NzMxNDY4NDgxLCJhc3NldF9hZ2VfZGF5cyI6MywidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjIyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4quN5krFzL19iYkSGfEOBy15g6RGGVrMiCz2DMZsdcma5_bk3arymKgBeeT6nPEsDUYx87ZekjC0lnSiGn37bBz1M8dn2t105TffyIxm9EO0a3QN55BALhiuG0&oh=00_AQWeclJNXFBMXIYbam85Pwb_u67pQNBRhh3oA7c5v1cCEA&oe=6B2398CE",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/934773148_1025953127238975_3341498730666691754_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Lgx6FliJYTwQ7kNvwHlNRZD&_nc_oc=Adry5Kkefz7QNXqI2Z748IygUjBEurvYIMnn9d76xIXItws39xMFbbVSycgo-kw7rFo&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUwEa5uKkmXSVyuSCxZNMh31g2BDSBXUcodm86ptT-zYw&oe=6B237C56"
+        }
+      ],
+      "pageName": "Dodoskin",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-12T21:44:06.485Z",
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 1,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "POV: you shampooed TWICE and your scalp still smells…",
+      "euReach": 1,
+      "euCountries": [
+        "Finland",
+        "France",
+        "Germany",
+        "Spain"
+      ],
+      "euTopSegment": "Female 18-24 in France (1)",
+      "euTopCountries": [
+        {
+          "country": "France",
+          "reach": 1
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-12",
+          "reachPerDay": 0.5
+        }
+      ]
+    },
     "3591746301001433": {
       "adId": "3591746301001433",
       "startedRunningRaw": "Started running on Sep 18, 2026",
@@ -352,16 +399,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMEtf5xdgLsWNtoqUt3jmKFYKclJULgmOHHaTlvqOBHFa6NOIc4avH3ampuD_P_liNkcLRgjB-Hm7n1jYoR_J5IH2m_gn5GbvPBFnJYdg.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=VWwjIQCm_GIQ7kNvwHLt0iT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjIxNjU2MTk5MjI1NzQ0OCwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_0jTR61lQMku92w65Yk12n7Zm4VjFTjojv5pdPfesftI9FIMmKThtxz2OMFd8VDgsP_QWnzf4U6AKi-t2U05KDoUSQrRpNrzISfSGqs-4CyKUltOTUjJ1DXywI&oh=00_AQUaqCdavTqLz2rtntcUWqS9P6IaYrcm5lWQShSN3eHAVA&oe=6B225B27",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/814714053_868860506312745_6654074189730949043_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nukcMqBrs_cQ7kNvwFYoPw5&_nc_oc=AdreO79yto8RQ_NVhoUExS38LSz1Hr7BV76GQOOMO9XxPW0MATOD6bjeP4G0GPzcZiw&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUwlCPc_Y1XLTIh80AVTBTgWcPgNWxUx3ScTyzn2odoSg&oe=6B225EBE"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMEtf5xdgLsWNtoqUt3jmKFYKclJULgmOHHaTlvqOBHFa6NOIc4avH3ampuD_P_liNkcLRgjB-Hm7n1jYoR_J5IH2m_gn5GbvPBFnJYdg.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=VWwjIQCm_GIQ7kNvwEsc9KV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjIxNjU2MTk5MjI1NzQ0OCwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw4biLqRirldBpfRr-6EXnbjvvHVu0xZ5jcCdxH-b7vLPJdE8SdjsSmkdkh9inYHgMw0_dcgmYrtNS6vnuuHG2tITnxv0NawfolZZGU7Ksf0GfQoEOfPuDgWJXs&oh=00_AQWOu2YfevxSL9qgJplyo9XBxmDMFEfa4FOUsXRJK_-4pg&oe=6B23ACA7",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/814714053_868860506312745_6654074189730949043_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nukcMqBrs_cQ7kNvwF7H_Fo&_nc_oc=AdrCTgvZdcxH-80QHgK41tMCN_SStbv21_Lh-hWVaMGNAblKcL7_s9WDM4lSEM6OPv8&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUqxfxzCYOebu177GG1sx1cZ6i0QYTFNjH0U64zyi8FSw&oe=6B2377FE"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-21T12:15:41.746Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 77,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 78,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -403,35 +450,35 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/920315561_4855927504636254_5171223995163414850_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=a8eV-pzogsQQ7kNvwFwMr4b&_nc_oc=Adrg9haBV5d6ipn7WvF0desvoWEnvZX5arQqgoxqIiIYwGnUmwieeKB-Qnm_7THa3OQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUSjjpx1u4V2tuVYcV3fnLGC0o7jDawp7Alz-L16gNgfA&oe=6B2258D9"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/920315561_4855927504636254_5171223995163414850_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=a8eV-pzogsQQ7kNvwFZiXt9&_nc_oc=AdoRGQe1lOMqj8OFgaFdDwHejKpYWsUeX1YlZg3xllRMpp0V0StvOihK5AG19zftsQo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQU7vmeRboU-iUfdgtg0SWQs-EWHDLUg1pXlSPKRxN3Rzw&oe=6B23AA59"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/915017470_2551574165341079_3105192678894606927_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LwKI6AY-ZKsQ7kNvwHxiW60&_nc_oc=AdqmPIkL1332wtw2F8Q4KcXinV8KCcwwrvvutLxU6BkIZRKjP72CDBOHdcnAR8ik22k&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVoc85Ij9MNRPl5CTQhDxx0W5-6X9LXRHRjWDX3LrlUqQ&oe=6B224B00"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/915017470_2551574165341079_3105192678894606927_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LwKI6AY-ZKsQ7kNvwHQB8pM&_nc_oc=AdrJV_ztmF_dZ7P__a8ebzopqU6pNr-d_Uscg6rE_CDauja3wdjcnPXO14xIJ35EwX4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXawDQcII5-TrjQj4_-sS8gGhV0tkJjFyGNk-NKj5KeuA&oe=6B239C80"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/913934844_1122633520378260_4722684901366554014_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=e5B74uU68uQQ7kNvwHhgz9K&_nc_oc=AdrylIiLJLvMZIdHC1s5ASmZPr2CiNgG2SroS51oUoScqNkMXpmKTiPBdit5L_UCKa4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVTDmdHlqhvTgjXjNN9tEl9ILAYyUFd6UuM25tNtJzmdQ&oe=6B22698B"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/913934844_1122633520378260_4722684901366554014_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PE6uKdjP1_MQ7kNvwHFlUt0&_nc_oc=AdqxXh782ud_dQWoLwKm0wZ9oNvuOfU-LH2KubTEIProrCloj171EJA2CKBe1TrRx7c&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWGrBasEOzB4XyY8Nl_BsDR69p4iDqioFPgPopNlpwhpQ&oe=6B2382CB"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/912554958_1867897307676086_2957309897771884634_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-qmpxM9Cs6EQ7kNvwHcFgcN&_nc_oc=Adpj8kG5-gceA8I5t2llMSNaIz0T3xVufKh573_LBIaxaAp9Ad8BHeOCKutI3MdXeN0&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQX-x4ya9KJ457yd6EwPLPDEnoBr6L-nwUuAwVtirTST7w&oe=6B226250"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/912554958_1867897307676086_2957309897771884634_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JU3SVeKAk0cQ7kNvwFjE_pW&_nc_oc=Adp2DAiMQVjAa8ZdpOU5xsILoYUSBrZZovYyX-O43jxcuG9Iyy_haXQP0FCET_ZZlCM&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWg6uTCehIxSX_NdbPNxaetH534TmRV_QY3v3mw78c-cg&oe=6B237B90"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/911713962_5270875376384532_2709652736167472037_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=X70U1ntOWJIQ7kNvwE2eeXC&_nc_oc=AdrKGeTTOXFRrHs-3L-Ag_1-7YCJkmupBOq4PY4ulFXVW5ln1wEpmuOe59Ut5-RElYs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVGOje3osHZDJuxhMl8FcZlccBxo7D745YOXRX7sqoy8A&oe=6B226CB9"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/911713962_5270875376384532_2709652736167472037_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LLCxJ__BcvUQ7kNvwEdfnwe&_nc_oc=Adr7aEnnlpP_cQN11tjG6nvemrjJcOmMnUP9pDZtTpAxaaX5UOBPCflR9Q7tZNiiQUc&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUqGiNV5f9xtSe7SfKYO-7C97LNMHSnIOtqHLrcyvUZaQ&oe=6B2385F9"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/923020436_1786120422474083_2042139693234420121_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-2L2HlYlJi8Q7kNvwGZt9i1&_nc_oc=Adq6dkvX6pmMZPaM4vyLuxCqZlJOkvmilzwu6qkXp1XRXjke5OIaOqnGqC7QuP0DlU0&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUQm1cheZVy3TGPpean3oRliMbR8Gc06ZwFFazWpHJOkg&oe=6B224C59"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/923020436_1786120422474083_2042139693234420121_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PLclyw7refMQ7kNvwGXBu-h&_nc_oc=Ado3s4s3I8BNoLDXV-nWR34Whe0Y578ZaTm3Ewz9wTkwPOjFYxNwKwWuOR50al3t-b8&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVTyccHh_s2K-8X29FVMmWNc14YKGDqof_Gf4vUxHE15Q&oe=6B239DD9"
         }
       ],
       "pageName": "Future Bright Dermatology, P.C.",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-26T16:33:05.899Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 7,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 8,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "INSTAGRAM.COM",
@@ -467,42 +514,6 @@
         }
       ]
     },
-    "1575762694303005": {
-      "adId": "1575762694303005",
-      "startedRunningRaw": "Started running on Sep 23, 2026",
-      "startedRunningOn": "2026-09-23",
-      "text": "Le Botox coûte 600 € et disparaît en 3 mois. Ceci coûte une fraction du prix et se fait à la maison.\n\nL'Ampoule KLEAR Deep Collagen utilise de vrais fils de peptides de soie dorée coréens qui fondent dans votre peau et la raffermissent de l'intérieur. Le collagène de très faible poids moléculaire pénètre en profondeur pour reconstruire l'élasticité perdue, tandis que le Volufiline comble les joues creuses et l'ovale du visage relâché.\n\nDès la première utilisation, votre peau paraît plus ferme, liftée, et des années plus jeune. Sans aiguilles. Sans rendez-vous. Sans temps de récupération.\n\nUn acheté, un offert aujourd'hui. Annulez le Botox. Prenez ceci à la place.\n0:00 / 1:31\nKLEARLABS.CO\nRaffermit la peau relâchée en 2 minutes\nShop now",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPDSARqqlxd6daLV4X78PgPM76p4LtM-L1YAeCUKSbLXJLYuPZjY4MVgGhiVIeTv_dX4WOuV1x9BbjDlKFsWjdXeLV6CweMnaI-s5EPJA.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=w4tVBdTmlU8Q7kNvwG1m1-7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTc5OTE4MjM5NDQxNTQzNywiYXNzZXRfYWdlX2RheXMiOjc5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U01yAzwdOLtzcKJSM5Tp_5SrI_2Mlg58M68F4t7XGXOaHh1seM6sWlsI3T8BKnJov9Zs34jAuSjCBfEW_1e8NAPIL2SkVrOQ0C1UJumHLbXbMAm1e7mXo443GcE&oh=00_AQU8QTUbFFr9fbSFgVKjCMzp8cae7cWSKXARokor-anHRg&oe=6B226C13",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/821665097_2517121522147483_9218899990994574569_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iM6dtz9r-e8Q7kNvwEfWw5g&_nc_oc=AdotRkdE9ty5rpvcnwyyU1QFMrHEodfb0LFvIBKXMAuLVJvrAGpWaGW8GxOmdh9Xv_0&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUOxNeXEBJ9iGMpmL6pksesGA6XTuGvsDixzWateoS86Q&oe=6B22470B"
-        }
-      ],
-      "pageName": "Korean Daily Insider",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-10-01T12:38:54.618Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 30,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking",
-        "Mechanisme/penetratie"
-      ],
-      "hook": "Le Botox coûte 600 € et disparaît en 3 mois.",
-      "euReach": 4768,
-      "euCountries": [
-        "France"
-      ],
-      "euTopSegment": "Female 65+ in France (1,628)",
-      "euTopCountries": [
-        {
-          "country": "France",
-          "reach": 4799
-        }
-      ]
-    },
     "2071363726702038": {
       "adId": "2071363726702038",
       "startedRunningRaw": "Started running on Nov 25, 2026",
@@ -511,16 +522,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMs_hP_YQlI5uauBc3RQNPOPfkwNXeXkZtliYcj0cUZGpuNAAw1I2GZe8-QSxI5Gh3aeGE5Riv1YIKHSb8M4mrM04FhJUGuvr2sIZZztA.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=Fk95kGXcajQQ7kNvwFQSU-i&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjk3MzMxNTE2ODk2NTQ0ODgsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjUwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U66PM_ERbZEpKWJ-wFGHRcI9jYVuuhftJZH_RV5zqhCslDGuzO3yHVx0VVNDAX5sXllhkbEiYFoO_ADPrvonkeFXpJF2Hvc1N0caKkoRBye549fX_4iYd0y65gw&oh=00_AQV7iIF8lUbbYTHecIXsZhF8pbXakvbQ5--lPTQ2fjom5Q&oe=6B224E27",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/923706400_1365403118935631_5451951790640777419_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=29-2sPxEBp4Q7kNvwEbhySB&_nc_oc=AdoAScwF1r0MH1HFKbZ33OPxakY1QtmBKR9jYVE1Dqh_ejzW4xFKSjPZagcrb6psRRA&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXQJoAjzev-DpSgMfS0feScykTzqlLgSvMd82Ug8fdm9Q&oe=6B225948"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMs_hP_YQlI5uauBc3RQNPOPfkwNXeXkZtliYcj0cUZGpuNAAw1I2GZe8-QSxI5Gh3aeGE5Riv1YIKHSb8M4mrM04FhJUGuvr2sIZZztA.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=Fk95kGXcajQQ7kNvwFiVwJN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjk3MzMxNTE2ODk2NTQ0ODgsImFzc2V0X2FnZV9kYXlzIjoxNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjUwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_5xL0FqHnCKoBUkTayGZiq-ijXKxpJhyexN44XC77nM3Q4vrN6W6xjH7kNAA6PjhsNZXzJNw1Q5SIEd5zXbdbFtc3x6s2JtgJ4DqUuZj4T3tw9txsKRD-nttCU&oh=00_AQWRKC9GTPyRK5-Knc89hC8o0kZkDmuZmcbrqM2j-hWkyg&oe=6B239FA7",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/923706400_1365403118935631_5451951790640777419_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=E7voVB8hCK4Q7kNvwGcLsWw&_nc_oc=AdqGcB1yS31Pe9_6Evd4DS5q2XwOT6H27M2Ceb2XHoT3GtLgBq3dNDvgHaLJ8nlQe6A&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQW9qiYhxIJ7tObtmQDvFyzCayow4FGYx1m66ARS3US9Fw&oe=6B23AAC8"
         }
       ],
       "pageName": "Mia Riley",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-30T18:38:46.356Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 11,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 12,
       "notifiedAsWinner": true,
       "angles": [
         "Cadeau/bundel-framing"
@@ -582,6 +593,42 @@
         }
       ]
     },
+    "1575762694303005": {
+      "adId": "1575762694303005",
+      "startedRunningRaw": "Started running on Sep 23, 2026",
+      "startedRunningOn": "2026-09-23",
+      "text": "Le Botox coûte 600 € et disparaît en 3 mois. Ceci coûte une fraction du prix et se fait à la maison.\n\nL'Ampoule KLEAR Deep Collagen utilise de vrais fils de peptides de soie dorée coréens qui fondent dans votre peau et la raffermissent de l'intérieur. Le collagène de très faible poids moléculaire pénètre en profondeur pour reconstruire l'élasticité perdue, tandis que le Volufiline comble les joues creuses et l'ovale du visage relâché.\n\nDès la première utilisation, votre peau paraît plus ferme, liftée, et des années plus jeune. Sans aiguilles. Sans rendez-vous. Sans temps de récupération.\n\nUn acheté, un offert aujourd'hui. Annulez le Botox. Prenez ceci à la place.\n0:00 / 1:31\nKLEARLABS.CO\nRaffermit la peau relâchée en 2 minutes\nShop now",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPDSARqqlxd6daLV4X78PgPM76p4LtM-L1YAeCUKSbLXJLYuPZjY4MVgGhiVIeTv_dX4WOuV1x9BbjDlKFsWjdXeLV6CweMnaI-s5EPJA.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=w4tVBdTmlU8Q7kNvwHfuohq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTc5OTE4MjM5NDQxNTQzNywiYXNzZXRfYWdlX2RheXMiOjgwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_uPbDX7CpsZB6Vp6nrZYMHH8DcAjvyDiu4xPSXdtqot3VAdNOXgpuVRf5tGuTMP3aNn0qDQNFUWPTPNsmbycrAn6Alqk9NWT5kSWXMSxAdc42FE8FgzHQQdgU8&oh=00_AQXhcFcyjZPawfkPwCAlJehbS4SY0mNKjOkllLL55MY0Aw&oe=6B238553",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/821665097_2517121522147483_9218899990994574569_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iM6dtz9r-e8Q7kNvwFr3US1&_nc_oc=AdprCTTCETcULbHhNc1ZHMfHIBuXTCvZ3YKlSt_DS6Vy4KzoJn5TOmL7b67y5k17o_0&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVHRAra-naYbbONU61ggnElhb0WMvdJELqkLt0l45gZyQ&oe=6B23988B"
+        }
+      ],
+      "pageName": "Korean Daily Insider",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-10-01T12:38:54.618Z",
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 31,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking",
+        "Mechanisme/penetratie"
+      ],
+      "hook": "Le Botox coûte 600 € et disparaît en 3 mois.",
+      "euReach": 4768,
+      "euCountries": [
+        "France"
+      ],
+      "euTopSegment": "Female 65+ in France (1,628)",
+      "euTopCountries": [
+        {
+          "country": "France",
+          "reach": 4799
+        }
+      ]
+    },
     "1694003165651023": {
       "adId": "1694003165651023",
       "startedRunningRaw": "Started running on Sep 18, 2026",
@@ -590,16 +637,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMjWs6Y9KeEInxJ1QK4uFfcvyrq1Gfx8ir-Pp3OJZvZBHNOv2w8eblF781E4U2at3GD56jUS0S2F8UCO8SRZ_RL37touGqjcKdGLMFsqA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=PNy73CLGjEAQ7kNvwF0xTja&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTYwMzEyNDQ2NDAxNzEyLCJhc3NldF9hZ2VfZGF5cyI6ODQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyKTzitdnH1MZSFUjUmBHRCiXO7Qe6cwsuFvU6YVBUnWmj2tGtSUn7EeNo_OANsiKrTkmLtUH3rWRAk42l0d-GGplyULJzQdldgPsgr2P7ugyz-LZ14-5SNIN5A&oh=00_AQWgeOwgRp6FKsDLABgxgyxLAYm6psIPSyzSVfToW7hhXw&oe=6B22661D",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/796638757_2637363286744819_2397985658844477788_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=cKBP1btkAlAQ7kNvwH9r569&_nc_oc=Adp-5AqQvpKWax3w-wL6cduiIcXhJ_ikhQOB605ojljq5jHycusWNY51GCX4g05epEE&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQWtc2wQwd48CO_lpFaKdA6YjLt5yol54OzS70axmWr_3Q&oe=6B226BE9"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMjWs6Y9KeEInxJ1QK4uFfcvyrq1Gfx8ir-Pp3OJZvZBHNOv2w8eblF781E4U2at3GD56jUS0S2F8UCO8SRZ_RL37touGqjcKdGLMFsqA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=Ypgq6JP8P0AQ7kNvwFChbkP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTYwMzEyNDQ2NDAxNzEyLCJhc3NldF9hZ2VfZGF5cyI6ODUsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8jSLwDWYbI02wWVmQFEDVIRw7Iif2xb33LDrfB5Mb-8ApGICXGr0t0hPdWhNaWAMmfG2Nky64rHwWfG1CGiEuYOUmHVfgxnTArizA_lKLlHCy7xFNzjyieKsfs&oh=00_AQU8nsOPOgLrTx1XI55CYJkVvWGI39ope-g10U8yY--wsA&oe=6B237F5D",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/796638757_2637363286744819_2397985658844477788_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=i_2yDgwSqTgQ7kNvwE20vyE&_nc_oc=AdrRqALqs9GFu8zakC4d8FO0OfDh_X34kwaVvMbQHqonXryzJMgmbMFirNJbZHk8Qq0&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXobw84F4943M1p_aBm8UCLu8LPT4eLBN1An6qe9ieEAQ&oe=6B238529"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-25T11:23:00.337Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 57,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 58,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -640,15 +687,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/913534073_2340136286829557_1796842767499860401_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=g_7Y5P2iDVQQ7kNvwEOJqjR&_nc_oc=AdqRSU2xNjlj1jjpqWeKpIEEytcFKLF4AIzYpLpmoz2U6U3M9MZrKnkDjalz7mdOGq0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUs_6TD3D31zMUEx3prsrKbR9UdW1PcMJEQhYg97HymiQ&oe=6B223B3B"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/913534073_2340136286829557_1796842767499860401_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3HGHA2JLvpkQ7kNvwG5Of8_&_nc_oc=AdpnWcjD3dQy8Hm53SjQ_MXqIpp-Vc8AJbc19SSHtGSDkFmsZHayZE2EpZISceIwpBA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWv2VB_bCi8qNOCUojPEflcsGp5oZr7csh3KU28PEJUpA&oe=6B238CBB"
         }
       ],
       "pageName": "Piyonna",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-23T17:36:17.231Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 18,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 19,
       "notifiedAsWinner": true,
       "angles": [
         "Cadeau/bundel-framing",
@@ -691,6 +738,52 @@
         }
       ]
     },
+    "3408332489339389": {
+      "adId": "3408332489339389",
+      "startedRunningRaw": "Started running on Nov 26, 2026",
+      "startedRunningOn": "2026-11-26",
+      "text": "✨ Retrouvez vos marques K-Beauty préférées : Beauty of Joseon, COSRX, Anua, Medicube et bien d'autres !\n\n🇫🇷 Stock en France — Aucun frais de douane\n⚡ Expédition en 24 h | 🎁 Livraison offerte dès 40 € d'achat\n👇 Glissez pour découvrir notre sélection et révéler votre teint « Glass skin » !\nPRETTYSKIN.FR\nAXIS-Y - Dark Spot Correcting Glow Serum\nShop Now",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/857601942_4422008204732100_5427793677876656839_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YRfCfb-baloQ7kNvwFq0S_V&_nc_oc=AdqxMLUOHr2cCELlOK38HDD7xUect1WNQx8byRVhODA1OS06AO3R3Y9RoZ5xBh1uiNA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXDX4xEiq-9VmpJsfeuzDafhXgRcZRaCOFbB20fwHROfA&oe=6B237839"
+        }
+      ],
+      "pageName": "PrettySkin France",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-11-30T18:38:46.356Z",
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 12,
+      "notifiedAsWinner": true,
+      "angles": [],
+      "hook": "✨ Retrouvez vos marques K-Beauty préférées : Beauty of Joseon, COSRX, Anua, Medicube et bien d'autres !",
+      "euReach": 8370,
+      "euCountries": [
+        "France"
+      ],
+      "euTopSegment": "Female 35-44 in France (2,415)",
+      "euTopCountries": [
+        {
+          "country": "France",
+          "reach": 8256
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-11-30",
+          "reachPerDay": 1550.75
+        },
+        {
+          "date": "2026-12-02",
+          "reachPerDay": 1244
+        },
+        {
+          "date": "2026-12-03",
+          "reachPerDay": 1179.4285714285713
+        }
+      ]
+    },
     "2198864694339803": {
       "adId": "2198864694339803",
       "startedRunningRaw": "Started running on Nov 17, 2026",
@@ -699,15 +792,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/797672430_1019422524480516_3303132738820794320_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=tTUBHUeqpCEQ7kNvwFV5-ND&_nc_oc=AdqrOOk6giy8Zx7mRSD-8WLrTE8iesZ9gTZZh4VnVW9JbmTQAZrwsjBy4eCStzlLu4I&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQX5kl8eOS-nT3valga3W9fahXRsZAULKpnlTakGsW1sLA&oe=6B225456"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/797672430_1019422524480516_3303132738820794320_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=tTUBHUeqpCEQ7kNvwFDYyQ5&_nc_oc=AdoJw61Frq67ZDldsMVKQuiGlhmSz7pJJ4IksVuUND3BxufCrlCOa4janauELTeqpeI&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVSh8DXMyh1FeQ55jADL67vaUMCKxmy21On_ftibqXy4w&oe=6B23A5D6"
         }
       ],
       "pageName": "Korean Skin Therapy",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-28T15:12:06.706Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 13,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 14,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
@@ -756,52 +849,6 @@
         }
       ]
     },
-    "3408332489339389": {
-      "adId": "3408332489339389",
-      "startedRunningRaw": "Started running on Nov 26, 2026",
-      "startedRunningOn": "2026-11-26",
-      "text": "✨ Retrouvez vos marques K-Beauty préférées : Beauty of Joseon, COSRX, Anua, Medicube et bien d'autres !\n\n🇫🇷 Stock en France — Aucun frais de douane\n⚡ Expédition en 24 h | 🎁 Livraison offerte dès 40 € d'achat\n👇 Glissez pour découvrir notre sélection et révéler votre teint « Glass skin » !\nPRETTYSKIN.FR\nI'm From - Rice Toner\nShop Now",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/854932982_4499222076984265_4469257296681305202_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ne18pxRXxU4Q7kNvwHy-_b1&_nc_oc=Ado_N15R1EoINBk_3PNycPCs7XTpseE0wtgKEmObS_UXh5DalE4EWE8RxEfcwgT4SqM&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUayOr6Jm6JGd_HBN_C-c50gPs33jaAKULqT8UhqI0kRA&oe=6B2238E7"
-        }
-      ],
-      "pageName": "PrettySkin France",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-11-30T18:38:46.356Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 11,
-      "notifiedAsWinner": true,
-      "angles": [],
-      "hook": "✨ Retrouvez vos marques K-Beauty préférées : Beauty of Joseon, COSRX, Anua, Medicube et bien d'autres !",
-      "euReach": 8370,
-      "euCountries": [
-        "France"
-      ],
-      "euTopSegment": "Female 35-44 in France (2,415)",
-      "euTopCountries": [
-        {
-          "country": "France",
-          "reach": 8256
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-11-30",
-          "reachPerDay": 1550.75
-        },
-        {
-          "date": "2026-12-02",
-          "reachPerDay": 1244
-        },
-        {
-          "date": "2026-12-03",
-          "reachPerDay": 1179.4285714285713
-        }
-      ]
-    },
     "1119297667531410": {
       "adId": "1119297667531410",
       "startedRunningRaw": "Started running on Nov 19, 2026",
@@ -810,16 +857,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOEi6lsmJV9IesgKv3Z5CZS-9PJSg327KmbQiaPgIVjkC6y4zd7NbxWaXizhnhvqulVmP9RTEJoXXuhrXvT12HUIZkRKaBpUokWVH0PtQ.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=kXMVYHy5Z0MQ7kNvwEeAYaK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjM2NTM2NTY0NzYyMTc3MSwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTk4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9-5FBVsaokvjxGKUVuyLb0kEHOU5QxWY0509VHbDIqGDtpjGl7A76VTkuDj94miCzO9l61DUMJouM_7tqbcUMBfA0XXF-E2N8kPJ9TF_D6jZFQUPZK_TojdRpc&oh=00_AQVMkBYA3Z30y3ME162N2IvYaEGn12YgqSJWRxldgSp2bw&oe=6B22693F",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/914512635_1085601591147889_6644200082802948157_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=biwiplKJoxcQ7kNvwEFaYoq&_nc_oc=AdpXJA1HYS5CP3x97Rx-lsWwdU2oT4va7zYYOjGgoP0Jm3vhi6DhtBQCl4y6ly9cuEY&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQW4vxeLW_TGbwegVwpQRYHjrjY-KnI--fGV-fVBZLUefQ&oe=6B224C08"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOEi6lsmJV9IesgKv3Z5CZS-9PJSg327KmbQiaPgIVjkC6y4zd7NbxWaXizhnhvqulVmP9RTEJoXXuhrXvT12HUIZkRKaBpUokWVH0PtQ.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=ckMC9qDKM_EQ7kNvwFZFIbc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjM2NTM2NTY0NzYyMTc3MSwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTk4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0lI1fTCf6rPi5lYnqd3PhtoGNasejEX41gQ1UHY7mhVVEGN2EmI7WpRDvLFY9sWD4keaEE-j9qVJsoHfUJ9HP1qy8GzFVvqBEIj-bDDhhtuet-LMrFXOpI4rOs&oh=00_AQUGOqWbcgABenUuw1wZNNHSQYgWasIskTPvzgCvyLH0Yg&oe=6B23827F",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/914512635_1085601591147889_6644200082802948157_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kycxEsxo7mIQ7kNvwFlJuuF&_nc_oc=AdrPIuQ87eLBEK-5nvONYEAAuh38sZBKkB7Kyh_jzQyUC7teIGLwgJmFt3EYdMeMxyc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUW8wt_oJEyBIVR-m8i7SkD71XskNW-Hnz80TI2XmBAWg&oe=6B239D88"
         }
       ],
       "pageName": "Mia Riley",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-06T15:22:40.198Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 6,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 7,
       "notifiedAsWinner": true,
       "angles": [
         "Cadeau/bundel-framing"
@@ -875,16 +922,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPF3QTTCQwb2whAydT-DZp2RTbLwRbOATAY1B92lT6BYh-2eWGj9osNS1OpSjqKx8maqHx6Lm0koCqHavXr_h4oGyL3wNvlDwh_nI4qFw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=oiKJkQT8h0EQ7kNvwEGe4Gx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTQxMTEzNDI5MDU4MjAwLCJhc3NldF9hZ2VfZGF5cyI6NzksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8n2faup9CJA0RiiBPloxPlU0gLrwOY3yT0INqkWCrA2XtGse5zgGEOE6ND1-doT-2hEQdRzXrruhHEzkQ4fVxSU_iEC-PeU5XFW9myC-ApTesTYjoZrKGyqvxI&oh=00_AQW0RE6OdwoDMjZYG6WB8ExFZgVImT2FMogybXOvnKnShA&oe=6B22614B",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/819966907_3289943827877059_7848443034793290293_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Lw6TYXdL5PIQ7kNvwGlzlVa&_nc_oc=AdrFwoSQg6tRUrJVzQbrMef3YOQz4yyinX3qcSjAevb8LA4mSCsS5cENZ6J1XDoQ-7U&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVE2LJpRYeEbvYa1dTJuA3htv4V6jIYOqKH5CZG7H4a8g&oe=6B22499C"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPF3QTTCQwb2whAydT-DZp2RTbLwRbOATAY1B92lT6BYh-2eWGj9osNS1OpSjqKx8maqHx6Lm0koCqHavXr_h4oGyL3wNvlDwh_nI4qFw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=U0yx8yxQ78MQ7kNvwHvaWrO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTQxMTEzNDI5MDU4MjAwLCJhc3NldF9hZ2VfZGF5cyI6ODAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5yQKCIMi1jjKGerBqnArsatTA9I329AwYLVS16joHSMjBLLwERYf2k-Wchpu6cZrwXSMl58BMpjInZqKIumFRpeDnxg7pTeAMvcq0Mf4ZrNRNDxRf5ePEw052s&oh=00_AQWzfpWoog4JtOJjo2KujtAY776_geUqm88mYCZcDyoYVg&oe=6B237A8B",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/819966907_3289943827877059_7848443034793290293_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Bq617iVw0CMQ7kNvwHVLBOv&_nc_oc=AdrEPqVXEeAi4jGzuTx3DGOVxyrsI0q7SXTuziP_EN0T1L4_jjBstrhGtus0jp3sfjo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWjkvvU0mMmA9UNdG6y1IDv11C2MSqxZPCmAViKNZmBsg&oe=6B239B1C"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-10-06T12:56:51.783Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 20,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 21,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -911,51 +958,51 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/922616575_1608917630547537_4383827478044387601_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=K6JvOC48KJMQ7kNvwESDgHn&_nc_oc=AdqdrZtyr02RC54bGvEn-SFIAZXe_CrJBpupzkSTaGQpSF4zccI-WIno_FdWC4JZIAw&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXEIBa0ycS---SaJbzDerARnmG6iIx7TEoe67WOPdzKlA&oe=6B226783"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/922616575_1608917630547537_4383827478044387601_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=M2IG1OCPa4MQ7kNvwG4VXO2&_nc_oc=Adp470TrEo9m4hjBn37-unHN7yXFT-gj_pWl5zK6BdhFdNbS6NpnOifoV-wUMwoHix4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUffPGhe2z8n5NS86tkpBsNllpBo8-62S36yW-LRgjyvw&oe=6B2380C3"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/923671898_1692334619354386_8194022944592315124_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=T_RtrxXbuT4Q7kNvwHjFUAO&_nc_oc=AdqDbeykku8N_YXLf4lXCrCKEvsNVodMBjvUuhQTmsThCHeoV7EegeotUL6rI1UeG_0&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQWLZKrraSaxNTa9DRgShjiL6Ecif3pSJDzRDzQmwxuryw&oe=6B22557E"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/923671898_1692334619354386_8194022944592315124_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=T_RtrxXbuT4Q7kNvwGC6kF8&_nc_oc=AdqXYf7_B0VWwzJGxk1oUA5jklLLiZln7yuKg7LZq0ysKshD8HQMthSzfksWe-JT8go&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXuPuEQiCTdN9EvFdNYPRGQNuI2SPZtW9QbkpXYxO-UxQ&oe=6B23A6FE"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/921926932_4487550808222716_6719125420100589917_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=u5KBU4ed-8wQ7kNvwGbERL6&_nc_oc=AdrUqsei1YVBhf2Eq1rHEB2gzBu3ZsRIOezKgtUwGb2p_Tk4d4q_Q13QGjlQEFFL3lY&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQV9NidkzVsLG3kEUGq_6Jx2qmF0jMUwiCQ83OjIPrCiEQ&oe=6B224BD9"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/921926932_4487550808222716_6719125420100589917_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=uWaC9hGf3lkQ7kNvwFPF2Tk&_nc_oc=AdraAv3FRJDncenLtwR1FXJB2-jLuwxWHtEuHxKdDeJHnEu82v3jhLLL1iWAxOGuYko&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWfhFEs9KpJhXcIcv7P8vnfLG6-CJJNJVHHxW2D6ZhMnw&oe=6B239D59"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/920719006_1481234934178472_5191551465723607408_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=A08eCwpffi8Q7kNvwFmd78X&_nc_oc=Adpr8g5iEYQ7k1BdPUQBsqeVy7OdfMo8WmHZFpngYgKZh132WY-PajepPLK-H-WfP2A&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXaW3_GxD13P2NI9_byyF5eSck2k6ba0FEL0b2c6beeKA&oe=6B226EBD"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/920719006_1481234934178472_5191551465723607408_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=j1OzbsVxKAQQ7kNvwHDSLdT&_nc_oc=AdoeqjehR5Uk7C20QZk1BUTZXU5mxY7beBi-9-6P4EvV_jVSdhqJJGcYLNSUw4KUMBU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVbtBfuecwpzI6p9ZY-EK_UcNkG9CQx_OcrMDfn4AS4Kw&oe=6B2387FD"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/921993167_1756701312092832_8096386909352895370_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=P0lQMHQnFgoQ7kNvwEOKLgu&_nc_oc=AdqHjsEAveAOIeXIB-R2JH4FlANynGjz3YpQyQQkv-ZQX2x3gmke2lrgO8eD0Yy3-b8&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXRAoSNmod0u0P_z6mP7qo7CmoOdthFr9qjDBIPwgvpwA&oe=6B224CE9"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/921993167_1756701312092832_8096386909352895370_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=P0lQMHQnFgoQ7kNvwERbnjI&_nc_oc=AdqLPXKwokkhBdz9b987C6povsFOVSfNORur87zPqO9fiL9xIBE6pB_Ms71hDsgzbUI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXHekj4I-V_KnvclCTzO2iKSxaHQf8CEEo4_Ne3UEDPAw&oe=6B239E69"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/924204982_2304441630478309_8667009736775503109_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Vwj_otkVJ3MQ7kNvwHp5ghf&_nc_oc=AdqYXIc-MN7j5pTPMxbIipnnJQwRfPljoEeRtw2D_wQv0a-Q__c9UG68GdrUrpHWZhs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXnrwteTSx44IfqHTQsR7F3UQsdmdH30sNk5WuOYJ_HNA&oe=6B22453B"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/924204982_2304441630478309_8667009736775503109_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=cb9INOIxz9gQ7kNvwH38bxB&_nc_oc=AdpYxPoc_FidHdoQ9NQJjpj3CQIfEoI0sSukswPwM1C4YJx8hyINzgQ3qQw-JtC_L60&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWVh6e8z9_U-vR8vc9LH4GqMxbCWxMltMjjRMmAFHxiJA&oe=6B2396BB"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/921585964_1823620468911944_608374405388795225_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oyB23KwsONYQ7kNvwFNWor-&_nc_oc=AdqFb2hlzb-_IuXxX0KApsmR-_yAhUv6BRfEO4GeVya_iI8WUnecJSZ6vflCW3ep3-g&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUXp9Sh2GqG4WreqOU1qtVobi6ttTMLRtdzJS49vQLu7A&oe=6B225E69"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/921585964_1823620468911944_608374405388795225_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oyB23KwsONYQ7kNvwExnkME&_nc_oc=Adqb6t85sY3XnUfaxzb2G6a3VNCxSsIsVBDgglns9MRpgdgYWw-s90SLCRLDNFec5-w&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXKIQ4UFWx6CI8hp_TTCp2kqJE6Dr_CVPO_E4-sJ3RM3w&oe=6B2377A9"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/925403567_1018507353915352_7707696546088303491_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BNa_Tk8lLxgQ7kNvwHg2cKk&_nc_oc=Ado2iaHtfHKKIwM-JsCMFaaBuRNTc87lhs8ymPA8F58UYxAF0pUXJ3dy7vMeO1zcyq0&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXbssL5fngVyzzvwBsqNhMF7xB1iCfYjQFxDZG9nOSAHg&oe=6B226008"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/925403567_1018507353915352_7707696546088303491_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=B7Y95nXjKeMQ7kNvwHVOCbX&_nc_oc=AdrrLw4kcXOGAbMddRBrcyJllNHHqr4qo8Hg9zQ32OElTdkgiyL05q0-tqxp0jZXL70&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUTCzA8TCsn26YY_qPAHLdh140dqTwz4sWoySKhSyrCXQ&oe=6B237948"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/920231346_2673107563119837_896682774340475732_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FtAAx6XY7fYQ7kNvwFlmB4G&_nc_oc=AdrClQ69wfSp45Nb7_KpYEwsu1DbW7y-desvUst1NUsPPhTI5CViyCM64nOxrSqGZxo&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVu9Qrzmo3aOgkZ7moYS44gI5EZDM_gihaUMs8_OzVRBw&oe=6B224DEC"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/920231346_2673107563119837_896682774340475732_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CgJybXBYI8AQ7kNvwEgiNiw&_nc_oc=AdqGz6n34by9UlqgY8Y6kk6qVom1Iy0sdsXiEbM-9EaWSyXkVfa4bonMw1NlTmfmclI&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXBlqqe-2ptMuLAp2MP8K_fY0Fo70XdBk4-cGwZQD0rag&oe=6B239F6C"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/924007431_2933109073734279_5524436609436800764_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dsZ0qqP33q0Q7kNvwF3A1NV&_nc_oc=AdqRLiaVXxr_odCxUNC--3ibA_n4guoF2I1XhiUmroJvJ45PtF4orUKfvtmgQJDuxto&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQW3qv5zZ6HSuScVJRv8Ce-jj_qjXN1nHJkXaO6dNSRsLw&oe=6B225306"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/924007431_2933109073734279_5524436609436800764_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=shA4oaT8YO8Q7kNvwEBd9w8&_nc_oc=AdrhX0gmfqZjS7zSGS3RlzcIRcefMoPzduo0eERZaC7q_5uucFZqHBV9WvQUHXPx1TY&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUoYOjD06S8ZG7VjHGVm11e-zyAIPJOb7pjjAFIQoodkg&oe=6B23A486"
         }
       ],
       "pageName": "YesStyle.com",
       "adLibraryUrl": null,
       "active": false,
       "firstSeenAt": "2026-11-28T15:12:06.706Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 13,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 14,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Missed out on a few beauty must-haves?",
@@ -1006,16 +1053,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMjnwJbjIva6C2Mv9IVAuiOvR2H2MK4vYwiqvPEp9I4B1IuiBI0J7l4GbbBInsfdE-m_Iol69b8_RV6JoSQ7wV7cq9NP-9GDPo5MN2FpQ.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=_qJ0pd9cWxoQ7kNvwE5fvd7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg2MjA2MTAyMTc3Njc2OSwiYXNzZXRfYWdlX2RheXMiOjE0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3xSsKBphXjB6YjAcjjPD0nHdFp0iWG0dUUvO8cECnFYKEFgEwvaWuneFoKfcDCYd_wVLzGC5QNOKVDOHZx7eeGn6FrHvzSmrXQ49na7NTA1HBvkjq91YDx7SjU&oh=00_AQXmfTX1uuslkZRBwPNAHQ3ASFPCXMOXqhMUEo-9H-0AqQ&oe=6B223FE9",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/924662781_1464199035848243_6437678710568775344_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ePKgwZzxMt0Q7kNvwH-RnGg&_nc_oc=Adru31aVAz6ShcfaNwTTSd3xCG71vJLovGSirrRdGYElQe7HorgFdwHlZ6Exq91MFjA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQU_Zj9vOFL4QrwFinKRu87_WGDa_wLuBJFtmehjB6QvJw&oe=6B226DBC"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMjnwJbjIva6C2Mv9IVAuiOvR2H2MK4vYwiqvPEp9I4B1IuiBI0J7l4GbbBInsfdE-m_Iol69b8_RV6JoSQ7wV7cq9NP-9GDPo5MN2FpQ.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=_qJ0pd9cWxoQ7kNvwFXxrJi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg2MjA2MTAyMTc3Njc2OSwiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U09FGMpOb1HmrHCZlvXw9zx7umfK1eCpTqtDqPIkieeFg29fF-6sYhdCQEYW1wQzTZuYXu4Ekle1_gh3DtWU90DGHXVvKb4K7eCQW4IobNNL3FvHy_Da13HPDwU&oh=00_AQVEo99iz9VoTB1ss11swCVs3iKj6xVpfBAOHW18_W3NaQ&oe=6B239169",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/924662781_1464199035848243_6437678710568775344_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CGikHYW0yoQQ7kNvwEC1PJl&_nc_oc=Adrvq13LGXNAEH0gMp4c2HFG6hA14CsUtXp7t71_Vw8OB5mm17QzvPr1x9PFjVaOzwI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXXTsB2WCfuOiGpEdeGQOIAVgTEstm4gjGJlr5cMvZ2rg&oe=6B2386FC"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-03T06:30:53.220Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 9,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 10,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -1056,31 +1103,31 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/857130203_2031753604199357_212320957830122445_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NZ-ZZ_5SPxUQ7kNvwGkeghY&_nc_oc=AdpmiqPBYhV7s8KXnsJpiQdHLmROZZkDWsz1wVhqWM3cB07iuIqPF29XOi-S1rTYDTw&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXLkvaF_4KMQUFJ216YWOEP4Y6CSPqHLE7xWq4tlwX6mQ&oe=6B226D8A"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/857130203_2031753604199357_212320957830122445_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NZ-ZZ_5SPxUQ7kNvwHUAubM&_nc_oc=AdrA5gxv9DarLOc1DN5HGHEtd5aYQudVu1X4-_E4ovC2Iu-lZ0dTZZN-ppqoMBIr6hk&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXSUFQd0xKLtQvRCGv98HJeQdzuD9AlsaR8LL6l9u4FMg&oe=6B2386CA"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/855217681_2965244170503192_5498129445028701000_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=T_DV4TAtVvsQ7kNvwGHNdn_&_nc_oc=AdrjCZ9GYidxeZ7XDY4Q_mXA7umq3SGt-awymDUupENQJliVt20drVYHaGR0724DgzI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQWqdy29HVI4goQugidxtktJGHRN6SNGSTAZBY1mTOMrNg&oe=6B225ED6"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/855217681_2965244170503192_5498129445028701000_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=T_DV4TAtVvsQ7kNvwEe7lRw&_nc_oc=Adp-Zo5CwcOF16-Y_fyskS6w3XaNxj4KWlW7FVjxNj3TbBL4mcEN0mFfeIy2HWRwcrM&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWbwkV-XZGo11mrX2pLj9hJuJFeDeCPfEbUMNKijildzg&oe=6B237816"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/855693568_2649498402131050_8363530164605302767_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nWF5qSZwYmQQ7kNvwF6KfXy&_nc_oc=Adpo29OuXpyO6Uz5J10_FDE0dYdk44Qtr0cdDdc-OLHkNsNg7Z28LmJhHAEnEZfgXkw&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVylaH45HRS9ekHFrKOX3MpTTSYYQfXgLgeF3MBRxjgfA&oe=6B22508A"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/855693568_2649498402131050_8363530164605302767_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nWF5qSZwYmQQ7kNvwGJIeNk&_nc_oc=AdqDBqFM10UegjoPt6NU7IY1yBiqxVW7FuSvqnzP3S8I6xkXfWH88D4nuOjfEy8sm7M&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQVYJ24QxcqFphMNwvNhWQlULKUBKFtLMuG7FubHCfrqwA&oe=6B23A20A"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/858345563_1710858590559319_3447591223160666660_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jEzwZYWDwtUQ7kNvwEh6jHy&_nc_oc=AdpWYGuAooO4YFgy7SAyoU8-NShZpsxV5PqVWt1YL4ApAD-EvR4IJ4I7msRUJgsjRTw&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQW-4_5tkjjI3D6dRf3f9qDICxxj5OAN38jghrGm7xVANQ&oe=6B226E95"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/858345563_1710858590559319_3447591223160666660_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jEzwZYWDwtUQ7kNvwFNh8-O&_nc_oc=AdowxkJfcNUB2DStYXpZI6MyOIk9pb8tCN6Z9Wdft-JUpvF1VPoKQdiQNjqb7w4jf9U&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWlyJN8mIsx40SttPMrGwNMUnrLnk2RFulFVg73Pd879w&oe=6B2387D5"
         },
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/855557079_2016360405711092_703841208697175791_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-mRxDxo8t_kQ7kNvwHFyDFh&_nc_oc=Adq7zd8LxuQEXMEfkZ-JikkwBHGQ1LsEMgSXBWQeuOY4LZC1l6uag3Y1547mJu5dN6E&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQVTSpfTybB63JfueV4dwxP7fqafnrmEXsXL7O3xRCRdxQ&oe=6B224B82"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/855557079_2016360405711092_703841208697175791_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-mRxDxo8t_kQ7kNvwFaQpLk&_nc_oc=AdrCI8n_Ps7KYRH4x1USOw6Un3GckAqhkZBkFdtC7VUUB1mITbDlmBmYFKXfILrMCTg&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQUHsobS1zmkr37ffzkEbkFKaVNp1zDWWAQYPzBJIQuKlA&oe=6B239D02"
         }
       ],
       "pageName": "Ma Petite Corée",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-10T14:29:29.645Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 31,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 32,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "MAPETITECOREE.",
@@ -1096,6 +1143,71 @@
         }
       ]
     },
+    "1109172365263788": {
+      "adId": "1109172365263788",
+      "startedRunningRaw": "Started running on Nov 19, 2026",
+      "startedRunningOn": "2026-11-19",
+      "text": "WAIT… ALL 5 Dr. Melaxin products for just $55?! 😳\n\nI had to look twice.\n\nThe Gifted Collagen Boost Set, regularly priced at $273, is now just $55 during the flash sale!\n\nAnd this isn't one cream or a tiny sample kit.\n\nYou get FIVE skincare products:\n\n💗 Cyano Pink Spicule Serum — Helps refine the appearance of pores and uneven skin texture.\n\n💗 Picotonic Shot Ampoule — Targets the appearance of dark spots and uneven tone.\n\n💗 Calcium Volume Eye Patches — Hydrates and refreshes the delicate under-eye area.\n\n💗 Calcium Volume Multi Balm — Gives extra moisture to smile lines, forehead and other targeted areas.\n\n💗 Calcium Intense Cream — Nourishes skin for a smoother, firmer, plumper-looking finish.\n\nThat's a complete Korean skincare routine focused on the areas where visible skin changes often appear first.\n\nNo buying five products separately.\n\nNo guessing what goes together.\n\nJust one complete routine.\n\nAnd here's the best part…\n\n🔥 REGULAR PRICE: $273\n\n🔥 FLASH SALE PRICE: $55\n\n🔥 YOU SAVE $218 — 80% OFF!\n\nIf Dr. Melaxin has been on your list to try, this is the deal to take advantage of.\n\n⏳ Don't wait until the flash sale is over.\n\n👉 Tap Shop Now and grab the full 5-piece set for $55!\n0:00 / 2:17\nTHEGLOWELLE.COM\n🚨 ALL 5 Dr. Melaxin Products — Just $55!\nWas $273 • Now $55 • Save $218 Today\nShop now",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPVshO2C4xwkzGnNc_dO4-OsZX5muofNNwxvL-tm6LoyafUNi5lZUpCo7fe-sDJvLRe06UGypUx10xl00KEiHTTN-dSX6PAdY4BgWqy0Q.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=cVpc3f4WJPsQ7kNvwHP-vFu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjA3NDA5MDEwNjU3OTI0MSwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2jy-VX1d7f5CXWFU5L6QciO83JUvy2U0jzqRPeHg37fJKhYxlqHaudV3fapYN8dK2pArDpGx2RP2c1nVZbjrcXJy6U2d_qHu5Kw5_uG1R6rO7hp25fQpuQ6qpg&oh=00_AQVuX_saZKudSDJxS4oOdAHAxZZfGdzMZXpYGBeZX-IQzA&oe=6B23A46A",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/920848239_1859007862189708_695049038067910113_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vWM5CMgeMf0Q7kNvwGhJjmy&_nc_oc=Adq1VsBkW19bY_YAOHEZxRJI45T_hhCl_Rg1DtEBj59cN_MqQZBl0vH-_wggoMHnFIg&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWQiS8qdr2Mb3oKFlCnkTFKjvNDmMwMTqpa_M6J647noA&oe=6B237900"
+        }
+      ],
+      "pageName": "Mia Riley",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-07T18:42:58.348Z",
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 6,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Cadeau/bundel-framing"
+      ],
+      "hook": "WAIT… ALL 5 Dr.",
+      "euReach": 838,
+      "euCountries": [
+        "Aland Islands",
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Denmark",
+        "Finland",
+        "France",
+        "French Guiana",
+        "Germany",
+        "Greece",
+        "Guadeloupe",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Malta",
+        "Netherlands",
+        "Portugal",
+        "Romania",
+        "Slovenia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 35-44 in Spain (164)",
+      "euTopCountries": [
+        {
+          "country": "Spain",
+          "reach": 429
+        },
+        {
+          "country": "Portugal",
+          "reach": 85
+        },
+        {
+          "country": "Italy",
+          "reach": 67
+        }
+      ]
+    },
     "1096409563035756": {
       "adId": "1096409563035756",
       "startedRunningRaw": "Started running on Sep 18, 2026",
@@ -1104,16 +1216,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMS3JRcYDlA-Fh4O6N23MPc4DY9w3w2X51r39F974LTe4anUZ10aa53iVVM-gjnXSROKCBnFCu4kATEOPXHmMbo2VP2m7jEFojzKFmk9w.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=rwkeklHIXXAQ7kNvwHLRMYU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY2MjAzMjMyMjE2OTg3OSwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwD5jvxy2HPHyBJP33kc4r75_kEudAt92J3D2SoqgXG2Xc1PhSX24PXKe4nih8ExWO2smZt1ghDflQBGY0poDkm0fZGxR07pGf4oW0qa1OwdnZEJvCvEsTY9uqA&oh=00_AQVr_lmVnWSnd_Hg1_rHYXxLROYdhkvIZo0LYFfJR-ceIA&oe=6B225223",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/815866964_1667202465006425_956866904939735843_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NxhjeD8z8ywQ7kNvwFhl3dl&_nc_oc=AdpqKWPF-jrCq9L37J4rvcgdFs-weBRXIvFtDbOSIcAdqaYAA9t-2AF-YLUZQg2lZIM&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQU5uAAbMjls236tBKO0CohScd-mHXH5VBE7_JsoZYVnrQ&oe=6B22640A"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMS3JRcYDlA-Fh4O6N23MPc4DY9w3w2X51r39F974LTe4anUZ10aa53iVVM-gjnXSROKCBnFCu4kATEOPXHmMbo2VP2m7jEFojzKFmk9w.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=ESxLPbbGiGoQ7kNvwFiBpvP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY2MjAzMjMyMjE2OTg3OSwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8skR0yNvXR6agA4b35qfvqoNtcf9P3M8dRgeOW8PhbFbMT2SsiJuqNGpEAUHXufAQ3nhzBkqfY9ulemBbZpPptuNG3YhmW6hLZ62bIiCxCLzZ00eHmyS5hxIp8&oh=00_AQU562pEXMIY4FbUaV7ixLyY0KQIjNyVvsb65lv4eEPa_w&oe=6B23A3A3",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/815866964_1667202465006425_956866904939735843_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NxhjeD8z8ywQ7kNvwGqlXLv&_nc_oc=Adrrk5KHlDfDHj1-tAahSH4JL0Vx6hKXAQTGbHIYXDnk6x52wCT8KZCgH1-IT2AVnYI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWF0k-hcWhR17infQKFCOpfxF32lerSougORrAviza5nQ&oe=6B237D4A"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-10T14:29:29.645Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 30,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 31,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -1140,16 +1252,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMlyfYGByx0sgFlJp1wtRs4LX61ksBx2wDc7qfCeZ0HpIpnm_gkoCkYomp5pPpL3rvp9mocRE4_YHhNd4PMaJndy5B_1Z5QEDfPaLx33Q.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=mqxQDcHLSkAQ7kNvwGP2brg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA4MTU4NzQ3NDg5NjQzOSwiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9KAseRvP6AB91qBv2fcroseDe6dv6atxPCS_xtd-4cSdUSC-OeCOZlUo1ERuED7fljzRvfqhITpoYp17MomfxJuvDE7oSp3wHZyFaKIkzqrnqJ_Um5yS2pmAo8&oh=00_AQXAOWiP_cekODX7LDwfurOnJBAuIWZtj3mZGfVliTXnsw&oe=6B226595",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/935699750_1863968531686182_438156586065143363_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lWV6F24_0fIQ7kNvwHSJfCf&_nc_oc=AdqNHoNp48KSxRgdk5GdzLq1YEeYNgzPy-246397HIecTkvbzqA8fvIXtuNtarf9yIg&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQU0MzTnT0iw7rbTaZtaWrEKVO3feAY1OC1HW6kP7iivIw&oe=6B224DA2"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMlyfYGByx0sgFlJp1wtRs4LX61ksBx2wDc7qfCeZ0HpIpnm_gkoCkYomp5pPpL3rvp9mocRE4_YHhNd4PMaJndy5B_1Z5QEDfPaLx33Q.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=bbNishU7ObQQ7kNvwFTds2L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA4MTU4NzQ3NDg5NjQzOSwiYXNzZXRfYWdlX2RheXMiOjE2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U99yCrS6Z6sddrdjxI8u21pftbaKmXKRI_qZ-MVoDiyDFv_0Gx5QDFR4SHUC4GPv14LKubcxyLiOSnXPnMWe_3E6kxXN0qrNQlUuCXyAF3iMJ4njrqcc2dKNTnE&oh=00_AQWwBPUUDkQ4Djg0sneis4MxCXZjSiNSWW8peVK-7OhZAg&oe=6B237ED5",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/935699750_1863968531686182_438156586065143363_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lWV6F24_0fIQ7kNvwHkq4hC&_nc_oc=AdosDZQbB_Dkm8TIFrMcAhcdvm2g2gRl0t8BZRjQgivVchsDTLZ26zACfNsB-aSU0qk&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQWH1J5fXivzIoVbgbHsCfFP5aovEqxUONXs-KkinLBmjw&oe=6B239F22"
         }
       ],
       "pageName": "KahunaSpa",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-02T01:31:05.424Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 10,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 11,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "🖤 BLACK FRIDAY SALE: 70% OFF THE FULL SET",
@@ -1217,16 +1329,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPGNzWQ3ivb1hKlap1FnGmqpPSDR-DjPmHScbJ2xRj-7R_UaOBKPpbumc1miRN5b5f5X-RqrJ7ixzZzWeVbSrFfmmEYf5PBih8G-72wHQ.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=S6MMhPr-hs0Q7kNvwHW6iUb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA0MzY3MzQyODIyMjg2OCwiYXNzZXRfYWdlX2RheXMiOjE1MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjcxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3Se-sbQQpoPeAkz-uuWqPjibp-3Q_7xcX4_DXQSzbsjBBoPA9kqPwQlVcghxwNGvKqxDti7Ai28CwCNQZyiICCm4cW89PHONKwrnH5RvVnAOWqx8rhTYB8nIhE&oh=00_AQXQ8Db6wvNLS4wTuOlXHMGPFeHcwgN0bpNbOPM_HNrKNw&oe=6B2257C3",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/756340602_1724662325402412_8488776674270659840_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lujxHSGOpN8Q7kNvwE7Q3Mp&_nc_oc=AdrUkRS8cRt3jgsWEpYHsAZG_7BCHr7Wq8uDC35XkDQ4e1uJiu-xl4OJsswEDpEh--Q&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXGxAbq1JG4UaNqNlnXzQJpJJU-NPlydcPyMrxi15tSIA&oe=6B22508E"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPGNzWQ3ivb1hKlap1FnGmqpPSDR-DjPmHScbJ2xRj-7R_UaOBKPpbumc1miRN5b5f5X-RqrJ7ixzZzWeVbSrFfmmEYf5PBih8G-72wHQ.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=S6MMhPr-hs0Q7kNvwEjiyb0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA0MzY3MzQyODIyMjg2OCwiYXNzZXRfYWdlX2RheXMiOjE1NCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjcxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1As5WNgLXT_ImX_332EwcgklgO5j3CjgIKMokrpf84WjgdBcWxnV-pnI4ZHlm4F2JyAhUzGjlIpI9OZLf8XvntEgC4YQS4TKgHb8oRY6ivbxwZ7mS3XZvgTXnk&oh=00_AQU87LqFgH1ZUnkfpaWAMPmaiFivxAMHXrgr9oUSVCAf7Q&oe=6B23A943",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/756340602_1724662325402412_8488776674270659840_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=b5ujsOu8IxkQ7kNvwHIIJTd&_nc_oc=Adq6jtHzzL7nZAnYLIsS2bvSWdjm3sW2lWAiVq8bgqxzdHVNxsqSeVwIWilbrkJ5c18&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXjN-WEIZN3oyOQz3wcoFJHmewdo3enbiPuTf_UAFQg-w&oe=6B23A20E"
         }
       ],
       "pageName": "Seymouri",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-10-15T11:00:21.525Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 35,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 36,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking"
@@ -1271,71 +1383,6 @@
         }
       ]
     },
-    "1109172365263788": {
-      "adId": "1109172365263788",
-      "startedRunningRaw": "Started running on Nov 19, 2026",
-      "startedRunningOn": "2026-11-19",
-      "text": "WAIT… ALL 5 Dr. Melaxin products for just $55?! 😳\n\nI had to look twice.\n\nThe Gifted Collagen Boost Set, regularly priced at $273, is now just $55 during the flash sale!\n\nAnd this isn't one cream or a tiny sample kit.\n\nYou get FIVE skincare products:\n\n💗 Cyano Pink Spicule Serum — Helps refine the appearance of pores and uneven skin texture.\n\n💗 Picotonic Shot Ampoule — Targets the appearance of dark spots and uneven tone.\n\n💗 Calcium Volume Eye Patches — Hydrates and refreshes the delicate under-eye area.\n\n💗 Calcium Volume Multi Balm — Gives extra moisture to smile lines, forehead and other targeted areas.\n\n💗 Calcium Intense Cream — Nourishes skin for a smoother, firmer, plumper-looking finish.\n\nThat's a complete Korean skincare routine focused on the areas where visible skin changes often appear first.\n\nNo buying five products separately.\n\nNo guessing what goes together.\n\nJust one complete routine.\n\nAnd here's the best part…\n\n🔥 REGULAR PRICE: $273\n\n🔥 FLASH SALE PRICE: $55\n\n🔥 YOU SAVE $218 — 80% OFF!\n\nIf Dr. Melaxin has been on your list to try, this is the deal to take advantage of.\n\n⏳ Don't wait until the flash sale is over.\n\n👉 Tap Shop Now and grab the full 5-piece set for $55!\n0:00 / 2:17\nTHEGLOWELLE.COM\n🚨 ALL 5 Dr. Melaxin Products — Just $55!\nWas $273 • Now $55 • Save $218 Today\nShop now",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPVshO2C4xwkzGnNc_dO4-OsZX5muofNNwxvL-tm6LoyafUNi5lZUpCo7fe-sDJvLRe06UGypUx10xl00KEiHTTN-dSX6PAdY4BgWqy0Q.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=C8Cn4lVy5mgQ7kNvwHLNUpN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjA3NDA5MDEwNjU3OTI0MSwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U28eg5JyMTzvpSjCsIVYnJg_YoP-r-OGMAxaKXMyv-OEVu9KGtfzkR7wpbEDYwmE4PnBt-YxunSePUaaJBA2DqzZjNUmyeEb733twJreAoMYzkULV44trh63MVY&oh=00_AQUQlNAkT0rB6gmN_lYPGeyJ2ko5RPhDCWeaQapPpDaAtQ&oe=6B2252EA",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/920848239_1859007862189708_695049038067910113_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vWM5CMgeMf0Q7kNvwF9E3XX&_nc_oc=AdpVX5Tw1epGI_iX8yO3VAi94qtViYcTx3IZfo3fZUIjvTm20XZLY81aFg8v-PDzEzI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQXRTD7xTS9udgIqAbtuFTz5l-sFmWtK9uO2Z_WN2wFQbA&oe=6B225FC0"
-        }
-      ],
-      "pageName": "Mia Riley",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-07T18:42:58.348Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 5,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Cadeau/bundel-framing"
-      ],
-      "hook": "WAIT… ALL 5 Dr.",
-      "euReach": 838,
-      "euCountries": [
-        "Aland Islands",
-        "Austria",
-        "Belgium",
-        "Bulgaria",
-        "Croatia",
-        "Cyprus",
-        "Denmark",
-        "Finland",
-        "France",
-        "French Guiana",
-        "Germany",
-        "Greece",
-        "Guadeloupe",
-        "Ireland",
-        "Italy",
-        "Latvia",
-        "Malta",
-        "Netherlands",
-        "Portugal",
-        "Romania",
-        "Slovenia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 35-44 in Spain (164)",
-      "euTopCountries": [
-        {
-          "country": "Spain",
-          "reach": 429
-        },
-        {
-          "country": "Portugal",
-          "reach": 85
-        },
-        {
-          "country": "Italy",
-          "reach": 67
-        }
-      ]
-    },
     "2158451781425193": {
       "adId": "2158451781425193",
       "startedRunningRaw": "Started running on Sep 18, 2026",
@@ -1344,16 +1391,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOkWG-77sL5v9rErs7qyw4GR-ez8JmyowkaQ2bLIa1M9T_4u6RlCWxpUPtC4bqErxg5iHGQeNXQJJ1noHbUBM3hWqsRdZpsEgZkIzLceg.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=1xP5_Cnk5AUQ7kNvwFMuc1P&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MzY4MDM4MDA1NTQzNDA4NSwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxMagwapTNFZFUNYjIXJ-G_UeoIBwU3wf1anD3DG6U-n6fy9bY1wPNDMTDES6OfOS-dp3ulF1MLawXiH-Gn32AeCiced9klz5wc43ND7fRgvhgMCGhaa7vT_JiY&oh=00_AQVvEEQU7wuOBhXDIZJTeSd-Z4nj7Xt02-EnIyjghgDtDQ&oe=6B2259A2",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/814608745_1319875053398602_3259311282025877911_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qS6UovHTxLkQ7kNvwFZwHRi&_nc_oc=Adpfpq0MzgM0NVSDlo7SH4YHTNKLLAR4u3TY2gHMFZDMHbYe8svjpnjwSi8-0JtdbyU&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=2sOMIU1kO4ZvQ-3UebQb5A&_nc_ss=79389&oh=00_AQUORvn21rWR_ybzdp8uUxsS9aBAlk7a5Yd26w4VF-VYcw&oe=6B22506A"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOkWG-77sL5v9rErs7qyw4GR-ez8JmyowkaQ2bLIa1M9T_4u6RlCWxpUPtC4bqErxg5iHGQeNXQJJ1noHbUBM3hWqsRdZpsEgZkIzLceg.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=O1YyaJSi0O4Q7kNvwGLa0VW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MzY4MDM4MDA1NTQzNDA4NSwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U560jc2GyZiavQ1lIq5hFqndX5qsfie1ICrARviqhAuIE3ebyNi87B8YumfCDBOiBPRxqiU6azlhplUwMUsAjDj6NCl27EKBqpw6UQRJ2d7feVtD8HboONmr1Ew&oh=00_AQVjlPbIOLIFEust23M2-wlQf4E6vQ6mg19FK5qZjZSvLA&oe=6B23AB22",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/814608745_1319875053398602_3259311282025877911_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qS6UovHTxLkQ7kNvwFhYh54&_nc_oc=AdqXuK0KQL0HJEuQszS2b5mJ2k_65LvCFIA4HHn9dJqoqiMlP52RFMxPDXB87MEbJuw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Nx6QTgccatb_Dg-R0zqxZg&_nc_ss=79389&oh=00_AQXasYEVmid9WzTZvMKSfnZXGDqB_JsOTXrEJkgVJYmmWA&oe=6B23A1EA"
         }
       ],
       "pageName": "Korean Daily Insider",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-27T11:36:31.076Z",
-      "lastSeenAt": "2026-12-11T22:59:20.502Z",
-      "seenCount": 34,
+      "lastSeenAt": "2026-12-12T21:44:06.485Z",
+      "seenCount": 35,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -1386,7 +1433,7 @@
       ],
       "pageName": "Mia Riley",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-12-11T22:59:20.502Z",
       "lastSeenAt": "2026-12-11T22:59:20.502Z",
       "seenCount": 1,
