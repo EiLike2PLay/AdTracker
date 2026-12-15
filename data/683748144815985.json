@@ -1,7 +1,7 @@
 {
   "version": 1,
   "pageId": "683748144815985",
-  "updatedAt": "2026-12-13T23:31:14.644Z",
+  "updatedAt": "2026-12-15T04:29:04.920Z",
   "ads": {
     "1007807204911491": {
       "adId": "1007807204911491",
@@ -11,16 +11,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPzk-41g-bsMTP-CT63dkXLcLOdmBsGRdaiiYYK1FLV7iGeRLxmPJdBf_EFP-FiEdecv_aYOKF8P6vtAWp__4OKa116OmN13HTh0aPxlQ.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=8-pkb6yQvt4Q7kNvwGAGDNO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkxNjk4MTIwOTE3ODI2MiwiYXNzZXRfYWdlX2RheXMiOjI4NiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U717SZbuQBWtrX9Q-DT2wgWtAA0DzPiAn2eCJb0Zs4wzVBvw1-ZBvINuTy1NRvOzW6nlRONYcMqqoJqQzWazz2rCr_TyoUe5aKnYN27O6AUQF1Zs7q_WiLmsS1g&oh=00_AQWuwHAlHxDubfyYexQ8yV5CZEFR3yeTvQ3eda9imwj03A&oe=6B250D6C",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/645808755_1220911040240422_8117402049701501952_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-mu_g1Yh8xEQ7kNvwFuq6OF&_nc_oc=AdrPNdeeALjas1l7T1VBF6ZoecfDwMsfxy95JtJBdSDs2QLoYqeCx8x0xV_18TCE90M&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQUP3UWTPv7bml2LxLgMpvKFfcrK5R3QVh9Miwa0AT8R8g&oe=6B24E249"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPzk-41g-bsMTP-CT63dkXLcLOdmBsGRdaiiYYK1FLV7iGeRLxmPJdBf_EFP-FiEdecv_aYOKF8P6vtAWp__4OKa116OmN13HTh0aPxlQ.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=bhrlB1mWCyAQ7kNvwGISA1m&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkxNjk4MTIwOTE3ODI2MiwiYXNzZXRfYWdlX2RheXMiOjI4NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8J3kasfp_z1Qx9Y9BbBTbIrdyY5vLxZu5R8QcHNRLHZClnJ9cnkddZHW-sh9yTif6HWGEmHO2gFcIxxKpSjsGYRb2U8NGFjBWjOIsjwe4YNON1IDcO5MwF9coQ&oh=00_AQUkK3LURsfL3qWkbJf8AADz4emt7MAjUJ_T-xPPVGVqnQ&oe=6B26972C",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/645808755_1220911040240422_8117402049701501952_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-mu_g1Yh8xEQ7kNvwFb-Ctx&_nc_oc=Adq7hdhvqW9u_EEpTqbAaAqvDIdppnTnLHSKkU31ylgXZtksaWE4wUyKZqeeyKfRT7Q&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUR0eKy_jL2qsRU15Lggf7JHNcrlo5AcOCuv5mq9wCP0A&oe=6B26A449"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 163,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 164,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM"
@@ -33,16 +33,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM7xr1OfYVE7iiLhCjZidjEmOaSYW-dAw37i_G-JSKQEssAwRV-88MiW_BPvCvVOXLxUW1WLtlZ08XUhzf8gmuyZqq2yyu7IO1MSLUwMQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=kYltzQXvGQsQ7kNvwGJ0ZIg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTUzODg3NjQ4NDMyNDk5OSwiYXNzZXRfYWdlX2RheXMiOjIxMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_VWIcQSNhJsW76usuehlxp1Qz-q8J7MMPU2F0zPY9W_afi1KdhFO0u8yIevuhwkkY2_ZaLBCZmmMEnhiXIukCJLTgGZtYAPyPOJlog_85qXJJvPcmEli5X5kaw&oh=00_AQUgOwifWx7en6QlfNPDGrdafqXN7gGr3FAmBBUYt1rQkg&oe=6B24FCCC",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/698968175_1656067052332443_4147636824790980425_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TL1wLohJryoQ7kNvwHj1Nmr&_nc_oc=AdqJAdN_gbSuISfLHL0bmqD0s4nA-v5VJPTPvCKOjZcH0gH7WnKPbWCOv5LyUTTbx0k&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQVUfC06b2grGA1oIpJjwmO0-4KFkQ-PWksz5Z9I61cMDQ&oe=6B2500C7"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM7xr1OfYVE7iiLhCjZidjEmOaSYW-dAw37i_G-JSKQEssAwRV-88MiW_BPvCvVOXLxUW1WLtlZ08XUhzf8gmuyZqq2yyu7IO1MSLUwMQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=kYltzQXvGQsQ7kNvwFY8yEA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTUzODg3NjQ4NDMyNDk5OSwiYXNzZXRfYWdlX2RheXMiOjIxNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0jo2vbhZHu6p8WKnwPtTnYDda2ydsOnVlrqeT4VZ8rFMwPZYHUpVx9gkgYv-PxKmYfMXuCGGuweO5yd_w5MIYTxWAUy8-Yhpd0cv5m4uql1gExWbrvSdOUXWIc&oh=00_AQXWY9DuWCFxyAmby7u6_MhIs36OTqLXWbT94Bwq_ptOEw&oe=6B26868C",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/698968175_1656067052332443_4147636824790980425_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=py6eLqP5UigQ7kNvwGoQmjW&_nc_oc=Ado3231pr55MHf5fWK44RNIe_fOJMKDRmKnDm4bRbqQooQZgFVgcnBs3RBQh0nP1xYw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQV1XZE9-CXSCVvOIjtUlRorqC3DlcpnkmMlOQl3QAOCHA&oe=6B268A87"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 163,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 164,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "POV: Your entire skincare routine fits in your pocket"
@@ -55,16 +55,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOd1-RYzKOQM-00hW_-CJGFJeDTTJRzLaACfid68VhNQNHO4hYrNWdnR_kpEE62kJ_kv_EFLIf5CPCMUCop4XJi_tW-vCKAMPi7FZvkgA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=sbtJm7iW0SoQ7kNvwHxT9YW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEwMTY4MTYxNTcyODUwMSwiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3ZGGfTIRj9kJ6n2xZZVCULr8_jQcPhG4NeuUaqKj8eLQBJEXQ7wzAkrMof6Yy-8BWiTKPeuxiV1S-VgOKzuv8B60Y4HbhKj1me-LOfYfpiD3-Wfkz0_WeGYnmo&oh=00_AQV6UpwZzzd9ojdg3Rup6VwrQ401SzPVc7SYLhe2l1UtpQ&oe=6B24FC4C",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/817096375_1605290301081896_5829840162615045190_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=h6kJIjQqYgwQ7kNvwF3Pi85&_nc_oc=AdriUrXK0l0t5JKdJH2zonnDpGEG2shJIyXBwKQ_ZrKn_qv06n4EsTpedjETgQV7ZSY&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQUJ5Dfd4VtsmLzkzm3s-lYbA2knKb0bkX7-cuMh9jyr5w&oe=6B2517B3"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOd1-RYzKOQM-00hW_-CJGFJeDTTJRzLaACfid68VhNQNHO4hYrNWdnR_kpEE62kJ_kv_EFLIf5CPCMUCop4XJi_tW-vCKAMPi7FZvkgA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=pay_0meVx_MQ7kNvwGBWB50&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEwMTY4MTYxNTcyODUwMSwiYXNzZXRfYWdlX2RheXMiOjgzLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U273vodSTRi68RuMkVtmH0bCoCC6Z9oJ33LCWu6S3Naf_ObxhbjB6JvbwXnNle6J2fTQAeRnQgIO2T_4vzz0vy2c2qLLnGZm_qnL-St6-A5CH0l8Xj5tl-DufHE&oh=00_AQUfGia3Xkjsc77L1ewwtwvSS4OPDgw2VDyTAuoc9HLeFw&oe=6B26860C",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/817096375_1605290301081896_5829840162615045190_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HbNHH4ksKukQ7kNvwF6mM3o&_nc_oc=AdpfUrhsj2wc6s2P-kXt3b5PrfcXwAxSJe3AHxd3AbcR_st4SyAQ0wHt5PkeSKBdpPw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQU-m0D3vj6dSh8L2K5CPxEkdUlHNtQ86ZrPxq8amh3ubA&oe=6B26A173"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-10-22T22:59:34.031Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 89,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 90,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking"
@@ -112,16 +112,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNeNU2pOT4Xo_Wumzqp3jhqxQdFfM0iu55Chd0KorMJ2ZgV8czNAhK_vUTvyMmdqixJcSkvjEptcX6SJllIhi9zUJtvUrhDYnmoUihhqw.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=ncV7-fRt8FcQ7kNvwEbB9SA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjY5MTA1MTgzNDYxNDI5OCwiYXNzZXRfYWdlX2RheXMiOjIyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8VvvjOo1izEy_JqnhUB8OOu2lSbMahs3diZwtnYsdbnPi5CwmBhQyhcVM96XBFLQCyZiW6qZyBAXc7T8VqtL6YRwVWklY-tE0VNLA4cQbmCVkfgwPeK7Uhhk9w&oh=00_AQV2ZB6hQAY4JlbpLlBGBNZ4Q8ka9r540mHNkKm_Ss7Vig&oe=6B250CE2",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/688031610_783498598030062_1290299876909552813_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=tZr46aUeltwQ7kNvwEebGEh&_nc_oc=Adojd16GtxwcLecSm4AKB3rh2DvGCbXDOZoJiNV-DWtiNPOsrEOq9cjV_NWdEprFOmw&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQVZjsy7B6VCH6koA9vRrR5UVyoEyBY4LysdAavTM3vitQ&oe=6B24E2FD"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNeNU2pOT4Xo_Wumzqp3jhqxQdFfM0iu55Chd0KorMJ2ZgV8czNAhK_vUTvyMmdqixJcSkvjEptcX6SJllIhi9zUJtvUrhDYnmoUihhqw.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=ncV7-fRt8FcQ7kNvwGNZw1Z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjY5MTA1MTgzNDYxNDI5OCwiYXNzZXRfYWdlX2RheXMiOjIyMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzqxqdwtIA0fHEJ7LKsoN82kkas4LCMgRuJgJkQ2IxPBUW_tnZW5Dr7vIn7g7wMhZcRBLCkKY4PC3saz6v68XUQvFrpEKwHo2_vc1OR4NYiajAUQQwGnfXd2tzg&oh=00_AQUL7bXnNOjs6YXjX4TYL5i095oq5e8_NNGMosA5BWLdBQ&oe=6B2696A2",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/688031610_783498598030062_1290299876909552813_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jnnCh6pD4AEQ7kNvwE855zY&_nc_oc=AdqpiGDTZtYyVdjUzFWxVd2X2KlIgyPiruSahG0OOE57NN23YMeJpXHeIoA3TISNdsA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQW_cLvy9zDlwIt3biahg57zjmwRFNlChFF5k7oQvFyGEA&oe=6B26A4FD"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 151,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 152,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking"
@@ -171,16 +171,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOFpeXeCkx1XH8BuTIbBbFDcOsIz3NqjH95Ktv-oLv1ca3LtNQWaQgu7gP03Ha_yZjQokQAhXV4vPHDqAe5GnjDCviNEwJ65c8K2JDRlw.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=VGO-d-4_is4Q7kNvwG3Pjw1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTE4Nzc4MTczOTI4NTk1LCJhc3NldF9hZ2VfZGF5cyI6MTM0LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8I7aH_GdzakfWaofvtbczTOp9Ds2opLUXPIROUZgwWBNDaHZ3TWEseP4rrVcERWoYzyTIEKH-TCWwzHIx66Cngd8z1JGX6Km_T-lQHDa5kG_zucrQkQXZrYnfU&oh=00_AQUxS7rDhjUTTLSdGfFWsn1pnn0ytyYNKBlzyry2fj9ZOw&oe=6B24F22A",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/761946685_1438813794744959_7294249397880003961_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mH5DJGwabb4Q7kNvwEqk084&_nc_oc=AdpIWMEtnlF7dfY0Yc-K9lOypj0zQhjh9ixt9IY08athNrqwzJ7-RuqLx4bQjH5TDBc&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQU89-cPjRASZvUxdnWEP4ZGGHs7sxayTWPqdVbpdRsb4A&oe=6B24EE3A"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOFpeXeCkx1XH8BuTIbBbFDcOsIz3NqjH95Ktv-oLv1ca3LtNQWaQgu7gP03Ha_yZjQokQAhXV4vPHDqAe5GnjDCviNEwJ65c8K2JDRlw.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=uVGcQHUZ31kQ7kNvwFGoDxz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTE4Nzc4MTczOTI4NTk1LCJhc3NldF9hZ2VfZGF5cyI6MTM1LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4eCeOGv4p-P8hp1wW1X-FfFQmtHTOynda2XNTNOOYuiH9n2R6LzAuAzfz6LVpaW6os1i5Hab1ZT0yYw0oaAktO9gifS3Dt6ePACLdyhS4R1MO5I0Xu3gVHC3Gw&oh=00_AQVF5nnlm9UpJMQKPVCr-mhnDwoYfkjnNPzt7j3ks3Zamg&oe=6B267BEA",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/761946685_1438813794744959_7294249397880003961_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=RaEc9CgBQiYQ7kNvwGz76lt&_nc_oc=AdptOcPYxFL0EygrTAu88YZdavaRAZ7hnqUDZkS7Sp-H10Zh0aqHrfR5m2X2JMKNTIE&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUy0y94LcrAXncLRBM84KdvyKkiDiJeONf0swivwk5guQ&oe=6B26B03A"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 89,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 90,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking"
@@ -228,16 +228,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNdZ0UPvY21wlCWRh1AnTedJV2Dk82t_ESBrxFr1BIkxtzkVhJIBmZMXRJvHALlRI8ftXIZtFFsJgQ1BYvGDxrcWYOJq1c1Pzbe-Gn0eA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=3u46h46XHuAQ7kNvwGgPfIX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQyODc1MTE3OTQyODgwOCwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjcyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4J1dWcQumdvwTiC2Rw6D20P_t8YC4JQPvTFSSEum0kK2jyQdpocClMlyrdeXJeu24bY5JYPAO4Xe4tFvLvds6b4vrngXXFKNwk6kSXTP9ZrtE9H4879euetSMw&oh=00_AQUCXVshKK7yQCLjJyc2IXMw8Ooj7CMI7VEZxMAEzgelyg&oe=6B2509C4",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/913714039_1153173277298151_4853399701580040596_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=md4nbv_txtkQ7kNvwGzdBdi&_nc_oc=AdpU3EKY1zh-me7AMDwfYkOK3TLvgZHbn_WFv04JR1DilG01ZPvILtYOMOONbglf6jQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQWCZwQ8miMPXEXYxaGMCnvIaX9sVU4xonTJV1Ut-Ys9SA&oe=6B250549"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNdZ0UPvY21wlCWRh1AnTedJV2Dk82t_ESBrxFr1BIkxtzkVhJIBmZMXRJvHALlRI8ftXIZtFFsJgQ1BYvGDxrcWYOJq1c1Pzbe-Gn0eA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=3u46h46XHuAQ7kNvwFvKSpl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQyODc1MTE3OTQyODgwOCwiYXNzZXRfYWdlX2RheXMiOjI0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjcyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5qqNEJt7yqIx5JBxyiHS63mUZ8IyT650306cwK1C0PKtI5-4noOoyGdoMDzx2jXM_nCLSbk3UnWbQbisW2SpttG4wt2XvEE9C5Tfdk0VKz5AxmPMxFr-QuIXnY&oh=00_AQVPRF9WnSDDmIYsfSD3QJfmYsxID4WavACO8gZW482kZw&oe=6B269384",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/913714039_1153173277298151_4853399701580040596_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1ftGewh1wLwQ7kNvwEZj4a4&_nc_oc=AdpVCCtrcUajJYDH0P-K2Hw98FzgVnqGwpMn51-wUo6byXp4-jpATUgSIJHM6gJKn1Y&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUvWpoLAMdbalufqEJOYISKc1vdayY8qdmh5ktDjqzQ7g&oe=6B268F09"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-30T20:50:51.807Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 17,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 18,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -283,16 +283,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMtEajZB8glJphDgcVL_ds9v4kLlMHa4RleJhqYMU6ImHu1kWmj8HES1XNRKUT-jZ1JKioLsw42aVR_xpl5Jh4hIVDRUStuI6T9I94tCQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=FIBPxiJ1BI0Q7kNvwEOPbJ9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEzMDQ5ODc0NjU4MTI5NSwiYXNzZXRfYWdlX2RheXMiOjc0LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9DcOWc1K2hDKPzHALsQ0VlUu32onGrvUq4AN8_3QhZkFXpZgAO5mvti99VVbj5Xpgik5HNKcdup24v3u-pjG87McZHa8Qh6G9ntIZRh8nVvf32ATOPZycCnUc4&oh=00_AQVE-f0BdaTUOwfxg7n-udc_ADCB2XtL78DWZar-F0NvXA&oe=6B250FCC",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/830272135_1625527932516193_3198237814573795621_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=o9z34IdncqUQ7kNvwHDvsLP&_nc_oc=Adpo7yXM1vJka4TkNGBoIAix1MJjdOodeoGqVG-acHKPkNN-G_qceHdtnCa0-oOn7yA&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQVxr653QR2RCtCMzWf8VOLbICOgkgvV3j4txeJqQRFbGQ&oe=6B250D27"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMtEajZB8glJphDgcVL_ds9v4kLlMHa4RleJhqYMU6ImHu1kWmj8HES1XNRKUT-jZ1JKioLsw42aVR_xpl5Jh4hIVDRUStuI6T9I94tCQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=FIBPxiJ1BI0Q7kNvwFGxAZl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEzMDQ5ODc0NjU4MTI5NSwiYXNzZXRfYWdlX2RheXMiOjc1LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7PHN3hrL_dV6zUi7r_zFcPdqO39hPOQMWcqWjOLrw2PRbkKs5JnMZMgMHNwpzi-h8DpEGLxHZXHOhUm_XHPDrvBpjx-VWSKB-4zqaOXAYmY98HuRGWbdlmfdD8&oh=00_AQUQWZLsexHTdj0Lrv4RmwAlPRzT_Jw2SDxRtP9uFZK4wg&oe=6B26998C",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/830272135_1625527932516193_3198237814573795621_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=o8f-kjAwMtcQ7kNvwGx7hVA&_nc_oc=AdrHYS7acVKCKI3uKmTjcfDaz_z_zZKsSRyQ7vSTB-usw1XoKaTr0cpAqsmX3gGO48U&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUWh_jgE6GLTaimJm2cXy-w_IxzMcasdw5d9SOHQsktZA&oe=6B2696E7"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-11-21T01:06:27.107Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 34,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 35,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking",
@@ -340,15 +340,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/720267342_2780280259016265_4094994459539666958_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BUN1JfKGZ_AQ7kNvwG4rUf6&_nc_oc=Adp8m9WdEzGplouJnGcforEBj1Cdumgk9yypDTVshP6uWZn72xJH6Yrum4On6njf0QY&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQVpX1ArxJr6cIZ8pZGOadcAjA7-ErNHMwzINvvcgc6HTA&oe=6B2501FD"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/720267342_2780280259016265_4094994459539666958_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_WNHlfRpPt0Q7kNvwF9rvoD&_nc_oc=Adpm_MB8gv_3kC4biDqDx4fgI7pVQdSQij7VIca4cuZaBx3EEKccU6GQ-4-GDk0I9JE&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQW9_x8phKQ4Kn6g3ZLg0o26SsjzUuBNjqwIonlyunTeAA&oe=6B268BBD"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 8,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 9,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -388,63 +388,6 @@
         }
       ]
     },
-    "1764469201491431": {
-      "adId": "1764469201491431",
-      "startedRunningRaw": "Started running on Aug 1, 2026",
-      "startedRunningOn": "2026-08-01",
-      "text": "Spending $500+ every few months on filler? 💉 There's a better way 💡\n\nPure Volufiline Ampoule uses the same volumizing extract used in $200+ French ampoules — Zhi Mu Root — at 100% pure concentration, with ✨ zero water, zero fillers ✨\n\nThe result? Visible plumping, fuller cheeks, and hollow areas softened WITHOUT needles ❌💉\n\nWomen are reporting:\n✅ Fuller, plumper cheeks\n✅ Less hollow under-eyes 👁️\n✅ Softer, more \"filled-in\" skin\n✅ Firmer, bouncier texture\n✅ Instant hydration + long-term volume 🌟\n\nAnd it costs less than ONE filler syringe 🤯 Do the math 📊\n\n🇫🇷 French science >> Western injections\n0:00 / 1:22\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM0ZJlStj9M5vWoyPAOnRUPNPKSFbt9O7uHLplYehcPXBvGOjLsUwKU2ce39dwpyLqYWc-Fn_uhE4QmoVeE8SHEnB0vuu-KC3KZ0W4g5A.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=IhDILkrZcScQ7kNvwELmB7H&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTU2MTQ2NjA4MjEzNzgxMywiYXNzZXRfYWdlX2RheXMiOjEzNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjgxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzJn00VN6606N5GQ3IXwcN8gnFNHzRPpjnD3vCLDliKpj3I7qGvtns9rg9AJV1p0YOi2_k1w9ZboE8_SdLpqaMHtVKInVIdtAPQjvAqMXerVgc93T0KYJcbpJrM&oh=00_AQUtEv3_50AsOaB_i926F3_xGSlHDB6RtHnJsJjBvAQN1A&oe=6B2508CA",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/761393474_1346924660843854_1005160551789748386_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JKgLw0rmAdIQ7kNvwF7Ebf7&_nc_oc=AdpjxmAu4EQ_2T3Mz9nJGB5HnBWkCTLO_xYvZ-rWYgPHziNh1NxoHeKaN6bokDQE0oE&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQWZAc2dfOxoyvHkdC-IgigQf__L6Q4zq7lsCTuB-4UEgg&oe=6B24ED0D"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 12,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking"
-      ],
-      "hook": "Spending $500+ every few months on filler?",
-      "euReach": 9998,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (533)",
-      "euTopCountries": [
-        {
-          "country": "Sweden",
-          "reach": 1437
-        },
-        {
-          "country": "Ireland",
-          "reach": 1399
-        },
-        {
-          "country": "Spain",
-          "reach": 1065
-        }
-      ]
-    },
     "1317396973186372": {
       "adId": "1317396973186372",
       "startedRunningRaw": "Started running on Jun 10, 2026",
@@ -453,15 +396,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/719519754_872679392556999_1486590955969739790_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9aG7R4BNyGgQ7kNvwEZYQlo&_nc_oc=AdrLuVpDYgJA2oLUPw1ruxbI29McersL5Nlt-yggLhTJ7FpE5NrTKbOcIougbK4HHLs&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQU1us6TT8NKsKPgOZTlaWwUbc6eVoRDSnBI3ywESIPEqg&oe=6B25128F"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/719519754_872679392556999_1486590955969739790_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9aG7R4BNyGgQ7kNvwFQpXGx&_nc_oc=AdrSrP5bjbSJjuxapNeaz6TbocnVh_1YCrkjXU-hUhdLFCNgn7KkkRjgugqmhd-Z-90&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQVmHQqLtWv6qnR_ptxNtxPfet32V17JXHlHR7KMU4mJiw&oe=6B269C4F"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 8,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 9,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -501,6 +444,120 @@
         }
       ]
     },
+    "1764469201491431": {
+      "adId": "1764469201491431",
+      "startedRunningRaw": "Started running on Aug 1, 2026",
+      "startedRunningOn": "2026-08-01",
+      "text": "Spending $500+ every few months on filler? 💉 There's a better way 💡\n\nPure Volufiline Ampoule uses the same volumizing extract used in $200+ French ampoules — Zhi Mu Root — at 100% pure concentration, with ✨ zero water, zero fillers ✨\n\nThe result? Visible plumping, fuller cheeks, and hollow areas softened WITHOUT needles ❌💉\n\nWomen are reporting:\n✅ Fuller, plumper cheeks\n✅ Less hollow under-eyes 👁️\n✅ Softer, more \"filled-in\" skin\n✅ Firmer, bouncier texture\n✅ Instant hydration + long-term volume 🌟\n\nAnd it costs less than ONE filler syringe 🤯 Do the math 📊\n\n🇫🇷 French science >> Western injections\n0:00 / 1:22\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM0ZJlStj9M5vWoyPAOnRUPNPKSFbt9O7uHLplYehcPXBvGOjLsUwKU2ce39dwpyLqYWc-Fn_uhE4QmoVeE8SHEnB0vuu-KC3KZ0W4g5A.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=IhDILkrZcScQ7kNvwEPD-7m&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTU2MTQ2NjA4MjEzNzgxMywiYXNzZXRfYWdlX2RheXMiOjEzNSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjgxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1Zdfrlpsq7Q0z7OJVeoCiXL1OEpiZS2p6LVEFIhu_x28Z50b2CoPmuaF-syuKOaZgCN09rBCh6gKB-4z0GK9fSMMUzsdMh1UcGXNNeqkFvnRxguIAitHy2os0s&oh=00_AQWY76A2DpwodzXq95RoblFR-eJ7TNWHtfsTYQI_y7U_Jg&oe=6B26928A",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/761393474_1346924660843854_1005160551789748386_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JKgLw0rmAdIQ7kNvwEJkl9e&_nc_oc=AdpZ7m05aNKZPOYtW8FGmOdg4De-rDNhVXGPTnvcKgMPmMhP5sMfJw46OaggOdriLks&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQXY3XfyIj2VJ8dgxWKnxfToGeKnR5K_bWcyidUmXt7cnQ&oe=6B26AF0D"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 13,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking"
+      ],
+      "hook": "Spending $500+ every few months on filler?",
+      "euReach": 9998,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (533)",
+      "euTopCountries": [
+        {
+          "country": "Sweden",
+          "reach": 1437
+        },
+        {
+          "country": "Ireland",
+          "reach": 1399
+        },
+        {
+          "country": "Spain",
+          "reach": 1065
+        }
+      ]
+    },
+    "1018703711278514": {
+      "adId": "1018703711278514",
+      "startedRunningRaw": "Started running on Nov 23, 2026",
+      "startedRunningOn": "2026-11-23",
+      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\n0:00 / 0:53\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQO2BEPaS5bPUjfsGVLEH95cfTgqKup041848lNG3k0TddIXxck_Qc-J9Dh0FF-w7Z7ps5M5foSG7mGE156ynHqDuY8Csv1kYKT4e12VMw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=gGB4Md827KcQ7kNvwFDWqym&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkyNjAwMTk0MTcyMDMzNSwiYXNzZXRfYWdlX2RheXMiOjIxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz94ow1VSG6QFChRlBigln8x_6qiMEcDUhnGginArB0F_jm0lda5ToujfFfjLFrI_Y3TiIJ08q1rxdcZnJiZpMGhHrgdIpmkIEl9YTnqQ9d88i72TUJ0yZ7fhog&oh=00_AQXvbTJeZz8SgGwWNgMih6CzC09OsX6Vm3_NpmYEn2cSaA&oe=6B268F33",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/927474441_1423238156558834_1459405224811758034_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DKh-dgCrVcQQ7kNvwHT0IM3&_nc_oc=AdqZnbcMoaG57XSO42p6LCyDXiPzdkLlkXlbU70mew5-n3SNEKPAWDTbAe28AcOYtX0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUzgY4EJe2SX3NFgZjUmWkfKW59EPgSME3quImNqU4H7g&oe=6B2697A4"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-09T04:43:00.014Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 7,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking"
+      ],
+      "hook": "🧬 Your skin stops producing NAD+ at 25.",
+      "euReach": 13035,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (1,024)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 2449
+        },
+        {
+          "country": "Portugal",
+          "reach": 1472
+        },
+        {
+          "country": "Greece",
+          "reach": 1219
+        }
+      ]
+    },
     "1271910758362778": {
       "adId": "1271910758362778",
       "startedRunningRaw": "Started running on May 6, 2026",
@@ -509,16 +566,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMVlvujr933fwrTtVZH0jhQ-mgnocxv_h8uaDf2ls1wkk9YjoLDTRN0R4xz-tXNpuhn6EwRqP-cmjpynlFj4C59fzknznbYmsii25m6XA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=PqD_yACRVg4Q7kNvwEVSXkX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTMyNDc4OTg3NjI1NzQ5OCwiYXNzZXRfYWdlX2RheXMiOjIyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9-hMuRrC4oatNQoeJabfsJI3LkVSE7HIAfJ9hXmJbd-ne5GaKYAziJDZTHye6f1_oJY8UycFx_folLlsgGgCqFcI8K2FyxYuCHe5AsOfW-dtloP64lJbAS9TkI&oh=00_AQUN5cmd4X_jWPH7e3-Dmo2fyO556bGsbJp6dFPeoxxCyA&oe=6B24E2B5",
-          "thumbnailUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/692346348_833635896087319_6857544372587485523_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AK9imD8_luAQ7kNvwE1KyGF&_nc_oc=AdqiI2OK6wmCVCfWvROAvd2J2QhxLmDPb1zNYn-GvuWwFmxFSL9Ap1WLCSdpPzGfJzI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQWr9eM0hnTQWIUy6tcx3CAUc2Z4jWeMHgXzuHRFVrnTbA&oe=6B24E6CB"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMVlvujr933fwrTtVZH0jhQ-mgnocxv_h8uaDf2ls1wkk9YjoLDTRN0R4xz-tXNpuhn6EwRqP-cmjpynlFj4C59fzknznbYmsii25m6XA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=PqD_yACRVg4Q7kNvwHwLaS7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTMyNDc4OTg3NjI1NzQ5OCwiYXNzZXRfYWdlX2RheXMiOjIyMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U33edlEvkhPXWtvAeVwtlPMpW8MUStmWpsydyw4P1CrtwPV8O0nY2xVL-BXSjDySXu4qhrRNgNNYdCs423ukdKp9TXpFXmy9Lilv1GnXt37W22yAXDwz3u4Pu6I&oh=00_AQUPEmvulBwdrmdJaIqKytkssmX46-RfqY0pqEkY_je8Dg&oe=6B26A4B5",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/692346348_833635896087319_6857544372587485523_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AK9imD8_luAQ7kNvwF2P6lh&_nc_oc=AdqqNrUSS-aLMNNrdzQ60XEMVbd7QLjzozBO1WSO5tjXamq0JpgdcZaNq8jBU3lAQwU&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQXIEg7piDgLAEZB1vxtGWpF9aP2YEc7RvCDwIpESt0d-g&oe=6B26A8CB"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 8,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 9,
       "notifiedAsWinner": true,
       "angles": [
         "Botox-vergelijking"
@@ -568,16 +625,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOUCVTK9utbnObFxNTdPvfXDu3b9UJn8qHmh9gJm5g5093Cwd0f2s4RhVWkc1NrLF2Wi1h7q2Qma_QtAyqJQRK1E68R_mN08tHivtXYww.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=XcnvHMYhH9MQ7kNvwEcHGM9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NDUxMTQyMTMyOTA4ODUxOSwiYXNzZXRfYWdlX2RheXMiOjI4NiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6mFrF76QKbUsrBY2wdjJPReHgi9IyHJHld0WCLbC97pmSeTZOJPs4mevEdYT20tm6ToH5YLcl35UV8B98lYqlxukKot8dUEUaNTfGcMxX8jRD8HcIq9OwCVP6s&oh=00_AQXlU7ud0aRwnwmxoHX1imdDeJ1OqOCrFEW580Jolm84Jg&oe=6B2511FB",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/645478788_1018834764190476_6200599693819222197_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dEPjW2wVs58Q7kNvwHuUK5H&_nc_oc=AdrA3CvqDu2Z5DCSlVgmgxALSXvNNlSQEH9nsKIAt9pCuuA8Hn320k3eh-m2dKabqYo&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQXUlGh1JePCKq0AH_Imzq2CnPKqC5RTz5a9cHduBRs5lQ&oe=6B251690"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOUCVTK9utbnObFxNTdPvfXDu3b9UJn8qHmh9gJm5g5093Cwd0f2s4RhVWkc1NrLF2Wi1h7q2Qma_QtAyqJQRK1E68R_mN08tHivtXYww.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=E1uYRrG24SkQ7kNvwHOt4_v&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NDUxMTQyMTMyOTA4ODUxOSwiYXNzZXRfYWdlX2RheXMiOjI4NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0EK4rr3zKZ6cTj18Mz1fc10QTgZItK6-hiKSpnvM-rl1oi_9FFgmSNbqp3n7d2286xVz9LcGDjASUDykS1cjZTEkBwS2Du-uXhioVPAvVxJc13nUjIhbF2GWj0&oh=00_AQVOUotMR3NeLZwVqeHvY4V12kY0JMAqnPcWB2VE6HsfYw&oe=6B269BBB",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/645478788_1018834764190476_6200599693819222197_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dEPjW2wVs58Q7kNvwHnVT42&_nc_oc=AdqqluN3kF1lQozrAbxry0dZtYXg7PPilt-mPmFOb1yv2MULRTCu8yjJHu-MrWf38wI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUrr7SwP5ENYK8iNbdWWa9o1G4y0DqnjjJdTlaJE6jUsw&oe=6B26A050"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 8,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 9,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -625,76 +682,19 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMEPdIN0vLUESraN4W_X7THP3R-0PyTysqTJ-3DKJPh57K1ECtnJGYgfghbp8SufXLj7WH__p8qmVydsqtGU4gKwKyiVYt2CnyGbtgx3A.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=o4aKlR5s4QYQ7kNvwHpumKo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjMxNDAwNzkwNjEwMjA4MiwiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjYyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0vHOz4Aul3o8373RYftNvk4zZnxF0HvugQ04UvecuZixrOH58mI8qX8Z7SldFrv-mYFFrmlJKC-PVsx_3S0A0mtq3E6bG4wwoyp_5vaMTsR48ew4pLZOTCT-xY&oh=00_AQVpBLmXHjDGPBZ1fMW3X_HjwX2wn9KJcqZx52oriDmVBg&oe=6B24E701",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/886086083_1474396644543782_8654313508815254185_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3-1q0UGR36cQ7kNvwEE9ERd&_nc_oc=AdqMGJViPd89kGs9HEaTmXamp-lyx6b9cLqVI1GC0BzuzQUPp61vJX04qfhkLUVtjcE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQU1qqOmd-aRCwQjiK8fr0A_En2o0F44PCaDELFA9XCQlg&oe=6B250AF3"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMEPdIN0vLUESraN4W_X7THP3R-0PyTysqTJ-3DKJPh57K1ECtnJGYgfghbp8SufXLj7WH__p8qmVydsqtGU4gKwKyiVYt2CnyGbtgx3A.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=o4aKlR5s4QYQ7kNvwGv_YNr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjMxNDAwNzkwNjEwMjA4MiwiYXNzZXRfYWdlX2RheXMiOjQxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjYyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3_-hUax6NkafWN3ob-VR3NXwgaP5JHM-7b0ivqi1LHwOkoBd-efrm0g97DaSZm90egl90WzWBvzjLE9wFS6i8uoWp3pbv8KgPO5a1bRmHbGh8xxL0k-DxxkxRY&oh=00_AQUKqOJueNJf9smqyfBNebH_H2V1XVc0JDSjoqdHiTm4pA&oe=6B26A901",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/886086083_1474396644543782_8654313508815254185_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Y_gcjnjJxzEQ7kNvwEKYggx&_nc_oc=AdrPvlCDJgG-7E250alHTarRUiW6uMTkZRp9_UblaHw5MysLSVdRWRvP0V3yBqWuze4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQWulwMqm8oARZox2a8wh5nZN_fD1G4NoMP59uEx0gIeGg&oe=6B2694B3"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-09T04:43:00.014Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 6,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 7,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM"
-    },
-    "1018703711278514": {
-      "adId": "1018703711278514",
-      "startedRunningRaw": "Started running on Nov 23, 2026",
-      "startedRunningOn": "2026-11-23",
-      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\n0:00 / 0:53\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQO2BEPaS5bPUjfsGVLEH95cfTgqKup041848lNG3k0TddIXxck_Qc-J9Dh0FF-w7Z7ps5M5foSG7mGE156ynHqDuY8Csv1kYKT4e12VMw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=gGB4Md827KcQ7kNvwGZzhmd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkyNjAwMTk0MTcyMDMzNSwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8NPzsu9DOJ_LdfRnWUctUvE1frJTfvI9bDkTbZ1FjUZJI8j4BkalfNn2gntfVv4mWxLVOnBITQ7m21L0VutJFhpgZpPcewA3aUtVJF_1-tQU0PV97oZsX2-WDo&oh=00_AQVtYfVWpozmgLFMHT-nDbKEOT8f5NbVtXH7gemgvljO9Q&oe=6B250573",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/927474441_1423238156558834_1459405224811758034_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DKh-dgCrVcQQ7kNvwEhnuex&_nc_oc=AdowljJdrDbVnggSNdZUZ3tikb9etCbHqMA39PlFR1fCJMnS-OlfRIdUIR9jz4hZVpU&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQWpCtvc113nuvrydUiO6QJuIgYT7fsYB87AM3uxCm5FzA&oe=6B250DE4"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-09T04:43:00.014Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 6,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking"
-      ],
-      "hook": "🧬 Your skin stops producing NAD+ at 25.",
-      "euReach": 13035,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (1,024)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 2449
-        },
-        {
-          "country": "Portugal",
-          "reach": 1472
-        },
-        {
-          "country": "Greece",
-          "reach": 1219
-        }
-      ]
     },
     "963098766474149": {
       "adId": "963098766474149",
@@ -704,16 +704,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPvtF_Yr6XQevPjZTMW1i5ILHLcYXfc5WKhnsBaXnBmT3HivXzaVteXfa-tMRwzKnJRgrRNQpvm3O97bz0umxtkJlZmIaEfV9kK_JkT9Q.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=p6K8wXwZNQsQ7kNvwHvAlR4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjQ1NzI2Njk0MTM2Mjg0MCwiYXNzZXRfYWdlX2RheXMiOjIxMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1ZCrImZKoN4sT_3qOsUYmU70tVX0LCnFqIpMqkjWRUlvzFPTC-K3DZpMbhxyIR9xniWkHuYoxq1rK_BDLyBpPQ2dKdnPDZX39vaqFs5_I8zINmUsfeDu7Y75FQ&oh=00_AQXIvcilj2hNDaVy6spqwKPxp193qcQ5Q98XRIwgmF2tIA&oe=6B250F6C",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/700015085_1311547447774958_8571194549841071442_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Sdi6sugvePUQ7kNvwEghfpL&_nc_oc=AdqHJxerrLn_4c9M1_Fwudr18-cp9UtDtFr8GKK8HgqmVZq6opJSV3n7nAgO203LMg0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQXULFKKyXwR5r0hjBufdmiLWKmxjoUiwbX1y-zep4fKRg&oe=6B24E37D"
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPvtF_Yr6XQevPjZTMW1i5ILHLcYXfc5WKhnsBaXnBmT3HivXzaVteXfa-tMRwzKnJRgrRNQpvm3O97bz0umxtkJlZmIaEfV9kK_JkT9Q.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=p6K8wXwZNQsQ7kNvwHCzXGU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjQ1NzI2Njk0MTM2Mjg0MCwiYXNzZXRfYWdlX2RheXMiOjIxNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7bTYwko1JJRrAeHH4sc5Ow34LmW_1RbcYQYnlTHlynfkUdeG2MVQT3FPQXHgv34O7YYtFhQk0pjKYQjV-28UBHx9dHb9ugzt5Q3jzo2E-BpwMZr6ja_SXFyfmM&oh=00_AQWgEWN7og0ppsvCfM5PHANk03tfN1I1wtP_wrJUwhrCAQ&oe=6B26992C",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/700015085_1311547447774958_8571194549841071442_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=uQ8KK9GGdZAQ7kNvwHOVs5D&_nc_oc=Adqd6KGT460cWJ_g2kj5jMiiGXMBjkty3btJ8VZK3o8kY2oXKYahGJ9HoAejQUJ-6hY&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQXv_ufyGwxSqI2dj3tcLIlza9FSA4m47HXtxIqwCtZBzg&oe=6B26A57D"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 7,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 8,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "POV: Your entire skincare routine fits in your pocket"
@@ -722,19 +722,19 @@
       "adId": "3951412564995409",
       "startedRunningRaw": "Started running on Sep 5, 2026",
       "startedRunningOn": "2026-09-05",
-      "text": "SAESKYN.COM\nKorean Glutathione 7 Dark Spot Erasing Serum Patches\nLearn More",
+      "text": "SAESKYN.COM\nPure Volufiline 100% Ampoule — Volumizing Booster\nLearn More",
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/796910921_1072097938800774_7416479359410869802_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Fi30BNHEiVEQ7kNvwEolE0X&_nc_oc=Adq1bhZualNaavAaJ8-UO5LXqNJniUdoB_rdcqyr7OQ091FxfyZK4AUvI3RuqtDdiIM&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQUhSXBGAGhWrQ5Q8FSZFQsS80nnciNAUQCwqRV-tJnmeQ&oe=6B250E4F"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/795775172_1533461995133739_3114372630286663598_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HobF-PdXi0cQ7kNvwEUL67f&_nc_oc=AdpG20SQc-xFnXpdpqlWyylzzKgyM7lvkpV-Zw0k6TxyBGYP05BVyQ5U_DdUcRzVtKw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQVu-xfiuK_VB9gujXRrTdMq2Jv-pmMWMh2vKzVQuaZH1A&oe=6B26A80F"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 8,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 9,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -778,19 +778,19 @@
       "adId": "1024439493798644",
       "startedRunningRaw": "Started running on Aug 23, 2026",
       "startedRunningOn": "2026-08-23",
-      "text": "SAESKYN.COM\nKorean TX Astaxanthin Overnight Peel-Off Mask\nLearn More",
+      "text": "SAESKYN.COM\nKorean Glutathione 7 Dark Spot Erasing Serum Patches\nLearn More",
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/782385706_2346189319520245_4185089838664395550_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5oC7XH3is0oQ7kNvwHCm56d&_nc_oc=Adqw8xe6dqNCTef7esBOJFYw4mWi3cmWtKKnZVUJnEF_0cfkEQQ-k2VZuwjVBLOoA-M&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQWElrAPKVC0K8NORpJkvMIjdur18bXg_FBs_k1Qd5tRbA&oe=6B2506BB"
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/779357210_1344922714291265_1981574027017991520_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Nd8YSWk01G4Q7kNvwEyOxRJ&_nc_oc=AdpfmhZhJzeVBQ2zBtTi8L8WBVTCy7Cpv6p25s-76dtrmeKiyWMJ636FuWzMBiVUJu0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQWjpWwR-j2x447tXRkn9PGE2qNqCq4AG1N9ZSrzLlOlFA&oe=6B2682DE"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 7,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 8,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -838,16 +838,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQO68WfoX-hGKr1VNYgFfaItOmiENL-y12CB-PWtIhPx1c0NDo3zcYdjRfBJ__ZhqXzD6wzpAVVYFemYMk_Xroxb-MS7kZLdC4ZCoyH57g.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=TlgH-Cskxs4Q7kNvwFYwgf5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY3MTY3MTMzMDg3ODk1NCwiYXNzZXRfYWdlX2RheXMiOjI4NiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1Ow2jv1GjFictA_rLL9Pyi4BPz_Z7rSPrOV8SVQQtOmWm1KMdaSNsmIrBnXA66cWwdFlfpEN4XPqJiJ17tRQyi4SihfNy_V9vsk5jZamGtotqTDljRUsP2d8EU&oh=00_AQWSRv5wykPlcS9VWqUKbtbQ3bhTys2fxzQ7IYsxwYaquQ&oe=6B24FF13",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/645592836_1433676218450525_8644582747956654308_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2OEDk7G_Q0AQ7kNvwEgn__v&_nc_oc=AdrL6d_n21e_H2qU-8PgD9K8qkqCScUZh4rZf5Ex_1OZgcl67G9n5zPLzvFFaaRBsZE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQUYmH7JPQgf-_yJJSdHwMqADR67WZnoRg6qweKhMJTj1A&oe=6B24EA69"
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQO68WfoX-hGKr1VNYgFfaItOmiENL-y12CB-PWtIhPx1c0NDo3zcYdjRfBJ__ZhqXzD6wzpAVVYFemYMk_Xroxb-MS7kZLdC4ZCoyH57g.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=TlgH-Cskxs4Q7kNvwGA9ilJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY3MTY3MTMzMDg3ODk1NCwiYXNzZXRfYWdlX2RheXMiOjI4NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U863iraC5JL8xzFzZHSEBusrLW9jh0N6fHhAYeja9v-Ct_jLGgjnGtehhv-f76a0Xc3FuuGeAJ1KZRBr2tSsFkLmz1CPpef53DefW1XCj81Hn2-AXESF6IqNKpE&oh=00_AQVCwmIJmYJVRIgVbmB4o7NBynBNTU_Yzzt65sbnTYqT0w&oe=6B2688D3",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/645592836_1433676218450525_8644582747956654308_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2OEDk7G_Q0AQ7kNvwHF854W&_nc_oc=Adq67BUwn3rx3glrQusXN3NTcPAq7XfJzsgAewS1W36OOy93_i7XZtLzjJGjXnnTdnQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUhEFFlROvhEEtAzQOkU9DbLiuaHQde2tuJ603pdwsH7g&oe=6B26AC69"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 7,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 8,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -895,15 +895,15 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/728254910_1708752433506650_6887044341899864729_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NttZJevku2MQ7kNvwG3A3VE&_nc_oc=Ado-vGmyLgsJmFRDFLh4dGN3t_4EhHEmw3_h-QPDpeL76ScHlHx0oLaSCz1x06F6gUc&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQUjuouKqAggftG_NY6qct9dhoUlAp9bAhY82EageO2gKQ&oe=6B24FAB0"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/728254910_1708752433506650_6887044341899864729_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sX63lrb1SEsQ7kNvwHxOfMv&_nc_oc=AdoEcPinWIoQqIlqG7XJ09NvVSB_N3phh5z4N_sdevPKmxWabkrBFc1qVfRLbOpLvek&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQVDWtLVbt2tEWozockAzwdj4Bq0IpSf3tMqaRMOJG_YXw&oe=6B268470"
         }
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 7,
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 8,
       "notifiedAsWinner": true,
       "angles": [],
       "hook": "SAESKYN.COM",
@@ -943,6 +943,578 @@
         }
       ]
     },
+    "4528081454145452": {
+      "adId": "4528081454145452",
+      "startedRunningRaw": "Started running on Jun 22, 2026",
+      "startedRunningOn": "2026-06-22",
+      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSAESKYN\nLearn more",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/728598118_1014794884736607_2417652919108371038_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=pIAFX8zd4jIQ7kNvwGQirr-&_nc_oc=AdpTKY0nh-fR0SAbOhzVdjyLyTiOeFPdkxl2o_D8fwx6s6JD1h67ItI6nU19AQXjhww&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQVzYBeyc356aIyP3LM5dRDclDWidzSQOdRMtMlN5rgalQ&oe=6B267C6A"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 4,
+      "notifiedAsWinner": true,
+      "angles": [],
+      "hook": "SAESKYN.COM",
+      "euReach": 5086,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 35-44 in Germany (207)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 627
+        },
+        {
+          "country": "Germany",
+          "reach": 605
+        },
+        {
+          "country": "Malta",
+          "reach": 564
+        }
+      ]
+    },
+    "968090275990132": {
+      "adId": "968090275990132",
+      "startedRunningRaw": "Started running on Jun 9, 2026",
+      "startedRunningOn": "2026-06-09",
+      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSAESKYN\nShop now",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/719302853_1967400740632306_7440717988871247960_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=y8R_CMGt70EQ7kNvwGasXaU&_nc_oc=Adr3STCopYkcVIOSjl42N4J1MddkLfFRQLsJwnzbXEhE9AjvbpvQoeiz7tHVlo2YZiI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQX5v_aVnD0EIBId_vXp1d1JBPKaZnE5pPJK46P4GgEdUQ&oe=6B269C95"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 4,
+      "notifiedAsWinner": true,
+      "angles": [],
+      "hook": "SAESKYN.COM",
+      "euReach": 3209,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 35-44 in Germany (114)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 442
+        },
+        {
+          "country": "Germany",
+          "reach": 374
+        },
+        {
+          "country": "Malta",
+          "reach": 327
+        }
+      ]
+    },
+    "1331465459038169": {
+      "adId": "1331465459038169",
+      "startedRunningRaw": "Started running on Jun 9, 2026",
+      "startedRunningOn": "2026-06-09",
+      "text": "SAESKYN.COM\nOne Stick. Zero Wrinkles. 48 Hours.\nSAESKYN\nLearn more",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/720552604_795289050218407_4916008656607486943_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yIyz1579tgwQ7kNvwENm0gX&_nc_oc=Adqs7iIVZAQgU121D1ObZexYtw3uSfmrINqIXWzReDkkPsqnueH51QpDnc8pizWTWbk&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUqf19T3MoOKkyUQZsBWukmNstcWQJb_61YR35Z2Limtg&oe=6B268B15"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 4,
+      "notifiedAsWinner": true,
+      "angles": [],
+      "hook": "SAESKYN.COM",
+      "euReach": 2852,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (156)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 469
+        },
+        {
+          "country": "Malta",
+          "reach": 288
+        },
+        {
+          "country": "Germany",
+          "reach": 251
+        }
+      ]
+    },
+    "1739676317370698": {
+      "adId": "1739676317370698",
+      "startedRunningRaw": "Started running on Aug 1, 2026",
+      "startedRunningOn": "2026-08-01",
+      "text": "Spending $500+ every few months on filler? 💉 There's a better way 💡\n\nPure Volufiline Ampoule uses the same volumizing extract used in $200+ French ampoules — Zhi Mu Root — at 100% pure concentration, with ✨ zero water, zero fillers ✨\n\nThe result? Visible plumping, fuller cheeks, and hollow areas softened WITHOUT needles ❌💉\n\nWomen are reporting:\n✅ Fuller, plumper cheeks\n✅ Less hollow under-eyes 👁️\n✅ Softer, more \"filled-in\" skin\n✅ Firmer, bouncier texture\n✅ Instant hydration + long-term volume 🌟\n\nAnd it costs less than ONE filler syringe 🤯 Do the math 📊\n\n🇫🇷 French science >> Western injections\n0:00 / 1:49\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOqxN4DRP3caBy_aVj7W_UfG5vT3FfxjP7jk_xJCqImQNvawt_YP6161rBQVGPs91G49WIE2zllg3WM7FS5Iu5aUcOOa2oCkuLSnvlYlg.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=tO6DxI90eTMQ7kNvwEnyHjy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA5NzU4NDM1OTI1OTkzOCwiYXNzZXRfYWdlX2RheXMiOjEzNSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEwOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3fW_D33gyQ2sm8sOmRx03LiokL7WiIxuxDDb-WXIgqrx6FONFsm5TUXq99uBwzcj4fEwyBB8VJa2BRdx8moRhunBrhBu9W-M1lWkXz9sS2hF6cUWWE8RHkIrjI&oh=00_AQW10nwFabqUWdhiLUl0kpjNr0FNppljnQJNmrv9ULoe2Q&oe=6B26ADC4",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/763119847_1754309442557437_2987198757136298911_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1H693eQ7yLwQ7kNvwE9SUrR&_nc_oc=Adpoi-DEoY_ij4t89PtUak_UyFXOXv5LpSqv9F2cwxnG0zmBWElVWANAOfRxCc1_S30&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQXK__ywttOA8351yFmB9FQU25ed7CpkHfTvUeLJNH27RA&oe=6B26A498"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 8,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking"
+      ],
+      "hook": "Spending $500+ every few months on filler?",
+      "euReach": 1520,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (119)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 343
+        },
+        {
+          "country": "Sweden",
+          "reach": 241
+        },
+        {
+          "country": "Spain",
+          "reach": 178
+        }
+      ]
+    },
+    "2200926790658144": {
+      "adId": "2200926790658144",
+      "startedRunningRaw": "Started running on Jun 22, 2026",
+      "startedRunningOn": "2026-06-22",
+      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\nSAESKYN.COM\n🛡️ → Try risk-free\nSAESKYN\nShop now",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/726576396_1012339131349630_9219304455317958997_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=22bp7aZ3y_wQ7kNvwH-xAAb&_nc_oc=Adpos1kNA_HHEzxwKM3VYA2Z_vHkk5yQWAtTHFgMFd0OEAkrkL7aOawh9S6JgfoMNu0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQWfh2DQlSvoJwFlCYJbbYAZtBXWUOTnE_o-PaGRgybizg&oe=6B268DBE"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 7,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking"
+      ],
+      "hook": "🧬 Your skin stops producing NAD+ at 25.",
+      "euReach": 1961,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (86)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 276
+        },
+        {
+          "country": "Malta",
+          "reach": 229
+        },
+        {
+          "country": "Greece",
+          "reach": 193
+        }
+      ]
+    },
+    "2545157846010110": {
+      "adId": "2545157846010110",
+      "startedRunningRaw": "Started running on Dec 5, 2026",
+      "startedRunningOn": "2026-12-05",
+      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSee details",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNTy-i6OO9fUX0uzP3XFNaw1CoZfjg6dGSRu9c9mF03AjDlyQ4S19OJ0SdfqXa4ywnShjeqVbmbPqc-PzTsbEdhceXzvpUAnf9VDopUdw.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=HUysx3n7jJEQ7kNvwEF7HJP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjg4NDE0Mjk0NTg4NzAwNjksImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5AROf3i-TE0FW1h3EN14JfIeC5Thq4ZvSWn7yOu4l8vs6wbLQ5P-_1I3iCicIdEySc21ropOCmwFRdBhHysp4ClPxOC_6jy-Ny8XvYbb37brtk_vLLMZqoAe00&oh=00_AQUA-Qsp5HzP5Sir4yxS2qoSPe_YEPNanThssndomt20sA&oe=6B269F39",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/925875150_1472809577589293_809104833727748488_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=phEa7T0yFvsQ7kNvwEEUNgi&_nc_oc=Adrg4dxsvUWOjJIkAjePSTKJ3dHOjrbeh_5WvszSLDrJb8xqygoFfdlG2HMXHtLOflM&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQV3qTYgNJ4B5Nvvs2zGx6Ddw_pbb16Pfe6DcvfGr9vI2w&oe=6B269C57"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-15T04:29:04.920Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 1,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "SAESKYN.COM"
+    },
+    "1702846958123772": {
+      "adId": "1702846958123772",
+      "startedRunningRaw": "Started running on Dec 5, 2026",
+      "startedRunningOn": "2026-12-05",
+      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSee details",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPIyAyL5_cqok29qZrpVdT7sfX2ON7z9FlbwCh7QYMo3HgUPJe1DBLXHWHt1GDe37aSUWANSinXzojkYspoaQ5W_dJjmLmXii_srWMn2Q.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=HY4tyH6QgRMQ7kNvwGgAbzw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTU0ODg5MjMwNDk2MzA5MiwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyODksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9rX176tpAbWUUtz0XJtzvQj-XfGG4J3Z5Skk3VfEqXYFFeRS7azGQvb7CVi1iQKicwD5ZHpgq-O1BkEvP149sNH-kqI6fPIQSDioq8rvFYMbEqpthqBJsFUjsY&oh=00_AQWlhfr-6F--RrhpGa7KMyH0B0F7CtNyWiIdi8Z1IO7QTA&oe=6B267D14",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/930594500_1189628960159205_6995372991117893813_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ANAzB3JMyF4Q7kNvwGEND2h&_nc_oc=AdqRpoAfeuEg1B1C1llo7MsEgmgr6cYWwMo0oVqDlHQtcqlz0gZZFqJuT7M31B9spUI&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQURYI5520v4PoYpTQFcPvjJ7EjjB1-tQv9GMUcuz9EKeQ&oe=6B267FBE"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-11T01:06:49.703Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 4,
+      "notifiedAsWinner": true,
+      "angles": [],
+      "hook": "SAESKYN.COM",
+      "euReach": 3103,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Malta (268)",
+      "euTopCountries": [
+        {
+          "country": "Malta",
+          "reach": 694
+        },
+        {
+          "country": "Ireland",
+          "reach": 364
+        },
+        {
+          "country": "Germany",
+          "reach": 321
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-11",
+          "reachPerDay": 138
+        },
+        {
+          "date": "2026-12-12",
+          "reachPerDay": 127.71428571428571
+        },
+        {
+          "date": "2026-12-13",
+          "reachPerDay": 129
+        }
+      ]
+    },
+    "1672412347220378": {
+      "adId": "1672412347220378",
+      "startedRunningRaw": "Started running on May 7, 2026",
+      "startedRunningOn": "2026-05-07",
+      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\n0:00 / 0:30\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQN5NjAWvKaFQafo3iXZ0uRmbFCDn8G5fRpUH4ufV95MjYL02UUSJy7pdTy2S0f604rKfmSh2UnKjoxr0j279d-x0uV-PCBsV4MW77kJvw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=Wenu9lm4CKwQ7kNvwHgBXD1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjc2MTE1OTEzMDkzMTM1MiwiYXNzZXRfYWdlX2RheXMiOjIyMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyRahhAJ4ikW1Z0k7gmuzErk9EYolDRKwFOj1lwQ7RoaP9GFdySPUydO-0Szx9QgvgHzrhMIvppmcCz8iZvSsilnLCfnx0yqSns6zc17QtOJr115UBLBwXL9C7c&oh=00_AQUkgaEAPpHCOscgGy6OI4gZ7cDjBqrEZQI-tY-soMNmNA&oe=6B268253",
+          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/690631652_1657929962151151_4693235430280975705_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NTS7wnA2iO8Q7kNvwGL7JyT&_nc_oc=AdpLOI-DIyPft91jxRFJDWsX2XKUJMbnzmExzQmfIhq035h2GAM82oazv-1SyomtLMY&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQWQPvR3kt8CE_V1pwNLWSBC0XZNX5Xr31Ed6ut1tamnVA&oe=6B26A72B"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 6,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking"
+      ],
+      "hook": "🧬 Your skin stops producing NAD+ at 25.",
+      "euReach": 702,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 55-64 in Greece (39)",
+      "euTopCountries": [
+        {
+          "country": "Greece",
+          "reach": 158
+        },
+        {
+          "country": "Portugal",
+          "reach": 125
+        },
+        {
+          "country": "Spain",
+          "reach": 94
+        }
+      ]
+    },
+    "1385449370209106": {
+      "adId": "1385449370209106",
+      "startedRunningRaw": "Started running on Dec 5, 2026",
+      "startedRunningOn": "2026-12-05",
+      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSee details",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMgkvXKIn04VocROT4aIJojQkzQPi-kmXGRHn0h2AT-Gzvw0mcmza6sJM4GkKgCWE3v4tnFrlz4Z9RWKCxLx6AaJXFb-cr0nCEZCBEznQ.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=La3D1vOzVNAQ7kNvwGAZjCL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTUyMDkwMDM3OTg1MjU4NywiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxODQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5hJdMEh7tqn2Ss8FqbapyehiwksUZcTyD_RuRqgOTgUaeKZfrrnY4UpStEi2-OEFMLuL1gR9PaNLFY5rgdVL9N2SbsFmWXs5bSIbzvedTJbunq4Gviy2G-4UMY&oh=00_AQVWGUiPm3yZn0KGd0Vxh3J2ZLciCJ4URDm2h2FwtvxXzw&oe=6B26A6EA",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/925879968_1112691211597137_652057241008063152_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PG5i5AyQEJ0Q7kNvwGZ4nrN&_nc_oc=Adqz3QyynbOLngkpYvW16xnoIez8BDHm5ROSlGL-_88qWCLLu53IiJ5KvF9ZvkmlDpQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQUsHri-lGWLCRRujv5dZJOn9qXL9cdshKnafDh_coy55w&oe=6B26942D"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-15T04:29:04.920Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 1,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "SAESKYN.COM"
+    },
+    "1023365086937190": {
+      "adId": "1023365086937190",
+      "startedRunningRaw": "Started running on Jun 22, 2026",
+      "startedRunningOn": "2026-06-22",
+      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\nSAESKYN.COM\n🛡️ → Try risk-free\nSAESKYN\nShop now",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/727519480_1950668935609759_1512026272221852340_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=udAejTY5vfQQ7kNvwHHtlgK&_nc_oc=AdqEYzr_hQiu_7A6Zh-DkvvfJgHAh62FHmow2drRQsAlD970XFGnr9i4SWzvMHhz12Y&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQWdIdY_55mpOgUX5XAATox4rjzqLhicpTAl1GYlZmtbpQ&oe=6B26AFDD"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 4,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking"
+      ],
+      "hook": "🧬 Your skin stops producing NAD+ at 25.",
+      "euReach": 1406,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (64)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 203
+        },
+        {
+          "country": "Greece",
+          "reach": 189
+        },
+        {
+          "country": "Malta",
+          "reach": 175
+        }
+      ]
+    },
+    "1163913612527428": {
+      "adId": "1163913612527428",
+      "startedRunningRaw": "Started running on May 6, 2026",
+      "startedRunningOn": "2026-05-06",
+      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\n0:00 / 0:28\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNWL598-UYhc8rCgOr0qkeBXcGiHPqZsFG1AICB9Y4QDyGtw7sFRyxMhs49L2x4VO7CGCel1tC2k4EW59_C-2CxOwsUgdihqIDQCi8Tbw.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=QMdJ2EYYQuMQ7kNvwHZEYNS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY3NDI1MTU3MDQyNDY0MywiYXNzZXRfYWdlX2RheXMiOjIyMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwNrcwr4JcWLyqx416_GHHU6Ut3CmNO387x_tnijj6ySM-_NzVVnfMqS0uSOdTOXdAuDLO_bPu-Tpbr3LrvjnpUFlVwwNdoWhwQCaamvgT9VcwD7uZNX69cX3G4&oh=00_AQVHTNkEWlawVeiwpENH51Q1TVEJs7foUJkkIpDfZtMayA&oe=6B26A5E2",
+          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/690664704_2245656209301244_7577394449758812853_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=eDcx07YroJIQ7kNvwGakmUv&_nc_oc=AdpPSkOlwY5nqDXuM0rBIyURF3s4XrlTc_O2tWNzD8cfijaMhwbBO_G_C2Omuq6o0kc&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=wlhUhwqn0eGJfOIqIbSAnA&_nc_ss=7f389&oh=00_AQU4uODPxjSajBoAvWIu-gBtdZMHx86bt9o3hWn500OzMw&oe=6B268F29"
+        }
+      ],
+      "pageName": "Saeskyn",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-09-16T12:10:25.163Z",
+      "lastSeenAt": "2026-12-15T04:29:04.920Z",
+      "seenCount": 4,
+      "notifiedAsWinner": true,
+      "angles": [
+        "Botox-vergelijking"
+      ],
+      "hook": "🧬 Your skin stops producing NAD+ at 25.",
+      "euReach": 675,
+      "euCountries": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden"
+      ],
+      "euTopSegment": "Female 45-54 in Greece (39)",
+      "euTopCountries": [
+        {
+          "country": "Greece",
+          "reach": 149
+        },
+        {
+          "country": "Portugal",
+          "reach": 138
+        },
+        {
+          "country": "Spain",
+          "reach": 86
+        }
+      ]
+    },
     "1044327828079242": {
       "adId": "1044327828079242",
       "startedRunningRaw": "Started running on Jul 16, 2026",
@@ -957,7 +1529,7 @@
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
       "lastSeenAt": "2026-12-13T23:31:14.644Z",
       "seenCount": 5,
@@ -999,119 +1571,6 @@
         }
       ]
     },
-    "1739676317370698": {
-      "adId": "1739676317370698",
-      "startedRunningRaw": "Started running on Aug 1, 2026",
-      "startedRunningOn": "2026-08-01",
-      "text": "Spending $500+ every few months on filler? 💉 There's a better way 💡\n\nPure Volufiline Ampoule uses the same volumizing extract used in $200+ French ampoules — Zhi Mu Root — at 100% pure concentration, with ✨ zero water, zero fillers ✨\n\nThe result? Visible plumping, fuller cheeks, and hollow areas softened WITHOUT needles ❌💉\n\nWomen are reporting:\n✅ Fuller, plumper cheeks\n✅ Less hollow under-eyes 👁️\n✅ Softer, more \"filled-in\" skin\n✅ Firmer, bouncier texture\n✅ Instant hydration + long-term volume 🌟\n\nAnd it costs less than ONE filler syringe 🤯 Do the math 📊\n\n🇫🇷 French science >> Western injections\n0:00 / 1:49\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOqxN4DRP3caBy_aVj7W_UfG5vT3FfxjP7jk_xJCqImQNvawt_YP6161rBQVGPs91G49WIE2zllg3WM7FS5Iu5aUcOOa2oCkuLSnvlYlg.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=FwrRYsdR_owQ7kNvwEU4taJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA5NzU4NDM1OTI1OTkzOCwiYXNzZXRfYWdlX2RheXMiOjEzNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEwOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz6mRvFazt2S87nGX1W9uswBTR1KXaKRZCgPvTjBpPUdKQ8ck29Aijq_pKpIx1oqa-eeJwsE8bLU55TjsPJS6cWMlr1tsL55sGTLCF7zpKkWpxr3cBaI7QqYRXc&oh=00_AQVPsOkJYP3NfJkaiyFHNzM7ZR4-S8KiPkAtIJ74JcT8kg&oe=6B24EBC4",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/763119847_1754309442557437_2987198757136298911_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1H693eQ7yLwQ7kNvwH2f_4w&_nc_oc=AdrYmWDp7V9pIz9XcJBcNoh8YNPj2_uwyFKc5YbRm7ainyFA2QSKvSl6MwBvEXR78Eo&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQU1WFh8FJlwP1Y8y5nT7F6ynnEiyJkxS1vhyPkl1EQffA&oe=6B24E298"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 7,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking"
-      ],
-      "hook": "Spending $500+ every few months on filler?",
-      "euReach": 1520,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (119)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 343
-        },
-        {
-          "country": "Sweden",
-          "reach": 241
-        },
-        {
-          "country": "Spain",
-          "reach": 178
-        }
-      ]
-    },
-    "4528081454145452": {
-      "adId": "4528081454145452",
-      "startedRunningRaw": "Started running on Jun 22, 2026",
-      "startedRunningOn": "2026-06-22",
-      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSAESKYN\nLearn more",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/728598118_1014794884736607_2417652919108371038_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=pIAFX8zd4jIQ7kNvwG3JeRg&_nc_oc=AdpSNRQpEoTbC0wxKRsgdU3y4r2KZPWFzRnJ1KJ9cyw_kxv_ULEobKKmGsbAh8K7SgU&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQWJZJnqD44thU4dAq99ZzPTn7pDSmada5mKv7AdqV_Dxg&oe=6B24F2AA"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 3,
-      "notifiedAsWinner": true,
-      "angles": [],
-      "hook": "SAESKYN.COM",
-      "euReach": 5086,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Slovakia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 35-44 in Germany (207)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 627
-        },
-        {
-          "country": "Germany",
-          "reach": 605
-        },
-        {
-          "country": "Malta",
-          "reach": 564
-        }
-      ]
-    },
     "3918649531772872": {
       "adId": "3918649531772872",
       "startedRunningRaw": "Started running on May 27, 2026",
@@ -1125,7 +1584,7 @@
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-09-16T12:10:25.163Z",
       "lastSeenAt": "2026-12-13T23:31:14.644Z",
       "seenCount": 5,
@@ -1168,64 +1627,6 @@
         }
       ]
     },
-    "2200926790658144": {
-      "adId": "2200926790658144",
-      "startedRunningRaw": "Started running on Jun 22, 2026",
-      "startedRunningOn": "2026-06-22",
-      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\nSAESKYN.COM\n🛡️ → Try risk-free\nSAESKYN\nShop now",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/726576396_1012339131349630_9219304455317958997_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=22bp7aZ3y_wQ7kNvwFGuwR-&_nc_oc=Adpwn-Iu3AF3LSPTBY3RmWw8OLIU6zIkKsMNCnq53KINra8flJFu7yMRYhsH-oEIDvA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQWmQUFZO7MLqyGxqmLtt41dgbIS7ilen2Q6Egm_6cuf6Q&oe=6B2503FE"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 6,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking"
-      ],
-      "hook": "🧬 Your skin stops producing NAD+ at 25.",
-      "euReach": 1961,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Slovakia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (86)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 276
-        },
-        {
-          "country": "Malta",
-          "reach": 229
-        },
-        {
-          "country": "Greece",
-          "reach": 193
-        }
-      ]
-    },
     "1426908956067607": {
       "adId": "1426908956067607",
       "startedRunningRaw": "Started running on Oct 2, 2026",
@@ -1240,7 +1641,7 @@
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-12-09T23:07:14.898Z",
       "lastSeenAt": "2026-12-13T23:31:14.644Z",
       "seenCount": 5,
@@ -1296,7 +1697,7 @@
       ],
       "pageName": "Saeskyn",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-12-11T01:06:49.703Z",
       "lastSeenAt": "2026-12-13T23:31:14.644Z",
       "seenCount": 4,
@@ -1335,246 +1736,6 @@
         {
           "country": "Greece",
           "reach": 208
-        }
-      ]
-    },
-    "968090275990132": {
-      "adId": "968090275990132",
-      "startedRunningRaw": "Started running on Jun 9, 2026",
-      "startedRunningOn": "2026-06-09",
-      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSAESKYN\nShop now",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/719302853_1967400740632306_7440717988871247960_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=y8R_CMGt70EQ7kNvwEv6VQq&_nc_oc=AdplI9pRwLG21MBQL6BYVcV2H7XCE85ZYUoJ57UFeA9xRgV0SBbhAuXY7HVLMY_UTjk&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQX-59vSA8wNfxRmlWP-z5vDVLKh38jQY-eZ0-NqriX8NQ&oe=6B2512D5"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 3,
-      "notifiedAsWinner": true,
-      "angles": [],
-      "hook": "SAESKYN.COM",
-      "euReach": 3209,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Slovakia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 35-44 in Germany (114)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 442
-        },
-        {
-          "country": "Germany",
-          "reach": 374
-        },
-        {
-          "country": "Malta",
-          "reach": 327
-        }
-      ]
-    },
-    "1331465459038169": {
-      "adId": "1331465459038169",
-      "startedRunningRaw": "Started running on Jun 9, 2026",
-      "startedRunningOn": "2026-06-09",
-      "text": "SAESKYN.COM\nOne Stick. Zero Wrinkles. 48 Hours.\nSAESKYN\nLearn more",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/720552604_795289050218407_4916008656607486943_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_X29OK_6GHEQ7kNvwHq2aJ5&_nc_oc=Adp7s1c8Db4fcZgUrddGb8DwYrrLStoN39unuvdPTEp7-skbWCgATszltozc8zxcmwo&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQUtuLKlGZnY-kegtuc-usDi-VFrXH8LC-vVXyxs5j6dNA&oe=6B250155"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 3,
-      "notifiedAsWinner": true,
-      "angles": [],
-      "hook": "SAESKYN.COM",
-      "euReach": 2852,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Slovakia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (156)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 469
-        },
-        {
-          "country": "Malta",
-          "reach": 288
-        },
-        {
-          "country": "Germany",
-          "reach": 251
-        }
-      ]
-    },
-    "1672412347220378": {
-      "adId": "1672412347220378",
-      "startedRunningRaw": "Started running on May 7, 2026",
-      "startedRunningOn": "2026-05-07",
-      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\n0:00 / 0:30\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQN5NjAWvKaFQafo3iXZ0uRmbFCDn8G5fRpUH4ufV95MjYL02UUSJy7pdTy2S0f604rKfmSh2UnKjoxr0j279d-x0uV-PCBsV4MW77kJvw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=X5Y0kQnEEzwQ7kNvwEGQeyS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mjc2MTE1OTEzMDkzMTM1MiwiYXNzZXRfYWdlX2RheXMiOjIyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6mdYGE2N_WW9tGSQZo1fkjlOEHkZUykw_qDl_eaugnR34uQU27559JYLJXinZo06WZ6Hlin0_bh139WxoV6EOUKYfUiDzrnG3WGtZm-XrcACTZWhsIWg3IaSR8&oh=00_AQVFbs3RjpP4LJWyBiCDyLWa3kLX1QhDaQm-o8MiTkz61A&oe=6B24F893",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/690631652_1657929962151151_4693235430280975705_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6MtZeJ460LwQ7kNvwFAQzPp&_nc_oc=AdofUgjVj8AjID49RH7TU7fLA2kCIKTFXk9nL9cE3pG00HM4XMN9R5aUGV9Z3yvNWpc&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQXgZd0tXkIoDHxA6B-Wh1M91QIIfm3MnI_pCOWwyFW8aQ&oe=6B24E52B"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 5,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking"
-      ],
-      "hook": "🧬 Your skin stops producing NAD+ at 25.",
-      "euReach": 702,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Slovakia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 55-64 in Greece (39)",
-      "euTopCountries": [
-        {
-          "country": "Greece",
-          "reach": 158
-        },
-        {
-          "country": "Portugal",
-          "reach": 125
-        },
-        {
-          "country": "Spain",
-          "reach": 94
-        }
-      ]
-    },
-    "1702846958123772": {
-      "adId": "1702846958123772",
-      "startedRunningRaw": "Started running on Dec 5, 2026",
-      "startedRunningOn": "2026-12-05",
-      "text": "SAESKYN.COM\nBuy 1, Get 1 FREE Today ONLY!\nSee details",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPIyAyL5_cqok29qZrpVdT7sfX2ON7z9FlbwCh7QYMo3HgUPJe1DBLXHWHt1GDe37aSUWANSinXzojkYspoaQ5W_dJjmLmXii_srWMn2Q.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=HY4tyH6QgRMQ7kNvwGwzrTP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTU0ODg5MjMwNDk2MzA5MiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyODksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwf6_GXfqmEx_QXiEN-WCOUyGW62Pje4zQ62lYU2L0UcR_QlV7Sjtt_IhKEgs1JxzWl0IUcKJrPEaEHjgT3fterqadDk9GUk5pXivl60i_k75ZXqDAjAJkqgP2k&oh=00_AQXGGFIz7GGwTg93u9u_4EuIQQItzRA8aMUyP7Pa75dIkw&oe=6B24F354",
-          "thumbnailUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/930594500_1189628960159205_6995372991117893813_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ANAzB3JMyF4Q7kNvwHaAjCi&_nc_oc=AdqZdTlslOsdMF--u7rDsQcqmZFStnOsolXdcLtNS0VLZbp0yCCWefJYreJkenXj8ns&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hq4a7q5XB4fko-rVeuTHww&_nc_ss=7b389&oh=00_AQUsbd7vL7R8xPYhy2nS4FYj75mA8M-jHZLEdM_RICZcDw&oe=6B24F5FE"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-11T01:06:49.703Z",
-      "lastSeenAt": "2026-12-13T23:31:14.644Z",
-      "seenCount": 3,
-      "notifiedAsWinner": true,
-      "angles": [],
-      "hook": "SAESKYN.COM",
-      "euReach": 3103,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Malta (268)",
-      "euTopCountries": [
-        {
-          "country": "Malta",
-          "reach": 694
-        },
-        {
-          "country": "Ireland",
-          "reach": 364
-        },
-        {
-          "country": "Germany",
-          "reach": 321
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-11",
-          "reachPerDay": 138
-        },
-        {
-          "date": "2026-12-12",
-          "reachPerDay": 127.71428571428571
-        },
-        {
-          "date": "2026-12-13",
-          "reachPerDay": 129
         }
       ]
     },
@@ -1630,123 +1791,6 @@
         {
           "country": "Malta",
           "reach": 754
-        }
-      ]
-    },
-    "1163913612527428": {
-      "adId": "1163913612527428",
-      "startedRunningRaw": "Started running on May 6, 2026",
-      "startedRunningOn": "2026-05-06",
-      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\n0:00 / 0:28\nSAESKYN.COM\n🛡️ → Try risk-free\nLearn more",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNWL598-UYhc8rCgOr0qkeBXcGiHPqZsFG1AICB9Y4QDyGtw7sFRyxMhs49L2x4VO7CGCel1tC2k4EW59_C-2CxOwsUgdihqIDQCi8Tbw.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=Hrfr8zcZysgQ7kNvwG6GlUf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY3NDI1MTU3MDQyNDY0MywiYXNzZXRfYWdlX2RheXMiOjIxOCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=7W8_rfk-5Y5pTSSMO_dBHw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8v9eteIpPU2cXQ94mHFG05Sc4BE_q_9JmApqKhQz5X_qHNEgYWvDB7VixgcrlODdBcopSBS40A-J1v0qgH9NBAm5_jYkxGro0FX54u9YFTZVXiDWuZRfuGTfWA&oh=00_AQV6d-oEbbL3wtFJTwPLlVAjqWIMd7t7rm-YMVNMVYmLMg&oe=6B227922",
-          "thumbnailUrl": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/690664704_2245656209301244_7577394449758812853_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=a24wnq-1I9AQ7kNvwGrPU6_&_nc_oc=AdrmI1tK0NcyEh2wGbEP6iuo7leiv33u5Bvn6C8hiygD9cJmta7yZmvGUQLHB4WjI74&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=7W8_rfk-5Y5pTSSMO_dBHw&_nc_ss=7b389&oh=00_AQUmcKIf5wKIBfLcSpjoBHdEKAuU1xnfF72ropX7PF-RWA&oe=6B226269"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": false,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-12T01:10:50.563Z",
-      "seenCount": 3,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking"
-      ],
-      "hook": "🧬 Your skin stops producing NAD+ at 25.",
-      "euReach": 675,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Slovakia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Greece (39)",
-      "euTopCountries": [
-        {
-          "country": "Greece",
-          "reach": 149
-        },
-        {
-          "country": "Portugal",
-          "reach": 138
-        },
-        {
-          "country": "Spain",
-          "reach": 86
-        }
-      ]
-    },
-    "1023365086937190": {
-      "adId": "1023365086937190",
-      "startedRunningRaw": "Started running on Jun 22, 2026",
-      "startedRunningOn": "2026-06-22",
-      "text": "🧬 Your skin stops producing NAD+ at 25.\nThat's not a theory. That's the biological reason your face is losing firmness, volume, and that snapped-back elasticity you used to have.\nBotox addresses the symptom. NAD+ addresses the source.\nThe Korean NAD+ EGF Firming Serum delivers topical NAD+ deep into the skin through a liposome system — hitting all 6 aging zones:\n✅ Forehead\n✅ Eyes\n✅ Smile lines\n✅ Cheeks\n✅ Jawline\n✅ Neck\nEGF Peptide signals cellular renewal. Collagen restores lost volume. Together, they produce what people keep calling \"Botox results — without the Botox.\" 💉\n3 drops. Morning and night. That's it. 🌙\nSAESKYN.COM\n🛡️ → Try risk-free\nSAESKYN\nShop now",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/727519480_1950668935609759_1512026272221852340_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=bqjwuB8me1MQ7kNvwF1_o3p&_nc_oc=AdrkTU8dujbq9FoLrxz8y-sOfFAcKi4nfORma8TqjzbBQUXdIMnksYyDAEKsTkoNj00&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=7W8_rfk-5Y5pTSSMO_dBHw&_nc_ss=7b389&oh=00_AQW1vjEAtnPiRZsFJTcaxlVtJxpc5tniIV2Ijtifghht8Q&oe=6B22831D"
-        }
-      ],
-      "pageName": "Saeskyn",
-      "adLibraryUrl": null,
-      "active": false,
-      "firstSeenAt": "2026-09-16T12:10:25.163Z",
-      "lastSeenAt": "2026-12-12T01:10:50.563Z",
-      "seenCount": 3,
-      "notifiedAsWinner": true,
-      "angles": [
-        "Botox-vergelijking"
-      ],
-      "hook": "🧬 Your skin stops producing NAD+ at 25.",
-      "euReach": 1406,
-      "euCountries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Finland",
-        "France",
-        "Germany",
-        "Greece",
-        "Ireland",
-        "Italy",
-        "Malta",
-        "Netherlands",
-        "Poland",
-        "Portugal",
-        "Romania",
-        "Slovakia",
-        "Spain",
-        "Sweden"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (64)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 203
-        },
-        {
-          "country": "Greece",
-          "reach": 189
-        },
-        {
-          "country": "Malta",
-          "reach": 175
         }
       ]
     },
