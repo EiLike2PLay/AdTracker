@@ -1,7 +1,7 @@
 {
   "version": 1,
   "pageId": "121135054419977",
-  "updatedAt": "2026-12-31T15:57:17.667Z",
+  "updatedAt": "2027-01-01T01:10:51.399Z",
   "ads": {
     "4181911222114362": {
       "adId": "4181911222114362",
@@ -11,19 +11,19 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/981862558_1675525364605959_3072802924937131904_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HsJLG06zG8MQ7kNvwFxDzVL&_nc_oc=AdoMylkp1gyLoRYer2Aej1NFR-Y7reUIpHZNRiCsr1UlaNiwZTrZwIwEu34eKO6CorU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQaObRAOP4EKJKXRHIQhPzoYK2u03zvQwbIg9l4b5PXnBA&oe=6B3C5731"
+          "url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.35426-6/981862558_1675525364605959_3072802924937131904_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HsJLG06zG8MQ7kNvwFqoQ7h&_nc_oc=Adr35bHRtH-aXqN_9xkaOAXLw4kIBkLKXBnDZ0UigDN_rJ4R8mv2fu-9S9msCyR_Nac&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQYcuJL3uF-StbRCFal9szH7jyN5s6OUkNnZmrXFSi7rTQ&oe=6B3CC7B1"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Christmas came early 🎄 Collagen Peptide Serum by KST.",
-      "euReach": 91,
+      "euReach": 115,
       "euCountries": [
         "Aland Islands",
         "Austria",
@@ -52,25 +52,29 @@
         "Spain",
         "Sweden"
       ],
-      "euTopSegment": "Female 65+ in Ireland (12)",
+      "euTopSegment": "Female 65+ in Ireland (16)",
       "euTopCountries": [
         {
           "country": "Ireland",
-          "reach": 35
+          "reach": 46
         },
         {
           "country": "Malta",
-          "reach": 24
+          "reach": 28
         },
         {
           "country": "Spain",
-          "reach": 7
+          "reach": 8
         }
       ],
       "reachHistory": [
         {
           "date": "2026-12-31",
           "reachPerDay": 19
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 11.5
         }
       ]
     },
@@ -82,16 +86,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQN2BGZyl4yZ0AQ1pM9lgp6JSoKSiIxUkmuKmijp6HcIf9-rEKf_cq8c1niF8WaAQtA-8TPIOxg2L5sMTtXldVYkN0SxWpBoPWwL2yKmtQ.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=I1S8qF-JgJgQ7kNvwFcKPrt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjM5MDAwOTY5MTczNTY5MywiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozMTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VCbBHOQEmavcRqT3ejGZ9jaW8HnCyYiThnj8ibhCXrJRnS7hlKnXqCV3nucGaobQYI4NbMMT0t8vLDLTJC6_48dj9z5fI1w0v3BSQTjY7GZKXcs7iHJ0NYVBPlA&oh=00_AQbNt0NzT_fF6fEmRZUwilIgvkxdlE5PRKZljSbwRQ7hKQ&oe=6B3C5636",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/990546262_2122927328427114_7255647093951396601_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=tYuNTZFepG0Q7kNvwHKPeUA&_nc_oc=Adq0i72Q1pu76Gsae1pr4nwnCtkWrU1xSxm7Sk88xIPbUBWeJZsW7tWH6A-Eq2llBKk&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQYZuBkHW0WU3vUFFVcxKeH6QoxCw12u1FjroOh0mpEskQ&oe=6B3C3B64"
+          "url": "https://video-dfw5-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQN2BGZyl4yZ0AQ1pM9lgp6JSoKSiIxUkmuKmijp6HcIf9-rEKf_cq8c1niF8WaAQtA-8TPIOxg2L5sMTtXldVYkN0SxWpBoPWwL2yKmtQ.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-dfw5-3.xx.fbcdn.net&_nc_ohc=I1S8qF-JgJgQ7kNvwHy45FX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjM5MDAwOTY5MTczNTY5MywiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozMTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VKEgwmb5jq13G5IIlY2jlsrzMpp7jyTu-t1ff7qBCv8xN5XeEVugu3H2PT-hptQOt_Y5NSS22X7i9wJbKgCWiScfbFSsL4KwrFzGXfCEU6ftGovVZVRK0-6TgXE&oh=00_AQYzcsbLi7vnfw0BplNole5HYNdwvajnWm6eG0clnKpEOA&oe=6B3CC6B6",
+          "thumbnailUrl": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.35426-6/990546262_2122927328427114_7255647093951396601_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=tYuNTZFepG0Q7kNvwEJUuc9&_nc_oc=AdpZcnGgJgGioJlBjgX9hBiBvuz3hXdPTk_j5N74jRN7EEba7Te5qn88izev5R6ZvgI&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQbiX35e6vbvCH4kWjxqowoYvM6cnMnWoR3tVVL85B5ZOQ&oe=6B3CE424"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
@@ -104,16 +108,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMbNOW0gEECUj-hrp3U9pKk0C_kBY6KVJJtEdU6YCMeQgTDDG-EBs4r6CNAuvNC5WGyoqLhOYLt-AicfqcSu_S4weCjvZ9XWKwCPbUD1w.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=HOCLA0qa07cQ7kNvwH-pR4L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE1MjQ4MjcyMTExNzcyNCwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VN_pQOpHnGI9j0U1-YxAMWClivK39ui6Qsg5Ai1TnwPRmHFQ6dmxdZsx9J9ZFZz1ALAYgPLeT4W_oFc7iu5SIw1ArVQMvdTuTZC7Gig8hMCF9Qves_xSBVYU3ik&oh=00_AQaaKuLJvvYGFRRjkGneJg07xn4IaPnWoRZ3cfp6hVVgIw&oe=6B3C4614",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/990056637_2390346904860855_7182356913504051136_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qmqs15L1LV8Q7kNvwHlumsc&_nc_oc=AdrDAKHHsZ36CDR9qpgnotTkUzbOOhifNX6u8uKJ-cdbSEM2zrWcZrnzQ_XE24NcsdM&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQZl2IvzFhNXmaFTmRERg7F3IHxEeo_0dfG6_qFScWUlRQ&oe=6B3C3A37"
+          "url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMbNOW0gEECUj-hrp3U9pKk0C_kBY6KVJJtEdU6YCMeQgTDDG-EBs4r6CNAuvNC5WGyoqLhOYLt-AicfqcSu_S4weCjvZ9XWKwCPbUD1w.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=HOCLA0qa07cQ7kNvwE7pnMw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE1MjQ4MjcyMTExNzcyNCwiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VAWYMcD3mq8yDegv9G7MfiTv-fK89TW9aTEHxD2DzlwEsGutw8nKYQjOVGkUZwIioNKg8KG1EVA95-sONWWuQo5pTlaBcNpjeSxJtVsXgXRp6lyCSWGSo0Loccs&oh=00_AQbLtR1syhlbPXV80oGJMlsaLkPzKvvWGDLahrhR2iCysQ&oe=6B3CB694",
+          "thumbnailUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/990056637_2390346904860855_7182356913504051136_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zrfzCjEN6KcQ7kNvwHxLhRS&_nc_oc=AdouQkopEXL42egRNHBHm5ce4sr3vWWYZpX4y75uO--jBNgQhHp7TBJS5NDo2RfcjeU&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQawd2OUi42vAaS8gaDRABUkFf0JuKOKsPopOjbHT5uokQ&oe=6B3CE2F7"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
@@ -126,19 +130,19 @@
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/991080995_1693760965883253_6832256633747021330_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=M2ixhOcjimIQ7kNvwGxZsb2&_nc_oc=Adotbymn024GW2jmS79cd0YslTmLp71Zw4SgWoQszpw4aViy0momKnq0PHBFrXkcqdQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQYK2cIGvZJzoQYh02O90jg9CWn2z5VLsrOcDtk9r0MpJQ&oe=6B3C67B1"
+          "url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/991080995_1693760965883253_6832256633747021330_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=M2ixhOcjimIQ7kNvwFkBBsq&_nc_oc=AdoFx9NmyWGHQOaSQnbvg6T8LJmchRvOPLQeGbD3xSiosHzFtKCHa2mN6Ax-1n6iDI0&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQYiaT_SBroGSHEXZieHeKx-cYMM6HwrsG7k9UkQWWwvHA&oe=6B3CD831"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 34,
+      "euReach": 54,
       "euCountries": [
         "Aland Islands",
         "Austria",
@@ -167,25 +171,29 @@
         "Spain",
         "Sweden"
       ],
-      "euTopSegment": "Female 65+ in Ireland (4)",
+      "euTopSegment": "Female 65+ in Ireland (6)",
       "euTopCountries": [
         {
           "country": "Ireland",
-          "reach": 10
+          "reach": 18
         },
         {
           "country": "Malta",
-          "reach": 8
+          "reach": 11
         },
         {
           "country": "Spain",
-          "reach": 3
+          "reach": 5
         }
       ],
       "reachHistory": [
         {
           "date": "2026-12-31",
           "reachPerDay": 9
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 7
         }
       ]
     },
@@ -197,16 +205,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOnaecYjGPoAJd5tM76oDzRzNvFFAtCB6CM0N_L0fDHbCJ5yjF_FksQUNHx-zKI5zrGdKtBYQf8_JZsosCmG6ASLsIYeR3m6NZF4ZBLrg.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=-OKg9rDbu3sQ7kNvwGVYjEi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg1NDUyNzEzOTAwMjU0MywiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo1MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VKxySVXLwcoIunNhl70J-J1I6BI0SVxY-spK9f4v0LzHBmbaPezKyHy66PlX53gEfgewZFhQEy5CBtzEJfSLpMB4bNRtfVYfpf6sqd16kHF5N9F_nWBWIrFXmFk&oh=00_AQb6rDWQLPom9vYjRl2xr1TbofYEfd8ZOtnhMi6w42CpjA&oe=6B3C5F54",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/982386024_2429892924479510_7541506707341584339_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dlasVY3tHxIQ7kNvwHdstQL&_nc_oc=AdrFSM_9ono6vcP1SOsfdH2N_Th_cqH1qE0HnGi46OcjHXqFIqObFFAKqrVKjTVbjG0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQbkS4Z1mOrpj-LX3zvRTxDU9KE3y7FAGzxMfj3tL7PBeA&oe=6B3C5263"
+          "url": "https://video-dfw6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOnaecYjGPoAJd5tM76oDzRzNvFFAtCB6CM0N_L0fDHbCJ5yjF_FksQUNHx-zKI5zrGdKtBYQf8_JZsosCmG6ASLsIYeR3m6NZF4ZBLrg.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-dfw6-1.xx.fbcdn.net&_nc_ohc=-OKg9rDbu3sQ7kNvwGbtU4p&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg1NDUyNzEzOTAwMjU0MywiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo1MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VIfbFx-R0pX9aj4sV5SpZCjYAe8v-1kU-zs0ms_XEKzBXNLklxGAxHuUtk_jjOfNRWyTHdWFGJszu52te9Ky71D0FMrEgwqAh-wb26U9uc6cNr8EravJ1ryIGgE&oh=00_AQYteWBESAOxtL1uBV_-ZWHbjRY2LxB_ekMPr0xAYVjNIQ&oe=6B3CCFD4",
+          "thumbnailUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/982386024_2429892924479510_7541506707341584339_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5GbG5gU5swgQ7kNvwHiaR7U&_nc_oc=AdoYNzr93LA1Y6cMAU0pzALex5_0thyyowVUsfD945HskTmDM7VEmw3fvn3D8ZpnJDs&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQbF8VFKFtmhqzylWwIGsGPQjjfL5Xc7CPbKj4numyv3rw&oe=6B3CC2E3"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
@@ -219,16 +227,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQO44DBgkGRPu1PenxTqRpSHzrxOnsP59ZbFoy0yqYhZjDQtZXZhGlKErzHPfmh8RMu3tLtBqsiyGrlYM9todCEcVJi72CAUiKSLnrK0OA.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=jXfE-uNHKm0Q7kNvwEQCQGf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgyNDMzMzA4MjAxMjM3MCwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VGDvSRyhFKOfl05BcttBp2JvkajgY4bCnpvL0ctgwHzqi7hQDdpAHtHMNDZIjegAiT48Vb0AY92RCu0KA-9fj68wWwxu8xZuMiWk-5K9nLqWZB7sH2kVWzqi6e4&oh=00_AQZxd95RhJFgw-S_R7ktrvaE4Q_HWZqREk6caDzIyrNXTA&oe=6B3C5FD6",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/981905435_2097785467846286_3696953120436321284_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=taozL7lfcdQQ7kNvwH0R3R7&_nc_oc=Adp3K3s8yqVHYZ2Zt65mzDgoEFIBnCDo6uWSNPW1R_YOkTwQl8F3tkoFPGtVhyPId6k&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQauVQKc8da0ku9xHeOTZutIzqb48FI1jfmxatad2KxtYw&oe=6B3C6927"
+          "url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQO44DBgkGRPu1PenxTqRpSHzrxOnsP59ZbFoy0yqYhZjDQtZXZhGlKErzHPfmh8RMu3tLtBqsiyGrlYM9todCEcVJi72CAUiKSLnrK0OA.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=jXfE-uNHKm0Q7kNvwETygYm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgyNDMzMzA4MjAxMjM3MCwiYXNzZXRfYWdlX2RheXMiOjQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VM_7LGtF9NOTKIXTZ0yh1W8RfhWnVR5j_pYPiSweYImG8cLylSMp0_U1tx4S6lQpnSuMAslRmvsmYLlQfGp-JmnMPt4yvcN5Z4KIjcyjL1gD_NmYpCFLBoY2Gvw&oh=00_AQYbisU6lyHH7HfqDX09Kfa6kR4Va8zLjdjZGte3w9LAsQ&oe=6B3CD056",
+          "thumbnailUrl": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.35426-6/981905435_2097785467846286_3696953120436321284_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=taozL7lfcdQQ7kNvwG9ZtA3&_nc_oc=AdoABZnlBX2ZQCPod9APoooQyLWZni0c67eeipc0TAgn0awPHYgAwTBAisSc72ifjBI&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQah2fFkpOj269qlKNk28QU8Z_iL29IGm2V5c0gGjSbtog&oe=6B3CD9A7"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
@@ -241,16 +249,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMlfzthq_WkTxOASRVSY89u7zPgt1oEqKX-LVmpZ5GGMmQi7rjEzuwSFLgAFo3GJG0GMK19WqniOiNK95sVqa9-yFRS_7hSeBz9pm00dEvkCnItkbRn8ECwosCoo0uUEJ9AVicK4-S0DAk9XzneMKdJSmKgpmei154KCVKbfA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=4biizf4fJ9AQ7kNvwEw2bY4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjM3NzQ4NDM4OTc4MDIxNCwiYXNzZXRfYWdlX2RheXMiOjE4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDkwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VDu_ZA08YXgMMpHFwfdKZU5pmJ8rLdBMkQ9p6nFFEcFctkd6Lo6i6G1mRdBHrr6NctFo96cNjpQ9hoQLfq7xs5tJyZM-Ht-ZxAtXz6hK-am6dKMlG2AH7hnEkns&oh=00_AQZ0HifSP79wczKG6-SkG39rr3HIXlb8WEVZD7eg5mYO0w&oe=6B3C498F",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/981470817_1166592939471579_5719174167942920321_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2JvW6OO-j_0Q7kNvwHeRR3h&_nc_oc=AdqZH70SS-enu2icT5kt27fLXoRkjGUyGPin9YypYNAwqx_czQtiOcmesboD-66kZEM&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQYeKxUz43eD7aCle_vDtz5-JwOF_DzaD5OdZ0WgBApXAA&oe=6B3C5B63"
+          "url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMlfzthq_WkTxOASRVSY89u7zPgt1oEqKX-LVmpZ5GGMmQi7rjEzuwSFLgAFo3GJG0GMK19WqniOiNK95sVqa9-yFRS_7hSeBz9pm00dEvkCnItkbRn8ECwosCoo0uUEJ9AVicK4-S0DAk9XzneMKdJSmKgpmei154KCVKbfA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=4biizf4fJ9AQ7kNvwE3wBiR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjM3NzQ4NDM4OTc4MDIxNCwiYXNzZXRfYWdlX2RheXMiOjE4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDkwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VPsWmRA_moCtH2xo3gYC1t9OblS7FuiTKCpCbxIPFmckcRHED3ECvvJGUEOay1QHWVli_FG-DQ3XRfkpjRS8800pWoluhk5Gvc_DtKibYARIiM-JbEubPY7I9Uw&oh=00_AQYAG1CHdRTtxyhui_ost__nnV4u7BYrvgKGnEc6QQoXGg&oe=6B3CBA0F",
+          "thumbnailUrl": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.35426-6/981470817_1166592939471579_5719174167942920321_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2JvW6OO-j_0Q7kNvwH9m8ak&_nc_oc=AdqNw2qNEHfCYqAX0dR0cj0ugrvMrL1p_HD_ixhNVsxfIuSlfSsGaJrWG3sfVH9uc1g&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQYwp2gDr4bBW61XKA7MmBiiSkSR5JaXdy_cJvwKcZHm9Q&oe=6B3CCBE3"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
@@ -263,30 +271,30 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMJi188J9XtnUkZW-zQiQXhREFBEOHYC5QvgPD9mhZJu7ZLUN1X2q3aNG3R8UM0D8B-ICH8k1BpE8V8aUm0ITNW6ST9xOa-Qcu7vcwQow.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=ThQRkBqN2Z4Q7kNvwFiiqZS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NDYwNDU4MTE0MzEyNzE0NSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VCGe_kiOLR6oGrnyDXVOFr9ZabjTfilL6EBSZGIk8aLZUJvWTuca5itj7K8oMhoukzaTFYIaQqCNDPWw9WgkbQklyWsBfvLCo1tjjUY-BfHMIIaKB5tgHm6hukg&oh=00_AQZEhDPGyE38ZrN-6C97vwmnAW6tudSLrs1TYbQgE9rejw&oe=6B3C4FA5",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/992712297_2306585006575459_3175809726658832868_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PVoVIZJMF3QQ7kNvwF3uuMg&_nc_oc=AdoFatFeFz0OmqBBG_FOsGjyItwKX6KLHG_RZZtJIwWubkVA6lSau_UIabWsruPTV6s&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQZYqeVKDPiywazpPk4w8p4Pheusrn-Y7ZYwbyeiuCIn4Q&oe=6B3C6264"
+          "url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMJi188J9XtnUkZW-zQiQXhREFBEOHYC5QvgPD9mhZJu7ZLUN1X2q3aNG3R8UM0D8B-ICH8k1BpE8V8aUm0ITNW6ST9xOa-Qcu7vcwQow.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=ThQRkBqN2Z4Q7kNvwGK-Y0n&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NDYwNDU4MTE0MzEyNzE0NSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VOPEgUi8ygPP6QfOf8RWL83JjMukWwsLexUfx35HLjatcnNtwDOoYSUpH-yCguWqL6Bhu2MHr9nBHf5sZpGOXdxjlk7UBwEmbdwKMllkOycqa8InQMVLQHksb20&oh=00_AQaXa5oV6hVauxEd1qYg9LN6ja51zk_Yj-hSXjsVf81qSg&oe=6B3CC025",
+          "thumbnailUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/992712297_2306585006575459_3175809726658832868_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PVoVIZJMF3QQ7kNvwFEXmDo&_nc_oc=Adoj4NoHZhrLiQQ6XS1wTUKQ0O9FcOphLyWXKFMma-rzkUl9s-ugu5qX-1zo2aFpkfw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQZx1oT9f7_Uq4qcMoqFa55SMh2ww5QpyW77msrMqcRX7g&oe=6B3CD2E4"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 46,
+      "euReach": 49,
       "euCountries": [
         "Germany",
         "Ireland",
         "Netherlands"
       ],
-      "euTopSegment": "Female 55-64 in Ireland (12)",
+      "euTopSegment": "Female 55-64 in Ireland (13)",
       "euTopCountries": [
         {
           "country": "Ireland",
-          "reach": 26
+          "reach": 28
         },
         {
           "country": "Germany",
@@ -294,7 +302,7 @@
         },
         {
           "country": "Netherlands",
-          "reach": 9
+          "reach": 10
         }
       ],
       "reachHistory": [
@@ -305,6 +313,10 @@
         {
           "date": "2026-12-31",
           "reachPerDay": 10
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 7
         }
       ]
     },
@@ -316,16 +328,16 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMwXTxFAdreJO5jCBMzM7C2uC-2oUD7H-93bw7fJiU5xchJmtxjIPr41qdx6Klwozl7x4G6G3E9bgOCPZQSaAaZU-1YYF_LLbTHJlafbw.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=diX6zIM8fcAQ7kNvwGF-GYk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTc2MzM3Nzc1MjA3MDQxNCwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo3NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VAjwsR4UC4RpvpEj5jE-ikuLnGZxkgfFNLvVdUZm_R3iODjoZUH_l_NLhSvXAwwxykFDGwbduOjPi-Ss8CJjYbSdoio1GlE6_O9MzOo7849Z1xsXe4ju_yJ0KBo&oh=00_AQb2NJwCsfeISdOLD7WzuAn5msXC8mnrSrhWdQaAES-2iQ&oe=6B3C6607",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/988943606_1828390711801730_101576910722366102_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=VDOOr-1yO10Q7kNvwHC7gyW&_nc_oc=AdopasQFgahSWsPZ-A5oD6SAiwZnAY67sgpbEayTASX2NZuJr063ReP7xtWgF9g5hig&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQbi1F4d1FlleQgIT6Vrl8izg8THl5XVOcUY1tbx1TzorQ&oe=6B3C4542"
+          "url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMwXTxFAdreJO5jCBMzM7C2uC-2oUD7H-93bw7fJiU5xchJmtxjIPr41qdx6Klwozl7x4G6G3E9bgOCPZQSaAaZU-1YYF_LLbTHJlafbw.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=diX6zIM8fcAQ7kNvwFhg8mq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTc2MzM3Nzc1MjA3MDQxNCwiYXNzZXRfYWdlX2RheXMiOjQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo3NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VFvXYEVHED3sX9Gup9BivXzYqIJ6QXu7jdQmkiT6Lpv8XaBewbrKbklBolWb2kOaUobyL5UlW74o_YwdUdWhW6PRgGQ7bx3_v4SuiuTFRD6-xBAyBXkAfInfcsI&oh=00_AQYQfW0l69jRc1SXTdER1guiagurUun-yixMbPaO_b-7TQ&oe=6B3CD687",
+          "thumbnailUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/988943606_1828390711801730_101576910722366102_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=VDOOr-1yO10Q7kNvwElQ1Jb&_nc_oc=Adon_QlCpqkFdzikzG1giguAnGDNP7UB4nOQl5gtbfDcWBSwx2Eyjguu6l8IlELhGpo&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQYawytfaI5P2vc_WNbdK2grUojp6YMm1Qs0ipSEmdkzDg&oe=6B3CB5C2"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
@@ -338,44 +350,48 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPezMjPHgeUl3hUo8WN_TaW_lWPF8h8qrSzrvZ2xjlM-HdGr7Irn3W-1eIL9zwFmpkLq1bgc_qUoojI3kBT-MVwptd8_1Spu26Oqj1OAw.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=eCToFdjHWmgQ7kNvwEJAT9j&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTI0NjM2NzI2MTQzNjA1NiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VKBbPTvHRO4M3ON4Oc4W1NKp8MoI_Zf6g0SqFGmpGiXX1UjNLGYQKiU7kaqkWmdEy1k28EEpwXaiyiFdIF3kKSczTZ2r-69CTJosL64wD1PEaAenPTUsLQrCGfE&oh=00_AQZ4HYxnvGKpGSZP7eQr9ZZ8T9rEjQ-fGXcqcJ-XO5qpdw&oe=6B3C32F8",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/981500333_27899009073131041_426924171673487703_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=elWYjyIHrJMQ7kNvwEOuUTn&_nc_oc=Adqrq8CO-6gY5phXzWRANV1R0T1cii3vvKvUzGPoaOUCGBJxWKAyzyTWJ1wUAbqr3bw&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQaWez8iBkrCdomnGWncm_88L8Llu9eMs05CW348pSUGvQ&oe=6B3C6886"
+          "url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPezMjPHgeUl3hUo8WN_TaW_lWPF8h8qrSzrvZ2xjlM-HdGr7Irn3W-1eIL9zwFmpkLq1bgc_qUoojI3kBT-MVwptd8_1Spu26Oqj1OAw.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=eCToFdjHWmgQ7kNvwGh025l&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTI0NjM2NzI2MTQzNjA1NiwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VK3_2i3zrM4n3bBKLW9h8QSyC7FWhwFGTp-tzmzfb0twaVc0e_CQp992soFNDOh04IQ9HYefwf5_8dD7g9v4W99kOQOQIbyng6q7uujs-bQkEwDUmLajcUI2deU&oh=00_AQa1hJ5b_sLB6khLr17J9-RMEPIm8My-kbvihohZq-bZ3g&oe=6B3CDBB8",
+          "thumbnailUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/981500333_27899009073131041_426924171673487703_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=elWYjyIHrJMQ7kNvwGtxGdm&_nc_oc=AdpSOdEMiuUriXtvh5u2dmKl6XG9k-tTeeiX5VGDY3qXqitffhZwB4UdEHBijW8wBX0&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQb6zFvn7l2hCXxTc5f1_FkOZRwgE1XmJmg0cVcPgSS-zA&oe=6B3CD906"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 31,
+      "euReach": 36,
       "euCountries": [
         "Germany",
         "Ireland",
         "Netherlands"
       ],
-      "euTopSegment": "Female 55-64 in Ireland (6)",
+      "euTopSegment": "Female 65+ in Ireland (6)",
       "euTopCountries": [
         {
           "country": "Ireland",
-          "reach": 19
+          "reach": 21
         },
         {
           "country": "Germany",
-          "reach": 7
+          "reach": 9
         },
         {
           "country": "Netherlands",
-          "reach": 5
+          "reach": 6
         }
       ],
       "reachHistory": [
         {
           "date": "2026-12-31",
           "reachPerDay": 12
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 7.5
         }
       ]
     },
@@ -387,20 +403,20 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQN5wdxkYIfDW1Fvrl3Y1oX6Gpu13n2yrLkcytmGPs_3saBwroMaN_-8Ky0gcApvAbncXn79Fmec38mdw-a_nJZnbTbfU9C4KSllASzQ7A.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=_B2YWaMaHB0Q7kNvwGACBWt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTc0MDQ2ODU1MTA4MjIxOCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0MDQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VOTd4zhki6BZtWcCpnySUdX8fdsN52yCPAKoGXVZP_TZY1wzENQ_29scfqN2E0RvZLHfH0dpsh2DZ-rKoRt_g8k8ydGdLcnW_U4pQembPGj43itOpba62GM164U&oh=00_AQakEBkGRgKKTNCuka5CngbbqKhzrGPFmp21g3ld4vAAOg&oe=6B3C4EF9",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/989385805_1120412924353103_4852844115441029571_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vW2wd77qGm0Q7kNvwGEn6bC&_nc_oc=Adrck8BcotDKEEvlIAy1N5viFZRGlOwpRwKg3bhttqB9k5iIAuzNa8OyWhyUJE2lLBU&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQYgWEikQ60iJnkyc57H61X_wi-OS_xWlPXVtTOfCfdrzg&oe=6B3C69FB"
+          "url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQN5wdxkYIfDW1Fvrl3Y1oX6Gpu13n2yrLkcytmGPs_3saBwroMaN_-8Ky0gcApvAbncXn79Fmec38mdw-a_nJZnbTbfU9C4KSllASzQ7A.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=_B2YWaMaHB0Q7kNvwE1gy6I&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTc0MDQ2ODU1MTA4MjIxOCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0MDQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VLzadt9p1400_6OSiI0m-3RW93HOtXZesby01Z4bO3tbuEedqPYbLWEgV5-gJQkjnD5abaaLR7Xs_AEu2cYJQybDKq6N9iAKqetTo7brrl1u8a-Z98XEiaEcWII&oh=00_AQbtt5jn0syPo6MeV7CdOR1B39cFW3vB3_BJk9yd4wQPuA&oe=6B3CBF79",
+          "thumbnailUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/989385805_1120412924353103_4852844115441029571_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vW2wd77qGm0Q7kNvwGg-ADU&_nc_oc=AdqSsS8SX_2OsZcvq7XGr0hUL3lw2Wb61ezQq6I3G-ZSFP4VCzDjPpa_vQMPQDQJRKY&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQY76Rmx_QdCaBpqqo_JOFSH8WwGOPg2jbKYn8i5_eoCfg&oe=6B3CDA7B"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 112,
+      "euReach": 118,
       "euCountries": [
         "Germany",
         "Ireland",
@@ -410,15 +426,15 @@
       "euTopCountries": [
         {
           "country": "Ireland",
-          "reach": 74
+          "reach": 77
         },
         {
           "country": "Germany",
-          "reach": 23
+          "reach": 25
         },
         {
           "country": "Netherlands",
-          "reach": 15
+          "reach": 16
         }
       ],
       "reachHistory": [
@@ -429,6 +445,10 @@
         {
           "date": "2026-12-31",
           "reachPerDay": 19
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 13.666666666666666
         }
       ]
     },
@@ -436,19 +456,19 @@
       "adId": "1696451802218521",
       "startedRunningRaw": "Started running on Dec 29, 2026",
       "startedRunningOn": "2026-12-29",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.\nLow impression count\nKOREANSKINTHERAPY.COM\nTry It Risk-Free\nSilk Collagen Ampoule for Mature Skin\nShop now",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.\nKOREANSKINTHERAPY.COM\nTry It Risk-Free\nSilk Collagen Ampoule for Mature Skin\nShop now",
       "media": [
         {
           "type": "image",
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/986109237_1090833504026488_4342271769035055618_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GRRsUIqyFHUQ7kNvwHpgUXX&_nc_oc=AdrV7PHraUpEuJPYuwLW6GF8B4PRyrSoLPLSD9gmqq1tv77BaP5cSeefXOKKoMnM6CM&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQYpJhRQjDHIA0wgLB8qVDQOA4GMDwWqpT_3W78OJMnJyQ&oe=6B3C44BE"
+          "url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.35426-6/986109237_1090833504026488_4342271769035055618_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GRRsUIqyFHUQ7kNvwFmBKNL&_nc_oc=Adpumv1GOlBwmlu-bxC6B_p7qFwjirS0djRjBE8EbmFU9Lx0UQP4JiuXrlRWiBekuaI&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQZt8VpqVhGS3InXTYmdZtowlDDnJhB2DYlOUzs-9pZzOw&oe=6B3CB53E"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
@@ -461,19 +481,591 @@
       "media": [
         {
           "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMbutqCzlShTBw3iTdfOYsR-ayjxwtaIOakrVwuzLmy9x0X7dukKTLNJGEHOwGsj3xKsWjk-uY0yPGDMYp3vtbEeGZoy_S-mhYnR8wVRA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=2LSKbhzlRTMQ7kNvwG1SKRZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE2ODI3NDY1OTI0NjQ5MCwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo1MzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VAvk_SER0GzEX0TuyLh9_IlASwkFzUTntO3Yt1qZwtSoV8buieneHxE0SuvT0UTU7yQoYvQ-TuTqKfDme8-J2SXb_XYpf57ea197G0HyobG8Yx0Ozt0QaJ8Ywtc&oh=00_AQbHbthVgg8Ug7FYsBI2hrBZqq3aNXz53G7Z6vDe1o36MQ&oe=6B3C5E61",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/981028283_1867832620908478_4663855460731868270_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gGr24vK78WsQ7kNvwGamzU2&_nc_oc=Ado9CDENbhruM59do1lC_vRuhPO_koO0Z8VX4HWACHvjeu0mIzvCudfRQaGesHkXR3o&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQZbMYfL77OHJPZCiKvP8mUsXkUkDqn4iciKRhin6Ia7hg&oe=6B3C3EBC"
+          "url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMbutqCzlShTBw3iTdfOYsR-ayjxwtaIOakrVwuzLmy9x0X7dukKTLNJGEHOwGsj3xKsWjk-uY0yPGDMYp3vtbEeGZoy_S-mhYnR8wVRA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=2LSKbhzlRTMQ7kNvwHsTYBS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE2ODI3NDY1OTI0NjQ5MCwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo1MzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VOBpda8B8_KIW61E6-wBmq-zCcbS8qkFh6Sp78Dh8iOHnQL_fO9eyLkyeFqZFWey6adro97BC2Yv49xvR7RMRAe-P1cYvCmHr1NRK9L0T0A4YC1OfXl6LstGWbs&oh=00_AQaij3d0iBXDA5rJmwyJkzwCXMR5bYVarwyCM31c2jcSzw&oe=6B3CCEE1",
+          "thumbnailUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/981028283_1867832620908478_4663855460731868270_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=S6U1SfiEIJYQ7kNvwHXCmz4&_nc_oc=AdorcwYF9-G1sm-X2bXnnLuozzvIKUj0lBBW10Q5CeFJarqDpIOJqrcxUc6T_vZmxwY&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQbBP_hLomhFJZSazG4lPtEQFIlyvlm0FujVXx7wzgxRKQ&oe=6B3CE77C"
         }
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
       "active": true,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
+    },
+    "1315595714114629": {
+      "adId": "1315595714114629",
+      "startedRunningRaw": "Started running on Dec 30, 2026",
+      "startedRunningOn": "2026-12-30",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw5-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQPIvWxQNONpifDgwDtOn9CEtRCqmmERBQ0Q6PPJR0jx00uhLktzGZGoUa9Cdbm-kgQOb6v6hUsNp8L4T4f67OwdDBRCFYBMR59xmppq2w.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-dfw5-3.xx.fbcdn.net&_nc_ohc=cvH9mXQ3Yd8Q7kNvwFl99g2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA3MDQ4MTEzMjc2MDkxOSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo1MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VAnTHha6XgZMb8a9ES5-U6PdkjTWgEOcM-rnZBfj2vIQ3DUBPbZrvzx8RJcyc8GNE_Yk0Xxv4A0ReJMzKEaUz8OQsDIKiHGexho1zyifGQ2W_3UzB68TyWgksiQ&oh=00_AQbhdNdsJlK0su3pJMLkAxvPfhj-kWDu1RZBYp910OtMfA&oe=6B3CEA5C",
+          "thumbnailUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/940719612_1531316128931284_273985867727427196_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rB5I-BxM3qgQ7kNvwEfhh4L&_nc_oc=AdomhZRR2b8KaFd1vt7kFZhIn-Ha0qoGjTj4QsuW_pYCb5QItwq8C-5tiPOr6X4zTJ8&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQaDoTI8ygcW0czgTZNdYV-KrA0mfXxGwVX5Xcq-nc531Q&oe=6B3CDCB8"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-31T15:57:17.667Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 21,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Germany (4)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 10
+        },
+        {
+          "country": "Netherlands",
+          "reach": 6
+        },
+        {
+          "country": "Germany",
+          "reach": 5
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 7
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 5.5
+        }
+      ]
+    },
+    "2095686227811129": {
+      "adId": "2095686227811129",
+      "startedRunningRaw": "Started running on Dec 30, 2026",
+      "startedRunningOn": "2026-12-30",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMl9YR_BBPZ8M14OcqPGst4egan73Xu5hoI_gJsTDMvoUAfLrPJh9FHI6KQ4eDX4wrarAdn57aF-WDlwLDNx99JfN3speiT9OOMwwcZqA.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=MvoVDAy4zQoQ7kNvwFKU56A&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTAxODgwODQ4NzU3NjU1MCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNDAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VOACtx5oM23YLH2fD-f9ZQ9_rgDLgODJB2rg5ZNKbNZvzYVGadoHgnN9fEwy2GNWkpRfKiFQOv1Jy0tWksAhZPF6y5gwwn2AqTHIztIWV7_A05Fqn26tPdi0_-g&oh=00_AQYTH_pP75syVue-hN3RS-nbz7CkRYlxV3fB2-dNraWa3A&oe=6B3CC5FF",
+          "thumbnailUrl": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.35426-6/982688483_1909711580382977_7612432148810592354_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=VJh_BBOSY0QQ7kNvwEXLFHN&_nc_oc=Adq7l9PPNnEggN1V30WrjkPCfm_976tgEahM7OCe2urFa9If6t9qr7wi8RqH8UkV0DI&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQbWcy7IHH1xerOmEoaAYc_YTXECHdV_3AlZ1aiVfAQHLA&oe=6B3CEAFB"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-31T15:57:17.667Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 22,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Germany (4)",
+      "euTopCountries": [
+        {
+          "country": "Germany",
+          "reach": 9
+        },
+        {
+          "country": "Netherlands",
+          "reach": 7
+        },
+        {
+          "country": "Ireland",
+          "reach": 6
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 13
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 8
+        }
+      ]
+    },
+    "2988979991501719": {
+      "adId": "2988979991501719",
+      "startedRunningRaw": "Started running on Dec 30, 2026",
+      "startedRunningOn": "2026-12-30",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNSrMQeDEmISqmczfMmqWofZ4Uwn0_YZhldaMLUG7WgiSf29tB4_IefVZsLWhyD2bSEcuKFgTW9joIQmOmbdlwjQAmnpSYgw-PuqVHC3w.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=H6e-faN5q38Q7kNvwHJ9TDA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTcyMDYwNDgxOTY3NDExNSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2NTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VJ_LyzrBTFJaqhyeVG0vOq4M7Hut0DJzxOS12SWKDuCm23P-EXfZir2aRBSPYR_atb7Z5e06B8YQpq-mNUfQyV_-J5h4CVlu5PC1F38FBSb7WKUwVFVtlh82uwI&oh=00_AQZ0ypHqgLgTp_SiinEkP1stULpkUvw4gRLQhDAq2pz4HQ&oe=6B3CB686",
+          "thumbnailUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/983166833_2108375976484876_5668687953851003169_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Qe8dPzYavEUQ7kNvwGqb0Qh&_nc_oc=Ado9VetPfKtMH30PnfHeB4N0Eh6DT8gYGpEUrgrFScrwybwFD_q6wIyplvsCkuZw_BA&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQYS2DfbJ-Ed_SyUKCGbOvhwl3jq6TrXVLTQKSntFP8nWA&oe=6B3CCD14"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-31T15:57:17.667Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 30,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 65+ in Ireland (6)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 12
+        },
+        {
+          "country": "Netherlands",
+          "reach": 11
+        },
+        {
+          "country": "Germany",
+          "reach": 7
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 13
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 9
+        }
+      ]
+    },
+    "2152050765470639": {
+      "adId": "2152050765470639",
+      "startedRunningRaw": "Started running on Dec 30, 2026",
+      "startedRunningOn": "2026-12-30",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQM-xFW_u32Y3PQAKLwxuJA9OWwUsBRKqznmAO5M2Xy7C8tBt2YHBQsFRwvqrzZQlvgo-1-KVHfas0c9BKm2y41ob6LCufOURkiiP9Ad4g.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=Ho79zDFZXBEQ7kNvwH-ElYf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg2NDAyODg0ODE3NTAyMCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VNaXrEpqjGsIXOZH8RuSWuGKznJUlrWMaLsGnTVwyp_1eCG0ePlSB8JYtZmBY4AnIzm_yVyy7pBWtgoC6JcuV47hEm0fuTGE7Zc5vAjCCIaW8hzh6VFVbAZYFmQ&oh=00_AQYlGuUhLn1dcLCtsqsOp4NhRUNvOOtij_-dnVF9eUwx5Q&oe=6B3CCD00",
+          "thumbnailUrl": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.35426-6/989742556_1578083458715740_4417954799317625579_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=0HTyQjnR0vkQ7kNvwFh5FSo&_nc_oc=Adrg5f_72CH80lNTDtr1iYIO2FfjpBkfPo5IFhpnmyNFORqpfURZO50HGrMyyFwXpd0&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQbjBnwqKg59SNcRhxCO_FLhRHPPfNP9wi5he6SI-IEe_w&oe=6B3CC7FC"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-31T15:57:17.667Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 59,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (14)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 37
+        },
+        {
+          "country": "Germany",
+          "reach": 16
+        },
+        {
+          "country": "Netherlands",
+          "reach": 6
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 19
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 11
+        }
+      ]
+    },
+    "2382235822625390": {
+      "adId": "2382235822625390",
+      "startedRunningRaw": "Started running on Dec 29, 2026",
+      "startedRunningOn": "2026-12-29",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPiNLi9a0N3EAxs2m9w7EEvps8_fYTZIQYDD1tLwvn3vrjnqHyYmIGbsm2tc40To27IjWIgQniQaKUMedQwf9IMSGCRRMH0_sh9oUyFng.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=GuzVJT4vMd8Q7kNvwHjocsb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NDU3MzEyOTI3Mjk1Nzg5NywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5NzgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VA5ejgkJEP40PpUUZAwu-cMeNT3QRlDETfXopjjh3klc_dyMXR5awXQpgLlHCFu2hsO-ZkIL4JsscZLQhitN2CgAGIsPUe0vC7NajIzF4Z1bRUUqF0Y4BDJpg5c&oh=00_AQaw9taCLxyJg1QzaYlTKAkmJxkB9-nA_q8I5KQgqWkDQQ&oe=6B3CD713",
+          "thumbnailUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/977823316_2153255032219957_1963496803995720503_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=F6LLHHs29asQ7kNvwGLQ4oY&_nc_oc=AdoPBMQX0BOH8VHerNe46XNxPovpbeC9ZbMDzqBMwj8JCCO3Xc8qYmtyDzdrT7s5mzA&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQaiLxna_lsD2n8vE0p58u5sHAWjWqRqAoBI7XCbc8nsHQ&oe=6B3CBFBA"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-30T15:45:09.059Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 18,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 65+ in Ireland (3)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 9
+        },
+        {
+          "country": "Germany",
+          "reach": 6
+        },
+        {
+          "country": "Netherlands",
+          "reach": 3
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-30",
+          "reachPerDay": 8
+        },
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 4.5
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 3
+        }
+      ]
+    },
+    "2432700363932287": {
+      "adId": "2432700363932287",
+      "startedRunningRaw": "Started running on Dec 30, 2026",
+      "startedRunningOn": "2026-12-30",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMPtdL1tt6NB7DGrFiAUb_kG7doz3WoPfcDGGTVQzut7zyLh_CXxUWvO4f4A6S6KHIAITJqU1_gsRKIpaRSVT9b6-rwYVzF6RRdfd-m1w.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=23s1Wsh1d6QQ7kNvwFFyHix&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NTc2Nzc2NjI3MzQ0NzU1MSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyMTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VF-ZJ45HZbVdUMoeYWrxU5fK1rThmeeNiCpSIPbwMS9NZ0oj82b0LPdaHaDbx0TSRnSGoBo8dABGzZYRoLzwXUEPTDqOq5j65-qm9NwqXjl1dbS72coOi6A7wX4&oh=00_AQaEpz_WpUdLmCu7S7zGww32KTwXfZweirU-k13J6Cmwdw&oe=6B3CD489",
+          "thumbnailUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.35426-6/985592374_2007396303310784_5268268029357698014_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=E0wkVy8RrnYQ7kNvwH02WX6&_nc_oc=Adqwl_DQqgQHEenHu15xAN0ZMs0Se19H0Q4AevWy9t7r22ecZIqiuW-SM49zkymJ6jY&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQZHz6TKEP6Ui4YNtb9qPnljlF-VtjYwKSv4IdLhJd4hYw&oe=6B3CBE92"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-31T15:57:17.667Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 2,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 21,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Germany (5)",
+      "euTopCountries": [
+        {
+          "country": "Germany",
+          "reach": 10
+        },
+        {
+          "country": "Ireland",
+          "reach": 9
+        },
+        {
+          "country": "Netherlands",
+          "reach": 2
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 10
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 6
+        }
+      ]
+    },
+    "1715696146723724": {
+      "adId": "1715696146723724",
+      "startedRunningRaw": "Started running on Dec 29, 2026",
+      "startedRunningOn": "2026-12-29",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.\n0:00 / 15:54\nKOREANSKINTHERAPY.COM\nTry It Risk-Free\nShop now",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOowEyFNaqnKHJcbJ9wLxQAELe5eGn7n7EonTYffATrLnk2rvcs3O-qm1v6OiHlA_sg4DS3QwH7En_cjTEd_WPuY3r2RiNH3ICvoXrklA.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=GWpeX0I7zNkQ7kNvwFfdQow&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQ1NDYzNjYyMzQxNjg2MiwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5NTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VPU_EeQUPLwA54wuqRHzT3p9EoMlbpnYqJiwqa1nYtel83Ljfuc9mmx_tr0Rci_Om6_5Gd2eDLU-FxTNUu8LwIgVrmzZXQLFLvUybZ-cQMrwxdavdsVvPvMrURA&oh=00_AQZc7WY5QKAO-wCwymf6objra1WdObF52cmkYExIfPoQZQ&oe=6B3CCB69",
+          "thumbnailUrl": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.35426-6/981526887_1166619339605946_3689998232546570081_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=u1MxmfZU9icQ7kNvwGHBxfA&_nc_oc=Adp39aIwVcFuG34Kti3CLwLaPeYEdcrC04_guEmhoUG8oaNtuP0OmbHjmpmi4ttnPHc&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQbzFQeW2lk3uwnFfwmfB4w3dILs93HkJge-yb0nbJd1Tg&oe=6B3CDBF0"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-30T15:45:09.059Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 28,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Germany (5)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 12
+        },
+        {
+          "country": "Germany",
+          "reach": 9
+        },
+        {
+          "country": "Netherlands",
+          "reach": 7
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-30",
+          "reachPerDay": 8
+        },
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 8
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 5.333333333333333
+        }
+      ]
+    },
+    "2083952748989192": {
+      "adId": "2083952748989192",
+      "startedRunningRaw": "Started running on Dec 29, 2026",
+      "startedRunningOn": "2026-12-29",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.\n0:00 / 6:13\nKOREANSKINTHERAPY.COM\nTry It Risk-Free\nShop now",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw5-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQMBw5-C7f6Kuiwx05Oolb5EhNAPUz7g6T0lRnVesJFcJwaCWufeHfbifQzlq9ZiGW41uOLuI-fmXPFaojc9EKcO0GxQ5K2GTj7exR5OfA.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-dfw5-3.xx.fbcdn.net&_nc_ohc=HORiJa9vp4EQ7kNvwE7jX7U&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA4OTQzODExMDg0ODE2OCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozNzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VM7nOs_daGQvGFIT_WRaQj2w7vGIk_PP0GJEqYLQASRB0vY7WSyNhRVL4kibSvDr18U_N7KJWuO6iIfdKZ6xgYwwfZE0Yb_BRz9LnjyGfuRmkMpqd4vGkgZJzQE&oh=00_AQb3YXvJDpWTMxQ5ImqykLOq-u8APdLv6OjxRfkjXiT4mQ&oe=6B3CB546",
+          "thumbnailUrl": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.35426-6/981527029_1835002027557957_2173076961843622899_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5CqERbbELEYQ7kNvwHNP6h4&_nc_oc=AdpqvxCGA5u8H2ZpJ0D-Nx29RgTrx2uT1cmQIFVHRgWqwR2GXWMSQLQVOAFvvLyJ1yY&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQZWutvK_I9w4_bw8b_jwbpRRBDWEh3gSZ0bnAZvdLn5iw&oe=6B3CD750"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-30T15:45:09.059Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 4,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 84,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Germany (15)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 33
+        },
+        {
+          "country": "Germany",
+          "reach": 27
+        },
+        {
+          "country": "Netherlands",
+          "reach": 24
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-30",
+          "reachPerDay": 34
+        },
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 23
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 17
+        }
+      ]
+    },
+    "1170616275578936": {
+      "adId": "1170616275578936",
+      "startedRunningRaw": "Started running on Dec 30, 2026",
+      "startedRunningOn": "2026-12-30",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.\n0:00 / 4:20\nKOREANSKINTHERAPY.COM\nTry It Risk-Free\nShop now",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNMXWian5JaEL3iw5y-KQkRQLvvXSwzwkXdozzDRJbCupVweh9iSDm3u1d4J2PdEHQ3HL4bYj3yc6MaRhYc0WAJcNgme36nOUdXs6oihw.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=GyBOcPo6vgQQ7kNvwHtpvud&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY1MTA4NDgyOTU5MjQ4NywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VCsTq_dYHQRlnx-V0qDGKqUBKPjJn5Gldm6Xnn37y5WR55yIKVRuQrXB7NFGkFvQWjgHgMpihOOnNOZ1bYqz4v8sGxC5LqtnfMIo7NmJlA_to7lyc_h5C8-Cg4o&oh=00_AQbS7K_NDWzYz9-zFEbQHaB-rjs2yym7s0vNXte2tU1eoQ&oe=6B3CE68E",
+          "thumbnailUrl": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.35426-6/981972641_1174185845235263_7621302522232752766_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yLXvHpny_m8Q7kNvwHOqj6R&_nc_oc=AdqwBSkcPcVMEQYahhYV2hUeW7zxc5CVHQ2FFRtCxgmLMwa3-gAAkzu3iqk35E0aMVI&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQYaheoREjndjU4czOIecHCeFERDHeA1_nFn_tBX5jFD_g&oe=6B3CBCB0"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2027-01-01T01:10:51.399Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 1,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
+    },
+    "29391746573801734": {
+      "adId": "29391746573801734",
+      "startedRunningRaw": "Started running on Dec 29, 2026",
+      "startedRunningOn": "2026-12-29",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNBVeaVFgBc4oZck82SLHwaQkbvPkGPsV6_xIJRnThY6Vl8i4mG56M7o7OdxUS0c261jGyxf12WVLEWEe4gB0y7zCMSoHIXmw_HCHcP_Q.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-dfw6-1.xx.fbcdn.net&_nc_ohc=Ev9zTM6n_jEQ7kNvwH9G3j7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTU0NzIyNTIyMDYwOTE5OCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo4MDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VNRohOkARqftRvpumefzFw7hzydzMG3a0jIJu2swvnUv92M-nYXK4FUzxyMyZ6p18oU771do7rZtbLEBsBICKJouW7IG4UQ8KIcNP7gBkr2fzqxfoW3GEFp6YjY&oh=00_AQbufFR-UrvOA7sTKS_CqGjRGE0160ghN27-2643fnIEYw&oe=6B3CCF9B",
+          "thumbnailUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/990139145_1443245834550943_2254387545581016864_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=x2JDU4NvnqIQ7kNvwHczwYC&_nc_oc=AdoeHQ91hioUei_QkYkbfBJQq6JEoWWRhvO2JMkkffrUrHFDjfsrIk-NAk6MZWUTyDw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQb-CZtY7YC68HpRMdiWWV-r0hX0WMk9EObCCZnh7O2LHw&oe=6B3CEA99"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-30T15:45:09.059Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 3,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 27,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (9)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 21
+        },
+        {
+          "country": "Germany",
+          "reach": 4
+        },
+        {
+          "country": "Netherlands",
+          "reach": 2
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-30",
+          "reachPerDay": 4
+        },
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 3
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 2
+        }
+      ]
+    },
+    "4303745913259383": {
+      "adId": "4303745913259383",
+      "startedRunningRaw": "Started running on Dec 29, 2026",
+      "startedRunningOn": "2026-12-29",
+      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-dfw5-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQMT4T5L8MoRBqK_d7Hjm9VGAYvfF29CPxKsdRjq7wNmYe-EVzMOP0ljvAW1yd9b_V37wN3n1Cj9hkzHculqsp4Ddqm1kgYTc2jGl2hExA.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-dfw5-3.xx.fbcdn.net&_nc_ohc=tNVJqiducl0Q7kNvwE5OkiJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjE5MjIzMzI2MTY4MzEyMywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5NzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VAzAUGQHeu1pUFG7s7Ig_i9kMTP4IucZK9r3f06EdWF-TymiKPEjpuQn89OSxV39SgQkZ9VpQu6YV3u2ESByl9rbqvlLK1rHiq_LCsX0fVErBwsj1SsGu9pey1I&oh=00_AQZOFTR8pqO1F07bNn_Wmbe3kciBynYpysWeq4WrHeS8KQ&oe=6B3CC305",
+          "thumbnailUrl": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.35426-6/981418812_1733820958368266_450084941739622472_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1ZaxAO6BfXMQ7kNvwFAlaAH&_nc_oc=AdoTRBTXSkBx6CGh6iaCaw_B8GwjPrr_KvjKQvN4BKiUx400vEbBUIcWG5knxixeCkg&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=y2djAhUNJbYuZqxULMYVWg&_nc_ss=7f389&oh=00_AQZmGurEELiKGZuB5t3pl4t4cc_yGb2ZwcQJfCs7yImJWg&oe=6B3CD9B9"
+        }
+      ],
+      "pageName": "Korean Skincare Reviews",
+      "adLibraryUrl": null,
+      "active": true,
+      "firstSeenAt": "2026-12-30T15:45:09.059Z",
+      "lastSeenAt": "2027-01-01T01:10:51.399Z",
+      "seenCount": 3,
+      "notifiedAsWinner": false,
+      "angles": [],
+      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
+      "euReach": 15,
+      "euCountries": [
+        "Germany",
+        "Ireland",
+        "Netherlands"
+      ],
+      "euTopSegment": "Female 45-54 in Ireland (5)",
+      "euTopCountries": [
+        {
+          "country": "Ireland",
+          "reach": 8
+        },
+        {
+          "country": "Germany",
+          "reach": 5
+        },
+        {
+          "country": "Netherlands",
+          "reach": 2
+        }
+      ],
+      "reachHistory": [
+        {
+          "date": "2026-12-30",
+          "reachPerDay": 5
+        },
+        {
+          "date": "2026-12-31",
+          "reachPerDay": 3
+        },
+        {
+          "date": "2027-01-01",
+          "reachPerDay": 2.3333333333333335
+        }
+      ]
     },
     "29531418646540241": {
       "adId": "29531418646540241",
@@ -489,7 +1081,7 @@
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
       "lastSeenAt": "2026-12-31T15:57:17.667Z",
       "seenCount": 3,
@@ -528,304 +1120,6 @@
         }
       ]
     },
-    "1315595714114629": {
-      "adId": "1315595714114629",
-      "startedRunningRaw": "Started running on Dec 30, 2026",
-      "startedRunningOn": "2026-12-30",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPIvWxQNONpifDgwDtOn9CEtRCqmmERBQ0Q6PPJR0jx00uhLktzGZGoUa9Cdbm-kgQOb6v6hUsNp8L4T4f67OwdDBRCFYBMR59xmppq2w.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=cvH9mXQ3Yd8Q7kNvwGINqNb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA3MDQ4MTEzMjc2MDkxOSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo1MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VFmpz-zlb66iGpz0MsFeP0uFiUeDVM4aVqn00ouFIdQvTptMZVXg06nXfvvNk7yaBxwo8MITjQTxIeyWIPnli21EnoLVCDHSLlB_SkYCjmTGUnsReBPFd-IsHjA&oh=00_AQbSDfJfMTM8dULkvMLzqDlVzShcIkVyUzZAtz9ghe2V1w&oe=6B3C419C",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/940719612_1531316128931284_273985867727427196_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rB5I-BxM3qgQ7kNvwH1x4KR&_nc_oc=AdqEqeAuEJlIzC2-kXk1N2X3l13vLIkJsYn4_pdMwfL8d1K0pZBNm73t_BwiBD0JjK0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQaeiFvYfNTUz3SEX1M1I2GyqDzNVYWoJG-QODDEacKXCQ&oe=6B3C33F8"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 14,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 45-54 in Germany (2)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 7
-        },
-        {
-          "country": "Netherlands",
-          "reach": 4
-        },
-        {
-          "country": "Germany",
-          "reach": 3
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 7
-        }
-      ]
-    },
-    "2095686227811129": {
-      "adId": "2095686227811129",
-      "startedRunningRaw": "Started running on Dec 30, 2026",
-      "startedRunningOn": "2026-12-30",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMl9YR_BBPZ8M14OcqPGst4egan73Xu5hoI_gJsTDMvoUAfLrPJh9FHI6KQ4eDX4wrarAdn57aF-WDlwLDNx99JfN3speiT9OOMwwcZqA.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=MvoVDAy4zQoQ7kNvwHrKkhS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTAxODgwODQ4NzU3NjU1MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNDAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VNPW21_DWYvi6J7mKM2a5V66ROjtUn44xJ2rTkR44ufyb2kPbm7haezHb2xlRa0J35hpWEbsYViSZsrdhr_p4o3JgxqoquQFbXwa2v57ga21wL8MfKtoMxmBSLY&oh=00_AQY_Di4QtqA9wKvBXDU8Zf02ETUzUlp3OTEqulCrPtDR7w&oe=6B3C557F",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/982688483_1909711580382977_7612432148810592354_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=VJh_BBOSY0QQ7kNvwE513EJ&_nc_oc=AdqH4xpFTM12bgpbLk9vuicdkQjIYSv1G35owK-QpY7PbDt_VXaIrXLL2nM5uxDPoBw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQbws8GHPeyOzhBFwSef6FsGuNUwUaA97CPHsWm-RESUpQ&oe=6B3C423B"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 19,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 45-54 in Germany (4)",
-      "euTopCountries": [
-        {
-          "country": "Netherlands",
-          "reach": 7
-        },
-        {
-          "country": "Germany",
-          "reach": 6
-        },
-        {
-          "country": "Ireland",
-          "reach": 6
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 13
-        }
-      ]
-    },
-    "2988979991501719": {
-      "adId": "2988979991501719",
-      "startedRunningRaw": "Started running on Dec 30, 2026",
-      "startedRunningOn": "2026-12-30",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNSrMQeDEmISqmczfMmqWofZ4Uwn0_YZhldaMLUG7WgiSf29tB4_IefVZsLWhyD2bSEcuKFgTW9joIQmOmbdlwjQAmnpSYgw-PuqVHC3w.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=H6e-faN5q38Q7kNvwE0vhod&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTcyMDYwNDgxOTY3NDExNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo2NTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VLmPQUfdOs2j9pYIGgVAoFPqxe6jSD4mhmrcjahQOFsRmxsKGnBBwF3FBYkC1VuZUyHnhKIHF-fk7ISOZzRguxSI2wJHnqqx220tpNkLkOagy0tacwrmIynt9fc&oh=00_AQZWHWUD9GhDMYsnfUcHiks8AucV8ySjfKWMDEe1-QxKTw&oe=6B3C4606",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/983166833_2108375976484876_5668687953851003169_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=EWEZajCRiDcQ7kNvwH4-yUk&_nc_oc=AdqQXpRGorO2KcZO5HnMXZb-O_XY_x0-ocyOluk6YoXOZ5A6Bk3t6ikKfZawB8sbFmU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQagHNgqUDmeRCybdITU8C3vU6GA1SsnYJGRisPonCx8pA&oe=6B3C5C94"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 21,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 35-44 in Germany (4)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 8
-        },
-        {
-          "country": "Netherlands",
-          "reach": 7
-        },
-        {
-          "country": "Germany",
-          "reach": 6
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 13
-        }
-      ]
-    },
-    "2152050765470639": {
-      "adId": "2152050765470639",
-      "startedRunningRaw": "Started running on Dec 30, 2026",
-      "startedRunningOn": "2026-12-30",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQM-xFW_u32Y3PQAKLwxuJA9OWwUsBRKqznmAO5M2Xy7C8tBt2YHBQsFRwvqrzZQlvgo-1-KVHfas0c9BKm2y41ob6LCufOURkiiP9Ad4g.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=Ho79zDFZXBEQ7kNvwFO76dk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg2NDAyODg0ODE3NTAyMCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VP-_-mMpVkltZ40x6K5RGFROpm4BrZI_aUNNjEPPIuO2l5VA3o2tGlxyU7_9oTNvOaxIvNIxWwWJwHB0CSlLt43uAkoXlV5vx4DYpYJ-OXJtmuiKkXlE4YuxEkw&oh=00_AQYQ54vOeGEyq3xlv-s6Tn7nTfTg6fjmp4SAP6Y_knoJ7w&oe=6B3C5C80",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/989742556_1578083458715740_4417954799317625579_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=0HTyQjnR0vkQ7kNvwFAS-X7&_nc_oc=Adp4aShdGANhACqLzrKN9R9teCblpgrp0MczxSLE0BWcFdYwJcAAyy-_LAdzyJiHIro&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQZmKapS0Rih0jVPJQiH7ALEpZDdycclgB9BOWbH-u_fqA&oe=6B3C577C"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 47,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (10)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 27
-        },
-        {
-          "country": "Germany",
-          "reach": 13
-        },
-        {
-          "country": "Netherlands",
-          "reach": 6
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 19
-        }
-      ]
-    },
-    "2382235822625390": {
-      "adId": "2382235822625390",
-      "startedRunningRaw": "Started running on Dec 29, 2026",
-      "startedRunningOn": "2026-12-29",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPiNLi9a0N3EAxs2m9w7EEvps8_fYTZIQYDD1tLwvn3vrjnqHyYmIGbsm2tc40To27IjWIgQniQaKUMedQwf9IMSGCRRMH0_sh9oUyFng.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=GuzVJT4vMd8Q7kNvwHhpEHO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NDU3MzEyOTI3Mjk1Nzg5NywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5NzgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VIOZN4B7ZnN0PkTGtEueVV9bebSpJzui09CQRLzf7lKVZuEw-lvKN-sfOBUmhB85oPRENxmWn6LsWvgKsQ2QWNhMdpDpxAWrfeeT16tR9t2RTyLswZcGLLho6WU&oh=00_AQZeaE4Ff1QVGwTx76JrKBjhE-qwNsiSt6JIxjp4ay01dw&oe=6B3C6693",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/977823316_2153255032219957_1963496803995720503_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=F6LLHHs29asQ7kNvwFpTrzJ&_nc_oc=Adq4F3VlbBqxdFttuWfLbP9gOVeLe_DmG_Z5JxgDdtywOuhn18GnOhUswBH0NmR_j58&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQaZW4Szn14PfOskhSkWotCsFNAk3nw_GJxvR2zYLa6jHg&oe=6B3C4F3A"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 18,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 65+ in Ireland (3)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 9
-        },
-        {
-          "country": "Germany",
-          "reach": 6
-        },
-        {
-          "country": "Netherlands",
-          "reach": 3
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-30",
-          "reachPerDay": 8
-        },
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 4.5
-        }
-      ]
-    },
-    "2432700363932287": {
-      "adId": "2432700363932287",
-      "startedRunningRaw": "Started running on Dec 30, 2026",
-      "startedRunningOn": "2026-12-30",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMPtdL1tt6NB7DGrFiAUb_kG7doz3WoPfcDGGTVQzut7zyLh_CXxUWvO4f4A6S6KHIAITJqU1_gsRKIpaRSVT9b6-rwYVzF6RRdfd-m1w.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=hi6DNNcIIEoQ7kNvwEoSpIl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NTc2Nzc2NjI3MzQ0NzU1MSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyMTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VHFpsRL4hWnFAwUfgpYGO-nR6I0SLDv1dmwCfiAx-iAlQ3535gm9cNPcfsHNai1he4lD7ayLhEJMS9_MxwVn4cPHeBj8DTbNWqeLWv6KBwQlaLkAW2F2k71oj2U&oh=00_AQb8ZgesjStzypLpnbIw9EUtRHQ_0lDKGdxKyFDbTulPMw&oe=6B3C6409",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/985592374_2007396303310784_5268268029357698014_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=E0wkVy8RrnYQ7kNvwE8w1U9&_nc_oc=AdrEoWP4dly8i_OQznk2G5BjdN4KpqmA87u6VExZRIsraXk_e5u5-_GsIejVacHPOMY&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQYsGlkEyfIrZbwyg3SzSlvIQutmdYivWCqfqR5B8Uv4EQ&oe=6B3C4E12"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-31T15:57:17.667Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 1,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 15,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 45-54 in Germany (3)",
-      "euTopCountries": [
-        {
-          "country": "Germany",
-          "reach": 8
-        },
-        {
-          "country": "Ireland",
-          "reach": 5
-        },
-        {
-          "country": "Netherlands",
-          "reach": 2
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 10
-        }
-      ]
-    },
     "1725143909232461": {
       "adId": "1725143909232461",
       "startedRunningRaw": "Started running on Dec 29, 2026",
@@ -840,7 +1134,7 @@
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-12-30T15:45:09.059Z",
       "lastSeenAt": "2026-12-31T15:57:17.667Z",
       "seenCount": 3,
@@ -892,119 +1186,13 @@
       ],
       "pageName": "Korean Skincare Reviews",
       "adLibraryUrl": null,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-12-31T15:57:17.667Z",
       "lastSeenAt": "2026-12-31T15:57:17.667Z",
       "seenCount": 1,
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "At a speed dating night, a man sat down across from me, stared at my sagging neck and hollow eyes, and rang the bell after ten seconds."
-    },
-    "1715696146723724": {
-      "adId": "1715696146723724",
-      "startedRunningRaw": "Started running on Dec 29, 2026",
-      "startedRunningOn": "2026-12-29",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOowEyFNaqnKHJcbJ9wLxQAELe5eGn7n7EonTYffATrLnk2rvcs3O-qm1v6OiHlA_sg4DS3QwH7En_cjTEd_WPuY3r2RiNH3ICvoXrklA.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=GWpeX0I7zNkQ7kNvwFd8vDL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQ1NDYzNjYyMzQxNjg2MiwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5NTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VG_jUaD2ciLDyJvmQQTQpPUD32b3xBNB3XUyxGMcwlzprod68-wiJq4uvGBhHdzTSYb3LLI1qYm48CtwwKinBYC3vMKaYJEQWFTtS5hf18lzwngHcgDYifW_QYY&oh=00_AQbZWifPjTnR8Echq5-exEIFzPdWzJZACX5JbOaHq18pPw&oe=6B3C5AE9",
-          "thumbnailUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/981526887_1166619339605946_3689998232546570081_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BY8JSn7XhL4Q7kNvwGdtcwn&_nc_oc=AdpUU_4Pa1zJa1CyNNdaQuS3BmDv_w1Xw2rjFjL-f5g2NtNDvIdbFXckrkk1MusAD3g&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQbhGBRd2XTYCvPHB0IjrNRxJFFEL9re72318MadQ89Qiw&oe=6B3C3330"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 28,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 45-54 in Germany (5)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 12
-        },
-        {
-          "country": "Germany",
-          "reach": 9
-        },
-        {
-          "country": "Netherlands",
-          "reach": 7
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-30",
-          "reachPerDay": 8
-        },
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 8
-        }
-      ]
-    },
-    "2083952748989192": {
-      "adId": "2083952748989192",
-      "startedRunningRaw": "Started running on Dec 29, 2026",
-      "startedRunningOn": "2026-12-29",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.\n0:00 / 6:13\nKOREANSKINTHERAPY.COM\nTry It Risk-Free\nShop now",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMBw5-C7f6Kuiwx05Oolb5EhNAPUz7g6T0lRnVesJFcJwaCWufeHfbifQzlq9ZiGW41uOLuI-fmXPFaojc9EKcO0GxQ5K2GTj7exR5OfA.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=HORiJa9vp4EQ7kNvwF7Nw_T&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA4OTQzODExMDg0ODE2OCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozNzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VPgJkC1TA7460tqn1IWyUTHFbSOwFW7QbA-zu06MXIQBKWgVptRQFLF6GFO1VUMvb8pYONVTu1RNIeM0IBZACpjqI7tB1mlhjmfUUuxicQIlvNV3CIGadpbm94A&oh=00_AQbJ9Rm33t7wfoR9QMjabwYPUcrkn7i1tDipgC0kkP8ybg&oe=6B3C44C6",
-          "thumbnailUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/981527029_1835002027557957_2173076961843622899_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5CqERbbELEYQ7kNvwHSWeAi&_nc_oc=Ado-h654irtY73LJWhv7FqMcZMen8FMAOgI18Y7usAj-iEvU2TINKibG_OoTbblIlXc&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=CAoNA213_cBHuJktSrpo2g&_nc_ss=7f389&oh=00_AQbNCNEUTC03lPdh_Zhky54RSqhOLqijTzq5DL9T0CTpRQ&oe=6B3C66D0"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": true,
-      "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T15:57:17.667Z",
-      "seenCount": 3,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 78,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 55-64 in Netherlands (13)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 32
-        },
-        {
-          "country": "Netherlands",
-          "reach": 24
-        },
-        {
-          "country": "Germany",
-          "reach": 22
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-30",
-          "reachPerDay": 34
-        },
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 23
-        }
-      ]
     },
     "2096559854787158": {
       "adId": "2096559854787158",
@@ -1069,112 +1257,6 @@
       "notifiedAsWinner": false,
       "angles": [],
       "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads."
-    },
-    "29391746573801734": {
-      "adId": "29391746573801734",
-      "startedRunningRaw": "Started running on Dec 29, 2026",
-      "startedRunningOn": "2026-12-29",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNBVeaVFgBc4oZck82SLHwaQkbvPkGPsV6_xIJRnThY6Vl8i4mG56M7o7OdxUS0c261jGyxf12WVLEWEe4gB0y7zCMSoHIXmw_HCHcP_Q.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=Ev9zTM6n_jEQ7kNvwEM9_-b&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTU0NzIyNTIyMDYwOTE5OCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo4MDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=J9izCos8LT1M2c6ezkMgOw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VIXHw2aqqsQs9935763iVoXUer6VoLFg3ywS8VCSWssLUg4aPmQeQ5sAKUavXDqFtBvVr7zKixuSGBc3OVzd8cEHNN9V-JINzqI25ydhikA4EvRX31VlmDb3SMI&oh=00_AQZJX-z63V-7ZcRg5ClL_2t28O9Ctz3EZ1gZduS9Wn36Qg&oe=6B3B7E1B",
-          "thumbnailUrl": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.35426-6/990139145_1443245834550943_2254387545581016864_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=x2JDU4NvnqIQ7kNvwGe1u__&_nc_oc=AdqgXHYFjBjC8bv_HbNLxgdirMoumMjKtVgGDmrSJBVXFw8ibuUz_hKsgY0sKDU3MMM&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=J9izCos8LT1M2c6ezkMgOw&_nc_ss=7f389&oh=00_AQajOXv_exBK9z1d2peoHic9UNwqdn4LEVuhoeioVbwOmw&oe=6B3B60D9"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": false,
-      "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T00:52:36.804Z",
-      "seenCount": 2,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 27,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (9)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 21
-        },
-        {
-          "country": "Germany",
-          "reach": 4
-        },
-        {
-          "country": "Netherlands",
-          "reach": 2
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-30",
-          "reachPerDay": 4
-        },
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 3
-        }
-      ]
-    },
-    "4303745913259383": {
-      "adId": "4303745913259383",
-      "startedRunningRaw": "Started running on Dec 29, 2026",
-      "startedRunningOn": "2026-12-29",
-      "text": "Thousands of women are getting that feeling back with dissolvable silk peptide threads. (No, it's not collagen powder 😅)\n\n👉 Visible smoothing in as little as 7 days\n\n👉 Works when nothing else has in years\n\n👉 Safe for thin, sensitive, mature skin\n\n🔥 Tap the link and see the threads for yourself.",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMT4T5L8MoRBqK_d7Hjm9VGAYvfF29CPxKsdRjq7wNmYe-EVzMOP0ljvAW1yd9b_V37wN3n1Cj9hkzHculqsp4Ddqm1kgYTc2jGl2hExA.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=tNVJqiducl0Q7kNvwFyYq_f&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjE5MjIzMzI2MTY4MzEyMywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5NzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=J9izCos8LT1M2c6ezkMgOw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VHfBTB2XCnSYuVa_hAQgRkk09RBXoRKp3CAuUVamMoN5gkxJk2MaS-7Me8Kx9L2-DJjs45vF44Y5VE5LtG4bqsNlmKZb2E8DnaZxWZE1AYe_SWwuSRcXaCBYjEk&oh=00_AQa09H72HTLVxwO1l4HtCOs3cbtfWvvD9ol8kcbtVZ3k5Q&oe=6B3B7185",
-          "thumbnailUrl": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/981418812_1733820958368266_450084941739622472_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1ZaxAO6BfXMQ7kNvwG9PVKZ&_nc_oc=AdruWcTnRKPXIXTaZhDUK3hszvS5CEe1NzFUX-e0reMuLU_XNJPA7aonvrx0BgHTtaQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=J9izCos8LT1M2c6ezkMgOw&_nc_ss=7f389&oh=00_AQYlxrwRVdD4gSy1jfqCbv8qjjfbqNHfZkVOqtVgPMVgKw&oe=6B3B8839"
-        }
-      ],
-      "pageName": "Korean Skincare Reviews",
-      "adLibraryUrl": null,
-      "active": false,
-      "firstSeenAt": "2026-12-30T15:45:09.059Z",
-      "lastSeenAt": "2026-12-31T00:52:36.804Z",
-      "seenCount": 2,
-      "notifiedAsWinner": false,
-      "angles": [],
-      "hook": "Thousands of women are getting that feeling back with dissolvable silk peptide threads.",
-      "euReach": 14,
-      "euCountries": [
-        "Germany",
-        "Ireland",
-        "Netherlands"
-      ],
-      "euTopSegment": "Female 45-54 in Ireland (5)",
-      "euTopCountries": [
-        {
-          "country": "Ireland",
-          "reach": 8
-        },
-        {
-          "country": "Germany",
-          "reach": 4
-        },
-        {
-          "country": "Netherlands",
-          "reach": 2
-        }
-      ],
-      "reachHistory": [
-        {
-          "date": "2026-12-30",
-          "reachPerDay": 5
-        },
-        {
-          "date": "2026-12-31",
-          "reachPerDay": 3
-        }
-      ]
     },
     "1170481662429424": {
       "adId": "1170481662429424",
